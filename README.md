@@ -118,6 +118,10 @@ normalization and geometric-realization boundaries.
 - [`verification/`](verification/): claim coverage and computational evidence.
 - [`.zenodo.json`](.zenodo.json): archival deposit metadata.
 
+## Release history
+
+This paper was released and circulated in August 2026; the version of 25 August 2026 is archived at [10.5281/zenodo.22088961](https://doi.org/10.5281/zenodo.22088961). This predates the independent work of Gong and Xu, *Irrationality of the first stabilization of a complex smooth cubic threefold*, [arXiv:2609.21642](https://arxiv.org/abs/2609.21642), submitted 18 September 2026.
+
 ## Citation and license
 
 The archival DOI is
