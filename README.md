@@ -122,6 +122,17 @@ normalization and geometric-realization boundaries.
 
 This paper was released and circulated in August 2026; the version of 25 August 2026 is archived at [10.5281/zenodo.22088961](https://doi.org/10.5281/zenodo.22088961). This predates the independent work of Gong and Xu, *Irrationality of the first stabilization of a complex smooth cubic threefold*, [arXiv:2609.21642](https://arxiv.org/abs/2609.21642), submitted 18 September 2026.
 
+## AI assistance
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude in proof exploration, literature research, exact computation,
+formal verification, and drafting. AI-assisted adversarial review identified, in
+particular, the need to restrict to even cohomology and to distinguish the
+exponent-class count from the stronger count requiring canonical-lattice
+preservation. The author checked the arguments, computations, code, and cited
+sources, reviewed and edited all AI-assisted material, and assumes
+responsibility for all content.
+
 ## Citation and license
 
 The archival DOI is
