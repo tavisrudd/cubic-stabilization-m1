@@ -70,17 +70,19 @@ cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 
 ## Two proofs, one cubic threefold
 
-[Compare the proofs (PDF)](visual_proof/comparison/guide.pdf). The [25 August 2026 deposit](https://doi.org/10.5281/zenodo.22088961) contains the core cubic proof in Theorem 1.1 and §2. The [11 September version](https://doi.org/10.5281/zenodo.22702749) covers all seventeen families and rational Hodge conservation. The comparison uses the current manuscript and [Gong and Xu’s independent preprint](https://arxiv.org/abs/2609.21642), submitted 18 September. Start with a genus-five curve. Why does it look like a cubic until one examines the residue?
+[Compare the proofs (PDF)](visual_proof/comparison/guide.pdf). The **[25 August 2026 deposit](https://doi.org/10.5281/zenodo.22088961)** gives the core formal proof of the cubic theorem in Theorem 1.1 and §2. The [17 August version](https://doi.org/10.5281/zenodo.21974256) already distinguishes the cubic from a genus-five curve using the residue discriminant. The [11 September version](https://doi.org/10.5281/zenodo.22702749) covers all seventeen families and rational Hodge conservation. The comparison uses the current manuscript and [Gong and Xu’s independent preprint](https://arxiv.org/abs/2609.21642), submitted 18 September. Plate 3 explains where the proofs diverge. How can a series converge and still miss the target domain in [KKPY, Theorem 4.5](https://arxiv.org/pdf/2508.05105v2#page=45)?
 
-[![Cover. The 25 August cubic proof, the 11 September Fano classification and the 18 September Gong and Xu submission.](visual_proof/comparison/pages/page-1.png)](visual_proof/comparison/guide.pdf)
+[![Cover. The 17 August residue discriminant, the 25 August formal cubic proof, the 11 September Fano classification and the 18 September Gong and Xu submission.](visual_proof/comparison/pages/page-1.png)](visual_proof/comparison/guide.pdf)
 
 [![Plate 1. The cubic factor and a genus-five curve both have rank twelve, but their residue gaps differ.](visual_proof/comparison/pages/page-2.png)](visual_proof/comparison/guide.pdf)
 
 [![Plate 2. The two definitions examine different data before counting a contribution.](visual_proof/comparison/pages/page-3.png)](visual_proof/comparison/guide.pdf)
 
-[![Plate 3. Both blowup formulas add zero for every possible centre in dimension four.](visual_proof/comparison/pages/page-4.png)](visual_proof/comparison/guide.pdf)
+[![Plate 3. Independent divisor variables recover two coefficients formally. In the analytic example, grading moves a coordinate from valuation −1 to +1, inside the open unit disc.](visual_proof/comparison/pages/page-4.png)](visual_proof/comparison/guide.pdf)
 
-[![Plate 4. One extension reaches all seventeen families. The other studies powers and symmetric squares.](visual_proof/comparison/pages/page-5.png)](visual_proof/comparison/guide.pdf)
+[![Plate 4. Both blowup formulas add zero for every possible centre in dimension four.](visual_proof/comparison/pages/page-5.png)](visual_proof/comparison/guide.pdf)
+
+[![Plate 5. One extension reaches all seventeen families. The other studies powers and symmetric squares.](visual_proof/comparison/pages/page-6.png)](visual_proof/comparison/guide.pdf)
 
 ## Two steps, many partners
 
