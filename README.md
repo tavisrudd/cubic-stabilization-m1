@@ -4,7 +4,7 @@
 
 ## Primary paper
 
-[**Open the paper (PDF) →**](irrationality_after_one_stabilization.pdf) · [Visual companion (PDF)](visual_proof/guide.pdf)
+[**Open the paper (PDF) →**](irrationality_after_one_stabilization.pdf) · [Visual guide](visual_proof/guide.pdf) · [Comparison with Gong and Xu](visual_proof/comparison/guide.pdf) · [Applications and related work](visual_proof/afterwards/guide.pdf)
 
 [**Reviewer guide →**](REVIEWER_GUIDE.md)
 
@@ -40,9 +40,9 @@ For the rank-two counts, *even* means both an even bulk base and the even
 cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 *Generic* refers to quantum parameters, not to a general moduli point.
 
-## Visual companion
+## Visual guide
 
-The numerical obstruction to rationality after one stabilization of a smooth complex cubic threefold. Read the [print guide](visual_proof/guide.pdf).
+[Read the visual guide (PDF)](visual_proof/guide.pdf). Follow the cubic calculation through the blowup argument, then see why two different counts cover the seventeen families and how to recover rational third cohomology for the nine irrational ones.
 
 [![Cover. An obstruction survives passing from X to X × P¹.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
 
@@ -63,6 +63,38 @@ The numerical obstruction to rationality after one stabilization of a smooth com
 [![Plate 8. Whole primary blocks rule out contributions from surface centres.](visual_proof/pages/page-9.png)](visual_proof/guide.pdf)
 
 [![Plate 9. The count doubles under product with P¹ and vanishes for projective space.](visual_proof/pages/page-10.png)](visual_proof/guide.pdf)
+
+[![Plate 10. A second test sees the two exponents that agree modulo one. Two counts settle all seventeen families.](visual_proof/pages/page-11.png)](visual_proof/guide.pdf)
+
+[![Plate 11. Cancelling two copies and descending to the rationals recovers the third Hodge structure.](visual_proof/pages/page-12.png)](visual_proof/guide.pdf)
+
+## Two proofs, one cubic threefold
+
+[Compare the proofs (PDF)](visual_proof/comparison/guide.pdf). The [25 August 2026 deposit](https://doi.org/10.5281/zenodo.22088961) contains the core cubic proof in Theorem 1.1 and §2. The [11 September version](https://doi.org/10.5281/zenodo.22702749) covers all seventeen families and rational Hodge conservation. The comparison uses the current manuscript and [Gong and Xu’s independent preprint](https://arxiv.org/abs/2609.21642), submitted 18 September. Start with a genus-five curve. Why does it look like a cubic until one examines the residue?
+
+[![Cover. The 25 August cubic proof, the 11 September Fano classification and the 18 September Gong and Xu submission.](visual_proof/comparison/pages/page-1.png)](visual_proof/comparison/guide.pdf)
+
+[![Plate 1. The cubic factor and a genus-five curve both have rank twelve, but their residue gaps differ.](visual_proof/comparison/pages/page-2.png)](visual_proof/comparison/guide.pdf)
+
+[![Plate 2. The two definitions examine different data before counting a contribution.](visual_proof/comparison/pages/page-3.png)](visual_proof/comparison/guide.pdf)
+
+[![Plate 3. Both blowup formulas add zero for every possible centre in dimension four.](visual_proof/comparison/pages/page-4.png)](visual_proof/comparison/guide.pdf)
+
+[![Plate 4. One extension reaches all seventeen families. The other studies powers and symmetric squares.](visual_proof/comparison/pages/page-5.png)](visual_proof/comparison/guide.pdf)
+
+## Two steps, many partners
+
+[Follow the applications (PDF)](visual_proof/afterwards/guide.pdf). [Two-Variable Rationalization and Sharp Stabilization of Cubic Threefolds](https://github.com/tavisrudd/cubic-stabilization-irrationality) supplies a matching upper bound on one family. The [six-axis pencil](companions/six-axis-cubic-pencil/six_axis_cubic_pencil.pdf) shows what a test with zero cycles can miss on another.
+
+[![Cover. A cubic family first becomes rational after two stabilizations.](visual_proof/afterwards/pages/page-1.png)](visual_proof/afterwards/guide.pdf)
+
+[![Plate 1. The obstruction gives a lower bound and a separate rationalization attains it.](visual_proof/afterwards/pages/page-2.png)](visual_proof/afterwards/guide.pdf)
+
+[![Plate 2. The generic fibre leads to a quartic del Pezzo surface.](visual_proof/afterwards/pages/page-3.png)](visual_proof/afterwards/guide.pdf)
+
+[![Plate 3. At the prime five, two parameters have different potential toric ranks.](visual_proof/afterwards/pages/page-4.png)](visual_proof/afterwards/guide.pdf)
+
+[![Plate 4. In a different cubic pencil, universal triviality of zero cycles coexists with first-stabilization irrationality.](visual_proof/afterwards/pages/page-5.png)](visual_proof/afterwards/guide.pdf)
 
 ## Abstract
 
