@@ -84,46 +84,32 @@ cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 
 [![Plate 5. One extension reaches all seventeen families. The other studies powers and symmetric squares.](visual_proof/comparison/pages/page-6.png)](visual_proof/comparison/guide.pdf)
 
-## Two steps, many partners
+## Further papers and companions
 
-[Follow the applications (PDF)](visual_proof/afterwards/guide.pdf). [Two-Variable Rationalization and Sharp Stabilization of Cubic Threefolds](https://github.com/tavisrudd/cubic-stabilization-irrationality) supplies a matching upper bound on one family. The [six-axis pencil](companions/six-axis-cubic-pencil/six_axis_cubic_pencil.pdf) shows what a test with zero cycles can miss on another.
+Three further papers build on the two main results here. Irrationality after one stabilization gives a lower bound on how many extra variables can make a cubic rational. Rational Hodge conservation tells us how much of the original cubic we can still recognize after adding one variable.
 
-[![Cover. A cubic family first becomes rational after two stabilizations.](visual_proof/afterwards/pages/page-1.png)](visual_proof/afterwards/guide.pdf)
+- [Two-Variable Rationalization and Sharp Stabilization of Cubic Threefolds](https://github.com/tavisrudd/cubic-stabilization-irrationality) shows that **two variables are exactly enough** for a three-parameter family. Within it, infinitely many cubics have pairwise nonbirational first stabilizations, yet all their second stabilizations are rational. Hodge conservation distinguishes the first stabilizations. [Archived versions](https://doi.org/10.5281/zenodo.21937490)
+- [Integral Divisor Products on the Nonstandard A₅-Invariant Cubic Pencil](companions/six-axis-cubic-pencil/six_axis_cubic_pencil.pdf) shows **what zero-cycles can miss**. For every smooth complex member of this separate pencil, X × P¹ is universally CH₀-trivial. The irrationality theorem here still rules out rationality. [Companion sources](companions/six-axis-cubic-pencil/)
+- [Theta Reconstruction of Cubic Threefolds and Their Degenerations](https://github.com/tavisrudd/cubic-theta-notes) uses Hodge conservation to **recover the cubic**. For a very general member X of a family satisfying the period criterion in these working notes, the birational class of X × P¹ determines X up to projective isomorphism among all smooth complex cubic threefolds. [Archived versions](https://doi.org/10.5281/zenodo.25111797)
+- [Framed Formal Monodromy of Cubic Threefolds](companions/cubic-framed-monodromy/cubic_framed_monodromy.pdf) explores **a second route to irrationality**. Its monodromy counts are unconditional. Turning them into another proof requires the reconstruction-tail and residual divisor-tagging hypotheses. [Companion sources](companions/cubic-framed-monodromy/)
 
-[![Plate 1. The obstruction gives a lower bound and a separate rationalization attains it.](visual_proof/afterwards/pages/page-2.png)](visual_proof/afterwards/guide.pdf)
+The main proof is independent of all four papers. [Follow the three applications in *Two steps, many partners* (PDF)](visual_proof/afterwards/guide.pdf).
 
-[![Plate 2. The generic fibre leads to a quartic del Pezzo surface.](visual_proof/afterwards/pages/page-3.png)](visual_proof/afterwards/guide.pdf)
+[![Cover. A smooth cubic in the three-parameter family first becomes rational with two extra coordinates.](visual_proof/afterwards/pages/page-1.png)](visual_proof/afterwards/guide.pdf)
 
-[![Plate 3. At the prime five, two parameters have different potential toric ranks.](visual_proof/afterwards/pages/page-4.png)](visual_proof/afterwards/guide.pdf)
+[![Plate 1. Irrationality after one stabilization and a two-variable rationalization give exact level two for smooth members of this family over characteristic-zero fields.](visual_proof/afterwards/pages/page-2.png)](visual_proof/afterwards/guide.pdf)
 
-[![Plate 4. In a different cubic pencil, universal triviality of zero cycles coexists with first-stabilization irrationality.](visual_proof/afterwards/pages/page-5.png)](visual_proof/afterwards/guide.pdf)
+[![Plate 2. Projection from the cubic gives a generic fibre birational to a quartic del Pezzo surface. A rational rank-two torus in the Cox construction yields the two-variable rationalization.](visual_proof/afterwards/pages/page-3.png)](visual_proof/afterwards/guide.pdf)
+
+[![Plate 3. At the prime five, the parameters five and seven have potential toric ranks one and zero. Rational Hodge conservation turns that mismatch into nonbirationality after one stabilization.](visual_proof/afterwards/pages/page-4.png)](visual_proof/afterwards/guide.pdf)
+
+[![Plate 4. In the separate nonstandard A₅-invariant pencil, the six-axis construction gives universal triviality of zero cycles while the first paper gives irrationality after one stabilization.](visual_proof/afterwards/pages/page-5.png)](visual_proof/afterwards/guide.pdf)
+
+[![Plate 5. For a very general member of a family satisfying the restricted period criterion, birational first stabilizations give isomorphic rational third cohomology and isogenous intermediate Jacobians. The isogeny recovers the source up to projective isomorphism.](visual_proof/afterwards/pages/page-6.png)](visual_proof/afterwards/guide.pdf)
 
 ## Abstract
 
 We prove that X × P¹ is irrational for every smooth complex cubic threefold X. More generally, for every smooth complex Fano threefold of Picard rank one, X × P¹ is rational if and only if X is rational. The proof constructs numerical birational invariants of fourfolds from selected generalized eigenspaces of quantum multiplication. The key step is to show that points, curves, and surfaces contribute zero to these invariants in the quantum blowup formula. Weak factorization then gives birational invariance, and quantum product calculations determine the invariants after product with P¹. For the nine irrational families, a refinement retaining Hodge structures shows that birationality of X × P¹ and Y × P¹ forces an isomorphism of their rational third cohomology as Hodge structures. The numerical irrationality proofs are independent of this refinement.
-
-## Companion papers
-
-This paper directory contains two logically separate technical companions:
-
-- [`companions/six-axis-cubic-pencil/`](companions/six-axis-cubic-pencil/):
-  *Integral divisor products on the nonstandard A5-invariant cubic pencil*.
-  It constructs the primitive minimal class and proves universal
-  `CH_0`-triviality over the smooth pencil.
-- [`companions/cubic-framed-monodromy/`](companions/cubic-framed-monodromy/):
-  *Framed formal monodromy of cubic threefolds*.  Its cubic and product counts
-  are unconditional; its operation formulas and birational invariance retain
-  the explicitly stated reconstruction and divisor-tagging hypotheses.
-
-The companions are not sections of the primary paper and are not required to
-read its proof.
-
-A separate forward companion,
-[*Sharpness of Irrationality after One Stabilization for Cubic
-Threefolds*](../cubic-stabilization-irrationality/), proves that the bound is
-sharp.  It gives two explicit smooth cubic threefolds over `Q` for which
-`X x P^1` is irrational but `X x P^2` is rational.  That paper uses the
-one-stabilization theorem here as an input; it is not an input to this paper.
 
 ## Build and verification
 
