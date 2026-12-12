@@ -12,6 +12,7 @@ In this list, **↗** marks a link that leaves the README.
 - [Reviewer guide ↗](REVIEWER_GUIDE.md)
 - [Visual guide](#visual-guide) · [Proof guide (PDF) ↗](visual_proof/guide.pdf)
 - [Two proofs, one cubic threefold](#two-proofs-one-cubic-threefold) · [Comparison with Gong and Xu (PDF) ↗](visual_proof/comparison/guide.pdf)
+- [What survives stabilization?](#what-survives-stabilization) · [Five-part guide (PDF) ↗](visual_proof/stabilization/guide.pdf)
 - [Further papers and companions](#further-papers-and-companions) · [Applications (PDF) ↗](visual_proof/afterwards/guide.pdf)
 - [Abstract](#abstract)
 - [Build and verification](#build-and-verification)
@@ -57,10 +58,24 @@ cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 
 [Read the visual guide (PDF)](visual_proof/guide.pdf). Follow the cubic calculation through the blowup argument, then see why two different counts cover the seventeen families and how to recover rational third cohomology for the nine irrational ones.
 
-<details>
-<summary>View the visual guide here (12 pages)</summary>
-
 [![Cover. An obstruction survives passing from X to X × P¹.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
+
+<details>
+<summary><strong>Show or hide all 11 plates</strong><br>
+<a>
+<img src="visual_proof/pages/page-2.png" width="70" alt="">
+<img src="visual_proof/pages/page-3.png" width="70" alt="">
+<img src="visual_proof/pages/page-4.png" width="70" alt="">
+<img src="visual_proof/pages/page-5.png" width="70" alt="">
+<img src="visual_proof/pages/page-6.png" width="70" alt="">
+<img src="visual_proof/pages/page-7.png" width="70" alt="">
+<img src="visual_proof/pages/page-8.png" width="70" alt="">
+<img src="visual_proof/pages/page-9.png" width="70" alt="">
+<img src="visual_proof/pages/page-10.png" width="70" alt="">
+<img src="visual_proof/pages/page-11.png" width="70" alt="">
+<img src="visual_proof/pages/page-12.png" width="70" alt="">
+</a>
+</summary>
 
 [![Plate 1. Rational parametrization and the addition of a free coordinate.](visual_proof/pages/page-2.png)](visual_proof/guide.pdf)
 
@@ -92,10 +107,18 @@ cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 
 [Compare the proofs (PDF)](visual_proof/comparison/guide.pdf). The **[25 August 2026 deposit](https://doi.org/10.5281/zenodo.22088961)** gives the core formal proof of the cubic theorem in Theorem 1.1 and §2. The [17 August version](https://doi.org/10.5281/zenodo.21974256) already distinguishes the cubic from a genus-five curve using the residue discriminant. The [11 September version](https://doi.org/10.5281/zenodo.22702749) covers all seventeen families and rational Hodge conservation. The comparison uses the current manuscript and [Gong and Xu’s independent preprint](https://arxiv.org/abs/2609.21642), submitted 18 September. Plate 3 explains where the proofs diverge. How can a series converge and still miss the target domain in [KKPY, Theorem 4.5](https://arxiv.org/pdf/2508.05105v2#page=45)?
 
-<details>
-<summary>View the comparison with Gong and Xu here (6 pages)</summary>
-
 [![Cover. The 17 August residue discriminant, the 25 August formal cubic proof, the 11 September Fano classification and the 18 September Gong and Xu submission.](visual_proof/comparison/pages/page-1.png)](visual_proof/comparison/guide.pdf)
+
+<details>
+<summary><strong>Show or hide all 5 plates</strong><br>
+<a>
+<img src="visual_proof/comparison/pages/page-2.png" width="150" alt="">
+<img src="visual_proof/comparison/pages/page-3.png" width="150" alt="">
+<img src="visual_proof/comparison/pages/page-4.png" width="150" alt="">
+<img src="visual_proof/comparison/pages/page-5.png" width="150" alt="">
+<img src="visual_proof/comparison/pages/page-6.png" width="150" alt="">
+</a>
+</summary>
 
 [![Plate 1. The cubic factor and a genus-five curve both have rank twelve, but their residue gaps differ.](visual_proof/comparison/pages/page-2.png)](visual_proof/comparison/guide.pdf)
 
@@ -106,6 +129,39 @@ cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 [![Plate 4. Both blowup formulas add zero for every possible centre in dimension four.](visual_proof/comparison/pages/page-5.png)](visual_proof/comparison/guide.pdf)
 
 [![Plate 5. One extension reaches all seventeen families. The other studies powers and symmetric squares.](visual_proof/comparison/pages/page-6.png)](visual_proof/comparison/guide.pdf)
+
+</details>
+
+[↑ Back to contents](#contents)
+
+## What survives stabilization?
+
+[Read the five-part guide (PDF)](visual_proof/stabilization/guide.pdf). Adding one variable leaves every smooth complex cubic threefold irrational. Adding two makes some of them rational. How much of the original cubic can we still recognize along the way?
+
+Start with Cai’s fractional exponents and the two proofs of first-stabilization irrationality. Follow the examples of Tschinkel and Zhang to exact level two, then compare Voisin’s reconstruction theorem with the restricted families in *Theta Reconstruction of Cubic Threefolds and Their Degenerations*. The last plate combines two published results to separate the first stabilizations of Klein and Fermat. The same test leaves Fermat and its Fricke partner undecided.
+
+[![Cover. Four distinct birational classes after one stabilization become a single rational class after two.](visual_proof/stabilization/pages/page-1.png)](visual_proof/stabilization/guide.pdf)
+
+<details>
+<summary><strong>Show or hide all 5 plates</strong><br>
+<a>
+<img src="visual_proof/stabilization/pages/page-2.png" width="150" alt="">
+<img src="visual_proof/stabilization/pages/page-3.png" width="150" alt="">
+<img src="visual_proof/stabilization/pages/page-4.png" width="150" alt="">
+<img src="visual_proof/stabilization/pages/page-5.png" width="150" alt="">
+<img src="visual_proof/stabilization/pages/page-6.png" width="150" alt="">
+</a>
+</summary>
+
+[![Plate 1. Cai’s two cubic exponents lie in different residue classes from the repeated curve exponent under every integer shift.](visual_proof/stabilization/pages/page-2.png)](visual_proof/stabilization/guide.pdf)
+
+[![Plate 2. The formal and analytic routes both control surface centres. In the formal proof the exponent count stays at two along blowups and cannot reach zero.](visual_proof/stabilization/pages/page-3.png)](visual_proof/stabilization/guide.pdf)
+
+[![Plate 3. The bounds meet at two on the Tschinkel–Zhang examples. In another family, a prime dividing just one parameter separates two first stabilizations.](visual_proof/stabilization/pages/page-4.png)](visual_proof/stabilization/guide.pdf)
+
+[![Plate 4. Voisin’s stable comparison and the one-step Hodge theorem both lead to isogenies under different hypotheses. Six period directions leave at least five cubic coefficients free.](visual_proof/stabilization/pages/page-5.png)](visual_proof/stabilization/guide.pdf)
+
+[![Plate 5. Different complex multiplication fields separate Klein from both other members. The Fermat cubic and its Fricke partner have isomorphic rational third Hodge structures.](visual_proof/stabilization/pages/page-6.png)](visual_proof/stabilization/guide.pdf)
 
 </details>
 
@@ -122,10 +178,18 @@ Three further papers build on the two main results here. Irrationality after one
 
 The main proof is independent of all four papers. [Follow the three applications in *Two steps, many partners* (PDF)](visual_proof/afterwards/guide.pdf).
 
-<details>
-<summary>View the applications guide here (6 pages)</summary>
-
 [![Cover. A smooth cubic in the three-parameter family first becomes rational with two extra coordinates.](visual_proof/afterwards/pages/page-1.png)](visual_proof/afterwards/guide.pdf)
+
+<details>
+<summary><strong>Show or hide all 5 plates</strong><br>
+<a>
+<img src="visual_proof/afterwards/pages/page-2.png" width="150" alt="">
+<img src="visual_proof/afterwards/pages/page-3.png" width="150" alt="">
+<img src="visual_proof/afterwards/pages/page-4.png" width="150" alt="">
+<img src="visual_proof/afterwards/pages/page-5.png" width="150" alt="">
+<img src="visual_proof/afterwards/pages/page-6.png" width="150" alt="">
+</a>
+</summary>
 
 [![Plate 1. Irrationality after one stabilization and a two-variable rationalization give exact level two for smooth members of this family over characteristic-zero fields.](visual_proof/afterwards/pages/page-2.png)](visual_proof/afterwards/guide.pdf)
 
