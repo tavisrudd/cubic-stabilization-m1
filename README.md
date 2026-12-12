@@ -4,7 +4,7 @@
 
 ## Primary paper
 
-[**Open the paper (PDF) →**](irrationality_after_one_stabilization.pdf)
+[**Open the paper (PDF) →**](irrationality_after_one_stabilization.pdf) · [Visual companion (PDF)](visual_proof/guide.pdf)
 
 [**Reviewer guide →**](REVIEWER_GUIDE.md)
 
@@ -39,6 +39,30 @@ proofs use the specialized P1 argument and an explicit ruled-product potential.
 For the rank-two counts, *even* means both an even bulk base and the even
 cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 *Generic* refers to quantum parameters, not to a general moduli point.
+
+## Visual companion
+
+The numerical obstruction to rationality after one stabilization of a smooth complex cubic threefold. Read the [print guide](visual_proof/guide.pdf).
+
+[![Cover. An obstruction survives passing from X to X × P¹.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
+
+[![Plate 1. Rational parametrization and the addition of a free coordinate.](visual_proof/pages/page-2.png)](visual_proof/guide.pdf)
+
+[![Plate 2. A blowup replaces a centre by its normal directions.](visual_proof/pages/page-3.png)](visual_proof/guide.pdf)
+
+[![Plate 3. Quantum multiplication separates the cubic cohomology into primary blocks.](visual_proof/pages/page-4.png)](visual_proof/guide.pdf)
+
+[![Plate 4. A rank-two connection reveals exponent classes in its residue.](visual_proof/pages/page-5.png)](visual_proof/guide.pdf)
+
+[![Plate 5. A cross-block correction enters the cubic residue calculation.](visual_proof/pages/page-6.png)](visual_proof/guide.pdf)
+
+[![Plate 6. The separated block and residue persist as quantum parameters vary.](visual_proof/pages/page-7.png)](visual_proof/guide.pdf)
+
+[![Plate 7. Points and curves do not contribute to the selected count.](visual_proof/pages/page-8.png)](visual_proof/guide.pdf)
+
+[![Plate 8. Whole primary blocks rule out contributions from surface centres.](visual_proof/pages/page-9.png)](visual_proof/guide.pdf)
+
+[![Plate 9. The count doubles under product with P¹ and vanishes for projective space.](visual_proof/pages/page-10.png)](visual_proof/guide.pdf)
 
 ## Abstract
 
@@ -125,11 +149,10 @@ This paper was released and circulated in August 2026; the version of 25 August 
 ## AI assistance
 
 This project was developed with extensive assistance from OpenAI Codex and
-Anthropic Claude in proof exploration, literature research, exact computation,
-formal verification, and drafting. AI-assisted adversarial review identified, in
-particular, the need to restrict to even cohomology and to distinguish the
-exponent-class count from the stronger count requiring canonical-lattice
-preservation. The author checked the arguments, computations, code, and cited
+Anthropic Claude. Under the author's direction, the systems assisted with proof
+exploration, literature research, symbolic and finite computation, code and
+formal-proof development, verification, and manuscript drafting and revision.
+The author checked the resulting arguments, computations, code, and cited
 sources, reviewed and edited all AI-assisted material, and assumes
 responsibility for all content.
 
