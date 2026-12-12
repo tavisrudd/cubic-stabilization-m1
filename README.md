@@ -2,13 +2,26 @@
 
 <a href="https://doi.org/10.5281/zenodo.21909943"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21909943-blue.svg?cacheSeconds=3600&amp;v=21909943" alt="DOI: 10.5281/zenodo.21909943"></a> · Originally published 2026-08-12 ([10.5281/zenodo.21909944](https://doi.org/10.5281/zenodo.21909944))
 
-## Primary paper
-
-[**Open the paper (PDF) →**](irrationality_after_one_stabilization.pdf) · [Visual guide](visual_proof/guide.pdf) · [Comparison with Gong and Xu](visual_proof/comparison/guide.pdf) · [Applications and related work](visual_proof/afterwards/guide.pdf)
-
-[**Reviewer guide →**](REVIEWER_GUIDE.md)
-
 **Title:** *One-Stabilization Irrationality and Hodge Conservation for Fano Threefolds.*
+
+## Contents
+
+In this list, **↗** marks a link that leaves the README.
+
+- [Primary paper](#primary-paper) · [**Open the paper (PDF) ↗**](irrationality_after_one_stabilization.pdf)
+- [Reviewer guide ↗](REVIEWER_GUIDE.md)
+- [Visual guide](#visual-guide) · [Proof guide (PDF) ↗](visual_proof/guide.pdf)
+- [Two proofs, one cubic threefold](#two-proofs-one-cubic-threefold) · [Comparison with Gong and Xu (PDF) ↗](visual_proof/comparison/guide.pdf)
+- [Further papers and companions](#further-papers-and-companions) · [Applications (PDF) ↗](visual_proof/afterwards/guide.pdf)
+- [Abstract](#abstract)
+- [Build and verification](#build-and-verification)
+- [Trust boundary](#trust-boundary)
+- [Repository contents](#repository-contents)
+- [Release history](#release-history)
+- [AI assistance](#ai-assistance)
+- [Citation and license](#citation-and-license)
+
+## Primary paper
 
 For every smooth complex cubic threefold `X`, the paper proves that
 `X x P^1` is irrational.  The proof decomposes the generic even quantum
@@ -44,6 +57,9 @@ cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 
 [Read the visual guide (PDF)](visual_proof/guide.pdf). Follow the cubic calculation through the blowup argument, then see why two different counts cover the seventeen families and how to recover rational third cohomology for the nine irrational ones.
 
+<details>
+<summary>View the visual guide here (12 pages)</summary>
+
 [![Cover. An obstruction survives passing from X to X × P¹.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
 
 [![Plate 1. Rational parametrization and the addition of a free coordinate.](visual_proof/pages/page-2.png)](visual_proof/guide.pdf)
@@ -68,9 +84,16 @@ cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 
 [![Plate 11. Cancelling two copies and descending to the rationals recovers the third Hodge structure.](visual_proof/pages/page-12.png)](visual_proof/guide.pdf)
 
+</details>
+
+[↑ Back to contents](#contents)
+
 ## Two proofs, one cubic threefold
 
 [Compare the proofs (PDF)](visual_proof/comparison/guide.pdf). The **[25 August 2026 deposit](https://doi.org/10.5281/zenodo.22088961)** gives the core formal proof of the cubic theorem in Theorem 1.1 and §2. The [17 August version](https://doi.org/10.5281/zenodo.21974256) already distinguishes the cubic from a genus-five curve using the residue discriminant. The [11 September version](https://doi.org/10.5281/zenodo.22702749) covers all seventeen families and rational Hodge conservation. The comparison uses the current manuscript and [Gong and Xu’s independent preprint](https://arxiv.org/abs/2609.21642), submitted 18 September. Plate 3 explains where the proofs diverge. How can a series converge and still miss the target domain in [KKPY, Theorem 4.5](https://arxiv.org/pdf/2508.05105v2#page=45)?
+
+<details>
+<summary>View the comparison with Gong and Xu here (6 pages)</summary>
 
 [![Cover. The 17 August residue discriminant, the 25 August formal cubic proof, the 11 September Fano classification and the 18 September Gong and Xu submission.](visual_proof/comparison/pages/page-1.png)](visual_proof/comparison/guide.pdf)
 
@@ -84,6 +107,10 @@ cohomology fiber. The odd-dimension and Hodge refinements keep the full fiber.
 
 [![Plate 5. One extension reaches all seventeen families. The other studies powers and symmetric squares.](visual_proof/comparison/pages/page-6.png)](visual_proof/comparison/guide.pdf)
 
+</details>
+
+[↑ Back to contents](#contents)
+
 ## Further papers and companions
 
 Three further papers build on the two main results here. Irrationality after one stabilization gives a lower bound on how many extra variables can make a cubic rational. Rational Hodge conservation tells us how much of the original cubic we can still recognize after adding one variable.
@@ -94,6 +121,9 @@ Three further papers build on the two main results here. Irrationality after one
 - [Framed Formal Monodromy of Cubic Threefolds](companions/cubic-framed-monodromy/cubic_framed_monodromy.pdf) explores **a second route to irrationality**. Its monodromy counts are unconditional. Turning them into another proof requires the reconstruction-tail and residual divisor-tagging hypotheses. [Companion sources](companions/cubic-framed-monodromy/)
 
 The main proof is independent of all four papers. [Follow the three applications in *Two steps, many partners* (PDF)](visual_proof/afterwards/guide.pdf).
+
+<details>
+<summary>View the applications guide here (6 pages)</summary>
 
 [![Cover. A smooth cubic in the three-parameter family first becomes rational with two extra coordinates.](visual_proof/afterwards/pages/page-1.png)](visual_proof/afterwards/guide.pdf)
 
@@ -106,6 +136,10 @@ The main proof is independent of all four papers. [Follow the three applications
 [![Plate 4. In the separate nonstandard A₅-invariant pencil, the six-axis construction gives universal triviality of zero cycles while the first paper gives irrationality after one stabilization.](visual_proof/afterwards/pages/page-5.png)](visual_proof/afterwards/guide.pdf)
 
 [![Plate 5. For a very general member of a family satisfying the restricted period criterion, birational first stabilizations give isomorphic rational third cohomology and isogenous intermediate Jacobians. The isogeny recovers the source up to projective isomorphism.](visual_proof/afterwards/pages/page-6.png)](visual_proof/afterwards/guide.pdf)
+
+</details>
+
+[↑ Back to contents](#contents)
 
 ## Abstract
 
