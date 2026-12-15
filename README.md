@@ -138,7 +138,7 @@ Here is the difficulty. Two distinct curve classes in the centre of a blowup can
 
 The formal proof here keeps the two classes apart with independent parameters. **Gong** and **Xu** take an analytic route. What do they need to check in [**KKPY**, Theorem 4.5](https://arxiv.org/pdf/2508.05105v2#page=45)? Even a convergent change of coordinates can land outside the domain where the comparison is valid.
 
-[Compare the current proofs (PDF)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf). The core formal proof was public on **[25 August 2026](https://doi.org/10.5281/zenodo.22088961)** (Theorem 1.1 and §2). The [17 August version](https://doi.org/10.5281/zenodo.21974256) introduced the residue discriminant. The [11 September version](https://doi.org/10.5281/zenodo.22702749) covered all seventeen families and rational Hodge conservation. **Gong** and **Xu** submitted [their preprint](https://arxiv.org/abs/2609.21642) on 18 September.
+[Compare the current proofs (PDF)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf). The core formal proof was public on **[25 August 2026](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.15.0)** (Theorem 1.1 and §2). The [17 August version](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.8.0) introduced the residue discriminant. The [11 September version](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.20.0) covered all seventeen families and rational Hodge conservation. **Gong** and **Xu** submitted [their preprint](https://arxiv.org/abs/2609.21642) on 18 September.
 
 [![Cover. The 17 August residue discriminant, the 25 August formal cubic proof, the 11 September Fano classification and the 18 September Gong and Xu submission.](visual_proof/comparison/pages/page-1.png)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf)
 
@@ -234,9 +234,9 @@ In one such family there are **infinitely many birational classes after one step
 
 The first three papers below build on the results here. The fourth develops an alternative approach.
 
-- [Two-Variable Rationalization and Sharp Stabilization of Cubic Threefolds](https://github.com/tavisrudd/cubic-stabilization-irrationality) shows that **two variables are exactly enough** for a three-parameter family. Within it, infinitely many cubics have pairwise nonbirational first stabilizations, yet all their second stabilizations are rational. Hodge conservation distinguishes the first stabilizations. [Archived versions](https://doi.org/10.5281/zenodo.21937490)
+- [Two-Variable Rationalization and Sharp Stabilization of Cubic Threefolds](https://github.com/tavisrudd/cubic-stabilization-irrationality) shows that **two variables are exactly enough** for a three-parameter family. Within it, infinitely many cubics have pairwise nonbirational first stabilizations, yet all their second stabilizations are rational. Hodge conservation distinguishes the first stabilizations.
 - [Integral Divisor Products on the Nonstandard A₅-Invariant Cubic Pencil](https://tavisrudd.github.io/cubic-stabilization-m1/companions/six-axis-cubic-pencil/six_axis_cubic_pencil.pdf) shows **what zero-cycles can miss**. For every smooth complex member of this separate pencil, X × P¹ is universally CH₀-trivial. The irrationality theorem here still rules out rationality. [Companion sources](companions/six-axis-cubic-pencil/)
-- [Theta Reconstruction of Cubic Threefolds and Their Degenerations](https://github.com/tavisrudd/cubic-theta-notes) uses Hodge conservation to **recover the cubic**. For a very general member X of a family satisfying the period criterion in these working notes, the birational class of X × P¹ determines X up to projective isomorphism among all smooth complex cubic threefolds. [Archived versions](https://doi.org/10.5281/zenodo.25111797)
+- [Theta Reconstruction of Cubic Threefolds and Their Degenerations](https://github.com/tavisrudd/cubic-theta-notes) uses Hodge conservation to **recover the cubic**. For a very general member X of a family satisfying the period criterion in these working notes, the birational class of X × P¹ determines X up to projective isomorphism among all smooth complex cubic threefolds.
 - [Framed Formal Monodromy of Cubic Threefolds](https://tavisrudd.github.io/cubic-stabilization-m1/companions/cubic-framed-monodromy/cubic_framed_monodromy.pdf) explores **a second route to irrationality**. Its monodromy counts are unconditional. Turning them into another proof requires the reconstruction-tail and residual divisor-tagging hypotheses. [Companion sources](companions/cubic-framed-monodromy/)
 
 The main proof is independent of all four papers. [Read *Two steps, many partners* (PDF)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/afterwards/guide.pdf).
@@ -336,7 +336,7 @@ normalization and geometric-realization boundaries.
 
 ## Release history
 
-This paper was released and circulated in August 2026; the version of 25 August 2026 is archived at [10.5281/zenodo.22088961](https://doi.org/10.5281/zenodo.22088961). This predates the independent work of Gong and Xu, *Irrationality of the first stabilization of a complex smooth cubic threefold*, [arXiv:2609.21642](https://arxiv.org/abs/2609.21642), submitted 18 September 2026.
+This paper was released and circulated in August 2026; the version of 25 August 2026 is archived at [v0.15.0](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.15.0). This predates the independent work of Gong and Xu, *Irrationality of the first stabilization of a complex smooth cubic threefold*, [arXiv:2609.21642](https://arxiv.org/abs/2609.21642), submitted 18 September 2026.
 
 ## AI assistance
 

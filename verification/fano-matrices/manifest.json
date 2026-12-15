@@ -2,8 +2,8 @@
   "schema": "fano-matrix-evidence-v1",
   "files": {
     "verification/fano-matrices/README.md": {
-      "sha256": "fb2040beaa743ab828faad55f360e46c885798f67ca92a5e776c5acf3b1d8e18",
-      "bytes": 4352
+      "sha256": "dd2c12093e6c0a8931b40583ef543487c6a4a445033afd59d70c874a61a2af34",
+      "bytes": 4348
     },
     "verification/fano-matrices/finite_checks.json": {
       "sha256": "b570dd430c0b25cc372d8f893c201616e38f0abf53b7724f26506e9507f026e9",

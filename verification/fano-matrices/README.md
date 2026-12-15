@@ -18,7 +18,7 @@ sha256sum -c verification/fano-matrices/SHA256SUMS
 ```
 
 Obtain `fano_threefolds_rk1index1.py` and `fano_threefolds_rk1index2.py`
-from https://doi.org/10.5281/zenodo.20625923 into SOURCE_DIR. Their exact
+from https://zenodo.org/records/20625923 into SOURCE_DIR. Their exact
 SHA-256 values are checked before execution by source_check.py. The comparison
 checks 15 entrywise matrix normalizations and period coefficients through
 degree eight against independently transcribed CCGK formulas/tables. It

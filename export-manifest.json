@@ -1,5 +1,5 @@
 {
-  "content_sha256": "3aee2046d05af2a6e5091450d5783dd8333ec75453aff47eb548ec661d14eeec",
+  "content_sha256": "2de6685e5af088a538dc8d7ae20f07215696262906dfb849de09a0e7d883e457",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -84,17 +84,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "336d62f081b70ead2b5dd66ec9586087979deb88a62e72686e87f755b6cecb18",
+      "sha256": "f67d35f94d8ab3df7524db7cad8c304614af7ac81b5e85a1607de1efdc4b72e7",
       "source_blob": null
     },
     {
-      "bytes": 31342,
+      "bytes": 31303,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "8099f05f0d8fa897050fd24966026d19bdfa8a43c580cc9262aef974cf394cca",
-      "source_blob": "ad0be060d7849a73e4594805dd7b3dc70ab33801"
+      "sha256": "13e4fd718b8c3aa01a0f0be60b625ba9e2b2266ab7d1ebbea226d49586a43c16",
+      "source_blob": "60619bba44b3783e30db96607050e909a260dfe1"
     },
     {
       "bytes": 5388,
@@ -2950,13 +2950,13 @@
       "source_blob": "9177905bff8b1bb0c4e48b8fa76a216aa19ce24e"
     },
     {
-      "bytes": 4352,
+      "bytes": 4348,
       "mode": "100644",
       "path": "verification/fano-matrices/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "fb2040beaa743ab828faad55f360e46c885798f67ca92a5e776c5acf3b1d8e18",
-      "source_blob": "d7091caae6422d9b56e39b1c5ebdc7f1bc8d8f8e"
+      "sha256": "dd2c12093e6c0a8931b40583ef543487c6a4a445033afd59d70c874a61a2af34",
+      "source_blob": "1342b923c460cc2703c36fe9d9d587ec292a5e7e"
     },
     {
       "bytes": 1120,
@@ -2964,8 +2964,8 @@
       "path": "verification/fano-matrices/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "8de7b6a362a4cb60f9e50c0a633815132af44ea701818bc6c1beef2233a986e7",
-      "source_blob": "016b4424366117cc66b2e48f6a606ab147c49f26"
+      "sha256": "e7ead3758e82fae2a7e9956eacedb748a83556d8b9bc9b9f78aff48efebcc40b",
+      "source_blob": "111cbbd641306387b6095a3818ac485f74675264"
     },
     {
       "bytes": 21028,
@@ -3009,8 +3009,8 @@
       "path": "verification/fano-matrices/manifest.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "5e7ed2dd62a1e03f50d5fffedc83793115f0b02239e3b9cc9260916cb1264a2b",
-      "source_blob": "ac6856dbda708c0e4486590e81febdd949c5a51a"
+      "sha256": "b6c1d0067784feaf850294f06bf5e9493faa8236991bd61277dc68e74c6ad7bf",
+      "source_blob": "895eb792ac9fa32228440fd2b7d8cdf22a103a79"
     },
     {
       "bytes": 3905,
