@@ -138,7 +138,9 @@ Here is the difficulty. Two distinct curve classes in the centre of a blowup can
 
 The formal proof here keeps the two classes apart with independent parameters. **Gong** and **Xu** take an analytic route. What do they need to check in [**KKPY**, Theorem 4.5](https://arxiv.org/pdf/2508.05105v2#page=45)? Even a convergent change of coordinates can land outside the domain where the comparison is valid.
 
-[Compare the current proofs (PDF)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf). The core formal proof was public on **[25 August 2026](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.15.0)** (Theorem 1.1 and §2). The [17 August version](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.8.0) introduced the residue discriminant. The [11 September version](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.20.0) covered all seventeen families and rational Hodge conservation. **Gong** and **Xu** submitted [their preprint](https://arxiv.org/abs/2609.21642) on 18 September.
+[Carazolli, Cavenaghi, Katzarkov, Kontsevich and Martins](https://arxiv.org/abs/2610.06669v1) use cyclic factors of the quantum connection to prove first-stabilization irrationality for smooth cubic and smooth ordinary Gushel–Mukai threefolds (§5.3).
+
+[Compare the two proofs in the guide (PDF)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf). The core formal proof was public on **[25 August 2026](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.15.0)** (Theorem 1.1 and §2). The [17 August version](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.8.0) introduced the residue discriminant. The [11 September version](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.20.0) covered all seventeen families and rational Hodge conservation. **Gong** and **Xu** submitted [their preprint](https://arxiv.org/abs/2609.21642) on 18 September.
 
 [![Cover. The 17 August residue discriminant, the 25 August formal cubic proof, the 11 September Fano classification and the 18 September Gong and Xu submission.](visual_proof/comparison/pages/page-1.png)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf)
 
@@ -182,7 +184,7 @@ The formal proof here keeps the two classes apart with independent parameters. *
 
 In August 2026, [**Cai**](https://arxiv.org/abs/2608.01577) gave a symplectic obstruction to rationality for every smooth complex cubic threefold. That same month, [**Tschinkel** and **Zhang**](https://arxiv.org/abs/2608.20029v2) exhibited smooth cubic threefolds that become rational once we add enough free variables. How many variables does it take?
 
-For some cubics, the second variable changes everything. At the other extreme, [**Voisin**](https://arxiv.org/abs/2611.14417v2) proved that a very general complex cubic threefold can be recovered from its stable birational class. No matter how many free variables we allow, the only smooth cubic threefolds that become birational to it are its own isomorphic copies.
+For some cubics, the second variable changes everything. At the other extreme, [**Voisin**](https://arxiv.org/abs/2611.14417v3) proved that a very general complex cubic threefold can be recovered from its stable birational class. No matter how many free variables we allow, the only smooth cubic threefolds that become birational to it are its own isomorphic copies.
 
 The first step is the same for **every** smooth complex cubic threefold. One extra variable always leaves it irrational. The Hodge conservation theorem also gives a way to distinguish cubics that will become birational to each other just one step later.
 
@@ -336,7 +338,7 @@ normalization and geometric-realization boundaries.
 
 ## Release history
 
-This paper was released and circulated in August 2026; the version of 25 August 2026 is archived at [v0.15.0](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.15.0). This predates the independent work of Gong and Xu, *Irrationality of the first stabilization of a complex smooth cubic threefold*, [arXiv:2609.21642](https://arxiv.org/abs/2609.21642), submitted 18 September 2026.
+This paper was released and circulated in August 2026. The [25 August version](https://github.com/tavisrudd/cubic-stabilization-m1/tree/v0.15.0) contains the formal proof of Theorem 1.1. Gong and Xu submitted their independent proof, [*Irrationality of the first stabilization of a complex smooth cubic threefold*](https://arxiv.org/abs/2609.21642v1), on 18 September 2026.
 
 ## AI assistance
 
