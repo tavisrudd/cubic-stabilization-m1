@@ -241,7 +241,7 @@ The first three papers below build on the results here. The fourth develops an a
 - [Theta Reconstruction of Cubic Threefolds and Their Degenerations](https://github.com/tavisrudd/cubic-theta-notes) uses Hodge conservation to **recover the cubic**. For a very general member X of a family satisfying the period criterion in these working notes, the birational class of X × P¹ determines X up to projective isomorphism among all smooth complex cubic threefolds.
 - [Framed Formal Monodromy of Cubic Threefolds](https://tavisrudd.github.io/cubic-stabilization-m1/companions/cubic-framed-monodromy/cubic_framed_monodromy.pdf) explores **a second route to irrationality**. Its monodromy counts are unconditional. Turning them into another proof requires the reconstruction-tail and residual divisor-tagging hypotheses. [Companion sources](companions/cubic-framed-monodromy/)
 
-The main proof is independent of all four papers. [Read *Two steps, many partners* (PDF)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/afterwards/guide.pdf).
+The main proof is independent of all four papers. [Read *Rationality and recovery of cubic threefolds after stabilization* (PDF)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/afterwards/guide.pdf).
 
 [![Cover. A smooth cubic in the three-parameter family first becomes rational with two extra coordinates.](visual_proof/afterwards/pages/page-1.png)](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/afterwards/guide.pdf)
 
