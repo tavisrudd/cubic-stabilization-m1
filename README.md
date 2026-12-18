@@ -11,7 +11,7 @@ In this list, **↗** marks a link that leaves the README.
 - [Primary paper](#primary-paper) · [**Open the paper (PDF) ↗**](https://tavisrudd.github.io/cubic-stabilization-m1/irrationality_after_one_stabilization.pdf)
 - [Reviewer guide ↗](REVIEWER_GUIDE.md)
 - [Visual guide](#visual-guide) · [Proof guide (PDF) ↗](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/guide.pdf)
-- [Two proofs, one cubic threefold](#two-proofs-one-cubic-threefold) · [Comparison with **Gong** and **Xu** (PDF) ↗](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf)
+- [Two proofs of irrationality after one stabilization of a cubic threefold](#two-proofs-of-irrationality-after-one-stabilization-of-a-cubic-threefold) · [Comparison with **Gong** and **Xu** (PDF) ↗](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf)
 - [Where does this fit in the recent literature?](#where-does-this-fit-in-the-recent-literature) · [Literature guide (PDF) ↗](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/stabilization/guide.pdf)
 - [Further papers and companions](#further-papers-and-companions) · [Applications (PDF) ↗](https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/afterwards/guide.pdf)
 - [Abstract](#abstract)
@@ -130,7 +130,9 @@ The way out is to ask *where* that Hodge structure sits in quantum cohomology. [
 
 [↑ Back to contents](#contents)
 
-## Two proofs, one cubic threefold
+<a id="two-proofs-one-cubic-threefold"></a>
+
+## Two proofs of irrationality after one stabilization of a cubic threefold
 
 Both proofs have to explain why a calculation on a cubic can rule out *every* possible rational parametrization. The link is a theorem of **Iritani** about how quantum cohomology changes under a blowup.
 
