@@ -13,7 +13,8 @@ comparison, then reuse the block selection, surface vanishing and product
 calculations from Part~\ref{part:numerical}. The numerical classification
 is independent of this refinement.
 
-\subsection{A common group and the retained fiber}
+\subsection{A common group and the retained fiber}\label{subsec:common-group}
+\ReaderFormerly{subsec-7.1}
 
 A common group lets us compare the Hodge structures of every variety and
 center in a weak factorization as representations of the same group.
@@ -25,8 +26,8 @@ rational Hodge structures modulo Tate twists has a rational fiber functor,
 and its tensor automorphisms form the universal Hodge group.
 
 Fix the finite collection of varieties and centers in a projective weak
-factorization of the proposed birational map, together with the auxiliary
-surface models used below. Use one reductive rational
+factorization of the proposed birational map, together with the two threefolds
+and the auxiliary surface models used below. Use one reductive rational
 quotient $G$ of this universal group through which all their cohomology
 representations factor. The image on each cohomology space is its Hodge
 group. Thus the choices for different varieties are compatible. Tate
@@ -51,12 +52,15 @@ $G$-invariant subspaces.
 
 After a splitting extension of the generic coefficient field, record the
 odd part of each primary factor by its multiplicities in the irreducible
-representations of $G_\C$. These give a class in the representation group
-$R(G_\C)$, a free abelian group on simple representations. Further
+representations of the complexification $G_\C$ of $G$. These give a class,
+written with square brackets, in the representation group
+$R(G_\C)$, a free abelian group on simple representations. On a rational
+vector space a subscript $\C$ denotes $\otimes_\Q\C$. Further
 algebraically closed coefficient extension does not change these
 multiplicities.
 
-\subsection{Faithfulness on the fixed base}
+\subsection{Faithfulness on the fixed base}\label{subsec:fixed-base}
+\ReaderFormerly{subsec-7.2}
 
 The comparison must recover the intrinsic generic center connection, even
 when its raw Novikov map identifies curve classes. We check faithfulness
@@ -101,7 +105,7 @@ For the $j$th occurrence, with independent fixed divisor coordinate
 $s_j^{(2)}$ and fixed initial shift $\varsigma_j^\circ$, the map is
 \[
  X_d\longmapsto Q^{i_*d}
- q^{-c_1(N_{Z/T})\cdot d/(c-1)}
+ q_{\mathrm{exc}}^{-c_1(N_{Z/T})\cdot d/(c-1)}
  \exp\bigl((\varsigma_j^{\circ,(2)}+s_j^{(2)})\cdot d\bigr).
 \]
 The other coordinates undergo the corresponding fixed shifts. Existence
@@ -110,17 +114,16 @@ does not authorize translation of unrestricted formal power series.
 
 To prove injection, take the least nonzero degree with respect to the
 restriction of an ambient ample divisor. Bounded numerical effective-degree
-slices are finite. At this least degree, positive-degree corrections to
-the initial shifts cannot contribute; translation of the polynomial
-coefficients by their degree-zero shifts is injective. Group terms with
-the same untagged target monomial. A kernel element would give a nonzero
+slices are finite. The initial shifts do not involve $Q$; translation of the
+polynomial coefficients by them is injective. Group terms with
+the same untagged target monomial. Choose integral algebraic divisors $D_k$ separating numerical curve
+classes, and let $s_{j,k}$ be the dual coordinates in $s_j^{(2)}$; they
+remain available on the fixed base. A kernel element would give a nonzero
 finite relation
 \[
- \sum_d a_d\exp\!\left(\sum_k(D_k\cdot d)x_k\right)=0,
+ \sum_d a_d\exp\!\left(\sum_k(D_k\cdot d)s_{j,k}\right)=0,
 \]
-where the $a_d$ are independent of the divisor coordinates $x_k$.
-Choose integral algebraic divisors $D_k$ separating numerical curve
-classes. Their coordinates remain available on the fixed base. Restrict
+where the $a_d$ are independent of the $s_{j,k}$. Restrict
 to an integral line in these coordinates separating the finitely many
 exponent vectors. Successive derivatives at zero give an invertible
 Vandermonde matrix, forcing all $a_d=0$. This is a contradiction.
@@ -147,7 +150,8 @@ disconnected center. Each operation uses its own comparison field; the
 resulting equalities of representation multiplicities telescope without
 composing different Laurent expansions along the factorization.
 
-\subsection{Selection and vanishing}
+\subsection{Selection and vanishing}\label{subsec:selection-vanishing}
+\ReaderFormerly{subsec-7.3}
 
 Let $E$ run over the whole primary factors of the full connection on the
 fixed base. Retain $E$ if either
@@ -167,7 +171,8 @@ individually labelled factor to descend to $\Q$.
 
 \begin{proposition}[Operation and vanishing]
 \label{prop:hodge-operations}\coverage{absent}%
-The selected class satisfies
+For a smooth center $Z$ of codimension $c\geq2$ in a smooth projective
+variety $T$, the selected class satisfies
 \[
  \mathcal H_G(\Bl_ZT)=\mathcal H_G(T)+(c-1)\mathcal H_G(Z).
 \]
@@ -180,7 +185,7 @@ The fixed-base comparison preserves the selection conditions and the odd
 representations, with the $c-1$ center Tate suspensions forgotten by $G$.
 Generic separation of occurrences makes their contributions add.
 
-The low-dimensional calculations of Propositions~\ref{prop:atomic-lowdim}
+The low-dimensional calculations of Proposition~\ref{prop:atomic-lowdim}
 and Lemma~\ref{lem:odd-selector} apply to these bases as
 follows. A point has only an even-rank-one factor. A curve has simple even
 factors, zero centered operator, or a rank-two factor with discriminant
@@ -194,7 +199,7 @@ an ample class. Thus $H^1$ and $H^3$ vanish, and its odd contribution is zero.
 
 On $C\times\PP^1$ with $g(C)\geq1$, the full-even-bulk calculation in
 Lemma~\ref{lem:ruled-product} has two even-rank-two factors, each with centered operator
-$(2-2g(C))h$. For genus one it is identically zero; for larger genus the
+$(2-2g(C))h$, where $h$ is the pullback of the point class of $C$. For genus one it is identically zero; for larger genus the
 modified residue discriminant is zero. All even classes here are Tate,
 so this is also the fixed-base calculation. The horizontal Novikov
 parameter remains an independent spectator. For $C=\PP^1$ the generic
@@ -211,7 +216,8 @@ last assertion.
 \imports{AKMW:weak-factorization,BeauvilleSurfaces:minimal-surface-classification}%
 \end{proof}
 
-\subsection{Endpoint recovery and the proof of the theorem}
+\subsection{Endpoint recovery and the proof of the theorem}\label{subsec:endpoint-recovery}
+\ReaderFormerly{subsec-7.4}
 
 We first explain why continuation preserves the information just retained.
 On a connected fixed-base germ an equivariant projector has constant

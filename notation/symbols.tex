@@ -1,0 +1,3273 @@
+% Reader notation for cubic-stabilization-m1.  Read as data by the Reader; never input into the manuscript.
+% Scope IDs are the labels of the paper.  paper-start is the title and abstract.
+
+% cubic-stabilization-m1. Scope follows the reader's section identifiers.
+\ReaderSymbol{paper-start}{\PP^1}
+  {Projective line}{Projective space of dimension one}
+  {One stabilization of a variety means its product with this line.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{X\times\PP^1}
+  {First stabilization}{Fourfold}
+  {The product of a threefold with one projective line. It is rational when it is birational to projective four-space.}
+  {}
+  {thm:fano-one-step-classification}
+\ReaderAlias{paper-start}{X\times\PP^1}{Y\times\PP^1}
+\ReaderDetail{paper-start}{X\times\PP^1}{fact}
+  {For a smooth complex Fano threefold of Picard rank one, the product is rational exactly when $X$ is rational.}
+
+\ReaderUse{sec:introduction}{paper-start}{\PP^1}
+\ReaderUse{sec:introduction}{paper-start}{X\times\PP^1}
+\ReaderSymbol{sec:introduction}{\mathcal F}
+  {Nine Fano families}{Collection of families of threefolds}
+  {The families of smooth complex Fano threefolds of Picard rank one whose first stabilization is irrational: index two of degree $1,2,3$, and index one of genus $2,3,4,5,6,8$.}
+  {}
+  {thm:hodge-conservation}
+\ReaderSymbol{sec:introduction}{H^3(X,\Q)}
+  {Third cohomology}{Rational Hodge structure of weight three}
+  {The rational cohomology of the threefold in degree three, with its Hodge structure.}
+  {}
+  {thm:hodge-conservation}
+\ReaderAlias{sec:introduction}{H^3(X,\Q)}{H^3(Y,\Q)}
+\ReaderDetail{sec:introduction}{H^3(X,\Q)}{fact}
+  {For members of the nine families, birational first stabilizations force isomorphic rational Hodge structures.}
+\ReaderSymbol{sec:introduction}{\PP^2}
+  {Projective plane}{Complex projective space of dimension two}
+  {The companion paper proves that the product with this plane is rational for every smooth member of a family of cubic threefolds with three-dimensional image in moduli.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{sec:atomic-one-step}{K_Y}
+  {Generic coefficient field}{Fraction field}
+  {The fraction field of the ring of numerical Novikov and even bulk parameters of $Y$, in its form reduced by the divisor equation. Working over this field is what generic means for quantum parameters.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{\overline K_Y}
+  {Algebraic closure of the coefficient field}{Algebraically closed field}
+  {A fixed algebraic closure of $K_Y$. The blocks are the whole generalized eigenspaces of Euler multiplication over this field.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{\overline K_Y}{fact}
+  {No later extension of scalars can split a block formed over this field.}
+\ReaderSymbol{sec:atomic-one-step}{E_Y}
+  {Euler field}{Cohomology-valued expression}
+  {The first Chern class of $Y$ plus the bulk terms weighted by one minus half their cohomological degree.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{E_Y}{fact}
+  {Quantum multiplication by this class is the leading operator $U$ of the connection in the direction of $z$.}
+\ReaderSymbol{sec:atomic-one-step}{\mu_Y}
+  {Grading operator}{Endomorphism of cohomology}
+  {On degree $k$ it acts by multiplication by $(k-n)/2$, where $n$ is the complex dimension of $Y$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{\mu_Y}{fact}
+  {Horizontal sections satisfy $z^2\partial_z y=((E_Y\star_t)-z\mu_Y)y$.}
+\ReaderSymbol{sec:atomic-one-step}{N}
+  {Centered Euler operator}{Nilpotent endomorphism on a primary block}
+  {Subtract the eigenvalue times the identity from the Euler multiplication operator on its generalized eigenspace.}
+  {}
+  {eq:atomic-fold}
+\ReaderDetail{sec:atomic-one-step}{N}{restriction}
+  {Both counts consider only blocks of rank two with $N\ne0$ and $N^2=0$.}
+\ReaderSymbol{sec:atomic-one-step}{\delta^\sharp}
+  {Residue discriminant}{Scalar}
+  {For the canonical modified rank-two residue $R$, this is $(\mathrm{tr}\,R)^2-4\det R$, the squared difference of its eigenvalues.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{\delta^\sharp}{fact}
+  {It is nonzero exactly when the two eigenvalues are distinct. It is not the square of an integer exactly when their classes modulo integers are distinct.}
+\ReaderSymbol{sec:atomic-one-step}{I_{\mathrm{exp}}}
+  {Exponent count}{Nonnegative integer}
+  {Count whole rank-two primary blocks with nonzero square-zero centered operator whose modified residue eigenvalues are distinct modulo integers.}
+  {}
+  {eq:atomic-fold}
+\ReaderDetail{sec:atomic-one-step}{I_{\mathrm{exp}}}{fact}
+  {A block whose two residue eigenvalues differ by an integer contributes zero, even when they are distinct.}
+\ReaderSymbol{sec:atomic-one-step}{I_{\mathrm{lat}}}
+  {Lattice count}{Nonnegative integer}
+  {The number of eligible blocks of a variety whose two canonical modified residue eigenvalues are distinct. A block is eligible if it has rank two and its centered operator is nonzero with square zero.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{I_{\mathrm{lat}}}{fact}
+  {The test on an eligible block is $\delta^\sharp\ne0$. It is at least the exponent count.}
+
+\ReaderUse{sec:blowup-centers}{sec:atomic-one-step}{I_{\mathrm{exp}}}
+\ReaderUse{sec:blowup-centers}{sec:atomic-one-step}{I_{\mathrm{lat}}}
+\ReaderSymbol{sec:blowup-centers}{\Bl_ZY}
+  {Blowup along a center}{Smooth projective variety}
+  {The blowup of the smooth projective variety $Y$ along the smooth center $Z$. It replaces the center by the projectivization of its normal bundle.}
+  {}
+  {prop:numerical-blowup}
+\ReaderDetail{sec:blowup-centers}{\Bl_ZY}{fact}
+  {For a center of codimension $c\ge2$, each of the two counts satisfies $I(\Bl_ZY)=I(Y)+(c-1)I(Z)$.}
+
+\ReaderSymbol{sec:cubic-proof}{R_{a,b}}
+  {Two-parameter residue}{Two-by-two matrix}
+  {The modified residue of the zero-primary block in the model calculation. Its discriminant is $4(b-2a)/(b+2a)$.}
+  {}
+  {eq:universal-residue}
+\ReaderUse{sec:cubic-proof}{sec:atomic-one-step}{\delta^\sharp}
+\ReaderUse{sec:cubic-proof}{sec:atomic-one-step}{I_{\mathrm{exp}}}
+\ReaderUse{sec:cubic-proof}{paper-start}{\PP^1}
+\ReaderSymbol{sec:cubic-proof}{U_X}
+  {Small cubic quantum operator}{Four-by-four matrix}
+  {Quantum multiplication by the first Chern class in the even basis of powers of the hyperplane class on the cubic.}
+  {}
+  {eq:cubic-small-even-connection}
+\ReaderSymbol{sec:cubic-proof}{R_X}
+  {Modified cubic residue}{Two-by-two matrix on the cubic’s rank-two block}
+  {Its characteristic polynomial is $(T+1/6)(T+5/6)$. The two exponents $-1/6$ and $-5/6$ differ by $2/3$, so their classes modulo integers are distinct.}
+  {}
+  {eq:RX}
+\ReaderSymbol{sec:cubic-proof}{\PP^4}
+  {Projective four-space}{Smooth rational complex fourfold}
+  {If the first stabilization were rational, it would be birational to this space.}
+  {}
+  {eq:atomic-projective-value}
+\ReaderSymbol{sec:cubic-proof}{D_X}
+  {Cubic grading term}{Diagonal four-by-four matrix}
+  {The entries are $3/2,1/2,-1/2,-3/2$ in increasing cohomological degree.}
+  {}
+  {eq:cubic-small-even-connection}
+
+\ReaderUse{sec:fano-classification}{sec:atomic-one-step}{I_{\mathrm{exp}}}
+\ReaderUse{sec:fano-classification}{sec:atomic-one-step}{I_{\mathrm{lat}}}
+\ReaderUse{sec:fano-classification}{sec:atomic-one-step}{\delta^\sharp}
+\ReaderUse{sec:fano-classification}{sec:introduction}{\mathcal F}
+\ReaderSymbol{sec:fano-classification}{O_3}
+  {Odd dimension on rank-three factors}{Nonnegative integer}
+  {For a smooth projective variety, the sum of the dimensions of the odd parts of those whole primary factors of its full quantum cohomology whose even part has rank three.}
+  {}
+  {lem:odd-selector}
+\ReaderAlias{sec:fano-classification}{O_3}{O_3(Y)}
+\ReaderDetail{sec:fano-classification}{O_3}{fact}
+  {It satisfies $O_3(\Bl_ZY)=O_3(Y)+(c-1)O_3(Z)$ for a smooth center $Z$ of codimension $c$. It vanishes in dimensions at most two and is a birational invariant of smooth projective fourfolds.}
+\ReaderDetail{sec:fano-classification}{O_3}{fact}
+  {The whole odd dimension of each selected factor is counted, so no divisibility convention is needed.}
+\ReaderUse{sec:applications}{paper-start}{\PP^1}
+\ReaderSymbol{sec:applications}{-K_V}
+  {Anticanonical class}{Divisor class}
+  {The negative of the canonical class of the Fano threefold $V$.}
+  {}
+  {thm:index-two-classification}
+\ReaderDetail{sec:applications}{-K_V}{fact}
+  {In the index-two theorem it equals $2H$, where $H$ generates the Picard group of $V$.}
+
+\ReaderUse{sec:hodge-conservation}{sec:introduction}{\mathcal F}
+\ReaderUse{sec:hodge-conservation}{sec:introduction}{H^3(X,\Q)}
+\ReaderUse{sec:hodge-conservation}{paper-start}{X\times\PP^1}
+\ReaderSymbol{sec:hodge-conservation}{H^{p,q}}
+  {Hodge summand}{Complex vector space}
+  {The summand of type $(p,q)$ in the Hodge decomposition of the complexification of a polarizable rational Hodge structure. In the cohomology of a smooth projective variety in degree $k$ the summands have $p+q=k$.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{H^{p,q}}{fact}
+  {The circle acts on this summand by the character $\lambda^{p-q}$.}
+\ReaderUse{sec:torelli}{paper-start}{X\times\PP^1}
+\ReaderSymbol{sec:torelli}{H^3}
+  {Middle cohomology}{Rational Hodge structure of weight three}
+  {The third rational cohomology of a smooth hypersurface in $\PP^4$, with its Hodge structure. It is the middle cohomology of the threefold, and all of it is primitive.}
+  {}
+  {cor:generic-cancellation}
+
+\ReaderUse{sec:general-operations}{sec:atomic-one-step}{I_{\mathrm{exp}}}
+\ReaderUse{sec:general-operations}{sec:atomic-one-step}{I_{\mathrm{lat}}}
+\ReaderUse{sec:general-operations}{sec:blowup-centers}{\Bl_ZY}
+\ReaderUse{sec:general-operations}{paper-start}{\PP^1}
+\ReaderUse{sec:motivic}{sec:atomic-one-step}{I_{\mathrm{exp}}}
+\ReaderUse{sec:motivic}{sec:atomic-one-step}{I_{\mathrm{lat}}}
+\ReaderUse{sec:motivic}{sec:atomic-one-step}{\delta^\sharp}
+\ReaderSymbol{sec:motivic}{\mathcal D}
+  {Allowed discriminants}{Subset of the complex numbers}
+  {The set of complex numbers that are not squares of integers. The residue discriminant of every block counted by the exponent count lies in it.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderDetail{sec:motivic}{\mathcal D}{fact}
+  {The discriminant is at first an element of an algebraic extension of the generic coefficient field. The lemma shows that it is a complex number.}
+\ReaderDetail{sec:motivic}{\mathcal D}{fact}
+  {Zero is the square of an integer, so it is excluded.}
+\ReaderSymbol{sec:motivic}{\mathfrak S}
+  {Discriminant spectrum}{Element of $G_{\mathrm{disc}}$}
+  {For a smooth projective variety $Y$, $\mathfrak S(Y)$ is the sum of the basis elements $e_{\delta^\sharp(E)}$ over the blocks $E$ of $Y$ that the exponent count counts. It is added over connected components and is zero for the empty variety.}
+  {}
+  {sec:motivic}
+\ReaderDetail{sec:motivic}{\mathfrak S}{fact}
+  {It satisfies $\mathfrak S(\Bl_ZY)=\mathfrak S(Y)+(c-1)\mathfrak S(Z)$ and $\mathfrak S(\PP_Y(V))=r\mathfrak S(Y)$, and it is zero for every projective space.}
+\ReaderDetail{sec:motivic}{\mathfrak S}{fact}
+  {The augmentation $\epsilon$ sends it to the exponent count $I_{\mathrm{exp}}(Y)$.}
+\ReaderUse{sec:split-basis}{sec:cubic-proof}{U_X}
+\ReaderUse{sec:split-basis}{sec:cubic-proof}{D_X}
+\ReaderSymbol{sec:split-basis}{r}
+  {Splitting parameter}{Square root in the extended coefficient field}
+  {The choice $r=(3q)^{1/2}$ writes the nonzero eigenvalues of $U_X$ as $6r$ and $-6r$.}
+  {}
+  {prop:cubic-block-data}
+\ReaderSymbol{sec:fano-data}{U}
+  {Shifted small Euler matrix}{Four-by-four matrix of integers}
+  {The matrix of small quantum multiplication by the anticanonical class at Novikov parameter one, in the basis of the classical powers of that class, plus the scalar matrix $aI$. Each row of the table lists its entries $a,\ldots,f$ for one family.}
+  {}
+  {sec:fano-data}
+\ReaderDetail{sec:fano-data}{U}{fact}
+  {For each of the nine families its repeated eigenvalue is zero. The first basis vector and its images under $U$, $U^2$ and $U^3$ form a basis, so each eigenvalue has a single Jordan block.}
+\ReaderDetail{sec:fano-data}{U}{restriction}
+  {The calculation with this matrix gives the spectral conditions. That the matrix belongs to every smooth member of the family rests on the cited identifications and on deformation invariance.}
+\ReaderSymbol{sec:fano-data}{D}
+  {Grading term}{Diagonal four-by-four matrix}
+  {The matrix $\tfrac12\diag(3,1,-1,-3)$, the same for all nine families. It is the coefficient of $z$ in the equation $z^2\partial_zy=(U+zD)y$ whose rank-two residues are computed here, as in the universal rank-two calculation.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:arithmetic-partners}{D}
+  {Degree bound}{Positive integer}
+  {An upper bound on the degree of the field of definition of a partner over the original base field.}
+  {}
+  {cor:bounded-degree-partners}
+\ReaderUse{sec:arithmetic-partners}{paper-start}{\PP^1}
+
+% Sections 1–4 of cubic-stabilization-m1. Whole expressions distinguish
+% the local uses of X, Z, Q, c, P and the several connection matrices.
+\ReaderSymbol{thm:every-cubic}{X}
+  {Smooth cubic threefold}{Complex projective hypersurface}
+  {A nonsingular variety cut out by one homogeneous cubic in projective four-space.}
+  {}
+  {thm:every-cubic}
+\ReaderDetail{thm:every-cubic}{X}{fact}
+  {The one-step irrationality theorem holds for every such threefold, with no generality assumption.}
+\ReaderSymbol{thm:fano-one-step-classification}{X}
+  {Fano threefold}{Smooth complex projective variety of dimension three}
+  {The anticanonical class is ample and the Picard rank is one.}
+  {}
+  {thm:fano-one-step-classification}
+\ReaderSymbol{sec:introduction}{\PP^4}
+  {Rational comparison space}{Complex projective four-space}
+  {A rational fourfold is birational to this space. The proof compares its numerical invariant with that of the stabilized cubic.}
+  {}
+  {eq:atomic-projective-value}
+\ReaderDetail{sec:introduction}{\PP^4}{fact}
+  {Multiplication by $5H$ on its quantum cohomology has five distinct eigenvalues, so its exponent count is zero.}
+\ReaderSymbol{sec:introduction}{H^3(S)(-1)}
+  {Surface contribution}{Tate twist of third cohomology}
+  {Blowing up a surface $S$ inside a fourfold adds this summand in degree five. The twist raises both Hodge indices by one.}
+  {}
+  {sec:introduction}
+\ReaderDetail{sec:introduction}{H^3(S)(-1)}{fact}
+  {The cohomology of $X\times\PP^1$ contains $H^3(X)(-1)$ in the same degree. This is why surface centers are the difficult case.}
+\ReaderSymbol{sec:introduction}{H^3(X)(-1)}
+  {Stabilized cohomology summand}{Tate twist of third cohomology}
+  {Taking the product with the degree-two cohomology of the projective line places the third cohomology of $X$ in degree five.}
+  {}
+  {sec:introduction}
+\ReaderDetail{sec:introduction}{H^3(X)(-1)}{fact}
+  {A surface blowup can contribute in the same degree.}
+\ReaderSymbol{sec:introduction}{z}
+  {Connection variable}{Formal parameter}
+  {The quantum connection has a differential equation in this variable. Its leading operator is quantum multiplication by the Euler field.}
+  {}
+  {sec:atomic-one-step}
+\ReaderUse{sec:introduction}{sec:atomic-one-step}{N}
+\ReaderSymbol{sec:introduction}{\Z}
+  {Integers}{Ring of integers}
+  {The integers. Two exponents have the same class modulo integers when their difference is an integer.}
+  {}
+  {prop:residue-discriminant-exponents}
+\ReaderSymbol{sec:introduction}{-1/6}
+  {First cubic exponent}{Rational representative}
+  {One eigenvalue of the modified cubic residue. Its partner is $-5/6$.}
+  {}
+  {eq:RX}
+\ReaderDetail{sec:introduction}{-1/6}{fact}
+  {The count uses their classes modulo integers.}
+\ReaderSymbol{sec:introduction}{-5/6}
+  {Second cubic exponent}{Rational representative}
+  {One eigenvalue of the modified cubic residue. Its partner is $-1/6$.}
+  {}
+  {eq:cubic-delta}
+\ReaderDetail{sec:introduction}{-5/6}{fact}
+  {The two representatives differ by $2/3$, which is not an integer. The squared difference is $4/9$.}
+
+% Whole primary factors, the modified lattice and its residue.
+\ReaderUse{sec:atomic-one-step}{sec:introduction}{z}
+\ReaderUse{sec:atomic-one-step}{sec:introduction}{\Z}
+\ReaderSymbol{sec:atomic-one-step}{H^{\mathrm{ev}}(Y)}
+  {Even cohomology}{Graded vector space}
+  {The direct sum of the cohomology groups of $Y$ in even degrees.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{H^{\mathrm{ev}}(Y)}{fact}
+  {The odd bulk variables are also set to zero. Restricting the bulk base alone would still leave odd cohomology in the fiber.}
+\ReaderSymbol{sec:atomic-one-step}{\phi_\alpha}
+  {Basis class}{Homogeneous even cohomology class}
+  {A basis vector for the even fiber. Its degree determines the coefficient of the corresponding bulk term in the Euler field.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{\phi_\alpha}{fact}
+  {The bulk coordinate associated with this vector is $t^\alpha$.}
+\ReaderSymbol{sec:atomic-one-step}{t^\alpha}
+  {Bulk coordinate}{Formal parameter}
+  {The coordinate along the homogeneous cohomology class $\phi_\alpha$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{t^\alpha}{restriction}
+  {Only even bulk directions enter the numerical connection.}
+\ReaderSymbol{sec:atomic-one-step}{\star_t}
+  {Quantum product}{Multiplication on cohomology}
+  {The quantum product at the bulk parameter $t$. Multiplication by the Euler field defines the leading operator.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{U}
+  {Euler multiplication}{Endomorphism of even cohomology}
+  {Quantum multiplication by the Euler field on the even cohomology of $Y$. Each of its generalized eigenspaces, taken whole, is one primary block.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{U}{fact}
+  {On a block with eigenvalue $\lambda$, the centered operator is $N=U-\lambda I$.}
+\ReaderSymbol{sec:atomic-one-step}{e^{-\lambda/z}}
+  {Scalar exponential}{Formal exponential factor}
+  {The exponential attached to the eigenvalue $\lambda$ of Euler multiplication. Removing it centers the equation.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{e^{-\lambda/z}}{fact}
+  {The same scalar is removed from the entire primary block.}
+\ReaderSymbol{prop:generic-spectral-connection-splitting}{U_i}
+  {Leading block}{Endomorphism}
+  {The restriction of the leading operator to block $i$, written as a scalar plus a nilpotent part.}
+  {}
+  {prop:generic-spectral-connection-splitting}
+\ReaderDetail{prop:generic-spectral-connection-splitting}{U_i}{restriction}
+  {Differences between distinct block eigenvalues must be units.}
+\ReaderSymbol{prop:generic-spectral-connection-splitting}{N_i}
+  {Nilpotent part}{Endomorphism of block $i$}
+  {Subtract the scalar eigenvalue from the leading block $U_i$. A sufficiently high power of the result vanishes.}
+  {}
+  {prop:generic-spectral-connection-splitting}
+\ReaderDetail{prop:generic-spectral-connection-splitting}{N_i}{fact}
+  {Here the blocks can have arbitrary rank. The later square-zero condition belongs to the rank-two test.}
+\ReaderSymbol{prop:generic-spectral-connection-splitting}{G}
+  {Splitting gauge}{Formal change of frame}
+  {This gauge makes the connection block diagonal and has constant coefficient equal to the identity.}
+  {}
+  {prop:generic-spectral-connection-splitting}
+\ReaderDetail{prop:generic-spectral-connection-splitting}{G}{fact}
+  {Requiring its positive coefficients to be block off-diagonal fixes the gauge uniquely.}
+\ReaderSymbol{sec:atomic-one-step}{A(z)}
+  {Centered connection matrix}{Matrix Laurent series}
+  {The coefficient in $z\partial_z y=A(z)y$ after the scalar exponential has been removed.}
+  {}
+  {eq:atomic-block-expansion}
+\ReaderDetail{sec:atomic-one-step}{A(z)}{fact}
+  {Its only possible pole is the term $z^{-1}N$.}
+\ReaderSymbol{sec:atomic-one-step}{A_0}
+  {Regular coefficient}{Linear endomorphism}
+  {The coefficient of $z^0$ in the centered connection matrix $A(z)$, after the simple pole $z^{-1}N$.}
+  {}
+  {lem:A0preserve}
+\ReaderDetail{sec:atomic-one-step}{A_0}{fact}
+  {For an eligible block, horizontality of the pairing forces this coefficient to preserve the image of $N$.}
+\ReaderSymbol{sec:atomic-one-step}{L}
+  {Nilpotent line}{One-dimensional subspace}
+  {On an eligible rank-two block the image and kernel of $N$ coincide. This common line selects the allowed reductions modulo $z$.}
+  {}
+  {eq:atomic-modification}
+\ReaderDetail{sec:atomic-one-step}{L}{restriction}
+  {It is defined for a block of rank two with $N\ne0$ and $N^2=0$.}
+\ReaderSymbol{sec:atomic-one-step}{E^\sharp}
+  {Modified lattice}{Module of formal sections}
+  {Keep those sections of the original lattice whose values modulo $z$ lie on the nilpotent line.}
+  {}
+  {eq:atomic-modification}
+\ReaderDetail{sec:atomic-one-step}{E^\sharp}{fact}
+  {In an adapted frame this replaces the second basis vector by $z$ times that vector.}
+\ReaderSymbol{sec:atomic-one-step}{A^\sharp}
+  {Modified connection matrix}{Matrix power series in $z$}
+  {The matrix of the centered connection in the frame $e_1,ze_2$ of the modified lattice. It has no pole at $z=0$, and its constant term is the modified residue $R$.}
+  {}
+  {eq:Asharp}
+\ReaderDetail{sec:atomic-one-step}{A^\sharp}{fact}
+  {Preservation of the nilpotent line prevents a new pole in the lower-left entry.}
+\ReaderSymbol{sec:atomic-one-step}{S}
+  {Lattice change of frame}{Diagonal matrix}
+  {The matrix $\mathrm{diag}(1,z)$. It passes from a frame $e_1,e_2$ of the original lattice, with $e_1$ on the nilpotent line, to the frame $e_1,ze_2$ of the modified lattice.}
+  {}
+  {eq:Asharp}
+\ReaderSymbol{sec:atomic-one-step}{G_\partial}
+  {Base connection matrix}{Regular matrix in the modified frame}
+  {Its commutator with the modified residue gives the derivative of that residue along a bulk direction.}
+  {}
+  {eq:atomic-lax}
+\ReaderDetail{sec:atomic-one-step}{G_\partial}{fact}
+  {Hence the trace and determinant of $R$ are constant in every base direction, and so is the residue discriminant.}
+\ReaderSymbol{sec:atomic-one-step}{\rho_1}
+  {Modified residue eigenvalue}{Scalar over the splitting field}
+  {One of the two eigenvalues of $R$. Together they determine the formal exponent classes modulo integers.}
+  {}
+  {prop:residue-discriminant-exponents}
+\ReaderAlias{sec:atomic-one-step}{\rho_1}{\rho_2}
+\ReaderDetail{sec:atomic-one-step}{\rho_1}{fact}
+  {Their squared difference is the residue discriminant $\delta^\sharp$.}
+\ReaderSymbol{sec:atomic-one-step}{w_{\mathrm{exp}}}
+  {Contribution to the exponent count}{Zero or one}
+  {An eligible block contributes one if its two residue eigenvalues have different classes modulo integers.}
+  {}
+  {eq:atomic-fold}
+\ReaderDetail{sec:atomic-one-step}{w_{\mathrm{exp}}}{fact}
+  {Every other block contributes zero.}
+\ReaderSymbol{proof-lem:cyclic-primary-persistence}{C_\partial}
+  {Base pole coefficient}{Endomorphism of a centered cluster}
+  {In the rank-two persistence argument this is the coefficient of $z^{-1}$ in the equation for a base derivative.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderDetail{proof-lem:cyclic-primary-persistence}{C_\partial}{fact}
+  {Flatness makes it commute with the centered leading operator $N$ and gives it trace zero.}
+\ReaderSymbol{proof-lem:triple-primary-persistence}{p_j}
+  {Power trace}{Scalar in the formal base ring}
+  {Take the trace of the $j$th power of the centered operator on the rank-three cluster.}
+  {}
+  {lem:triple-primary-persistence}
+\ReaderAlias{proof-lem:triple-primary-persistence}{p_j}{p_1,p_2,p_3}
+\ReaderDetail{proof-lem:triple-primary-persistence}{p_j}{fact}
+  {Centering gives $p_1=0$. The proof shows that $p_2$ and $p_3$ remain zero, which gives $N^3=0$.}
+\ReaderSymbol{proof-lem:triple-primary-persistence}{C}
+  {Commuting pole coefficient}{Endomorphism of a cyclic rank-three cluster}
+  {A cyclic frame lets the proof write the base pole as $a_0 I+a_1N+a_2N^2$.}
+  {}
+  {lem:triple-primary-persistence}
+\ReaderDetail{proof-lem:triple-primary-persistence}{C}{fact}
+  {The trace constraint fixes the scalar term as $a_0=-a_2p_2/3$.}
+\ReaderSymbol{sec:atomic-one-step}{R}
+  {Modified residue}{Two-by-two matrix}
+  {The constant term of the connection matrix $A^\sharp$ in the frame of the modified lattice.}
+  {}
+  {prop:residue-discriminant-exponents}
+\ReaderDetail{sec:atomic-one-step}{R}{fact}
+  {The classes of its eigenvalues modulo integers are the formal exponent classes of the original centered block.}
+
+% The reduced coefficient map and low-dimensional centers.
+\ReaderUse{sec:blowup-centers}{sec:introduction}{z}
+\ReaderUse{sec:blowup-centers}{paper-start}{\PP^1}
+\ReaderSymbol{sec:blowup-centers}{Q_Z^d}
+  {Novikov variable of the center}{Formal curve-class symbol}
+  {The Novikov variable of the center $Z$. Its monomial $Q_Z^d$ records an effective numerical curve class $d$ of $Z$.}
+  {}
+  {eq:center-novikov-map-atomic}
+\ReaderAlias{sec:blowup-centers}{Q_Z^d}{Q_Z}
+\ReaderSymbol{sec:blowup-centers}{Q^{i_*d}}
+  {Pushed-forward Novikov monomial}{Formal curve-class symbol}
+  {The monomial of the Novikov variable $Q$ of the ambient variety $Y$ at the class $i_*d$. This class is the image of the curve class $d$ of the center under the inclusion $i$ of $Z$ in $Y$.}
+  {}
+  {eq:center-novikov-map-atomic}
+\ReaderDetail{sec:blowup-centers}{Q^{i_*d}}{fact}
+  {Distinct curve classes of the center can have the same image under the center Novikov map. The divisor coordinates of the comparison target retain the lost information.}
+\ReaderSymbol{sec:blowup-centers}{\rho_Z}
+  {Normal first Chern class}{Divisor class on the center}
+  {The first Chern class of the normal bundle of $Z$ in $Y$.}
+  {}
+  {eq:center-novikov-map-atomic}
+\ReaderDetail{sec:blowup-centers}{\rho_Z}{fact}
+  {The center Novikov map sends $Q_Z^d$ to a monomial whose exponent of $q_{\mathrm{exc}}$ is $-\rho_Z\cdot d/(c-1)$, where $c$ is the codimension of the center.}
+\ReaderSymbol{sec:blowup-centers}{q_{\mathrm{exc}}}
+  {Exceptional variable}{Novikov variable}
+  {The Novikov variable of the class of a line in the exceptional divisor of the blowup that maps to a point of the center. The blowup comparison is defined over Laurent series in a root of its inverse.}
+  {}
+  {eq:center-novikov-map-atomic}
+\ReaderDetail{sec:blowup-centers}{q_{\mathrm{exc}}}{fact}
+  {The center Novikov map sends $Q_Z^d$ to $Q^{i_*d}q_{\mathrm{exc}}^{-\rho_Z\cdot d/(c-1)}$, where $\rho_Z$ is the first Chern class of the normal bundle of the center and $c$ is its codimension.}
+\ReaderSymbol{sec:blowup-centers}{X_d}
+  {Combined generator}{Element of the reduced coefficient ring}
+  {The product $Q_Z^d\exp(\sigma^{(2)}\cdot d)$ combines the curve monomial with its divisor exponential.}
+  {}
+  {eq:faithful-center-map}
+\ReaderDetail{sec:blowup-centers}{X_d}{fact}
+  {The reduced coefficient ring of the center contains these generators, but not the divisor coordinates $\sigma^{(2)}$ as separate elements.}
+\ReaderSymbol{sec:blowup-centers}{\sigma^{(2)}}
+  {Divisor coordinates of the center}{Degree-two part of the bulk parameter of the center}
+  {The component in $H^2(Z)$ of the bulk parameter $\sigma$ of the center $Z$. Its pairing with a curve class $d$ gives the exponential factor of $X_d$. It is not a separate element of the reduced coefficient ring.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{sec:blowup-centers}{\mathcal A}
+  {Comparison domain}{Coefficient domain without the connection variable}
+  {The coefficient ring of the external direct sum in the blowup comparison, with the connection variable $z$ omitted. Its bulk coordinates $t,s_0,\ldots,s_{c-2}$ for the ambient copy and the center copies are independent. Every map $\iota_j$ takes values in this one ring.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{sec:blowup-centers}{\iota_j}
+  {Center coefficient map}{Continuous ring homomorphism, proved injective}
+  {The map from the reduced coefficient ring of the center to $\mathcal A$ determined by the center Novikov map and the shift $\varsigma_j=\varsigma_j^\circ+s_j$. The lemma proves that it is injective.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderDetail{sec:blowup-centers}{\iota_j}{fact}
+  {It sends $X_d$ to $Q^{i_*d}q_{\mathrm{exc}}^{-\rho_Z\cdot d/(c-1)}\exp((\varsigma_j^{\circ,(2)}+s_j^{(2)})\cdot d)$.}
+\ReaderDetail{sec:blowup-centers}{\iota_j}{fact}
+  {It induces an embedding of the fraction field of the reduced coefficient ring of the center into the fraction field of $\mathcal A$.}
+\ReaderSymbol{sec:blowup-centers}{s_j}
+  {Coordinate of a center copy}{Coordinate with values in the cohomology of the center}
+  {The independent coordinate of the $j$th center copy on the target of the comparison, for $0\le j\le c-2$. The center parameter of that copy is $\varsigma_j=\varsigma_j^\circ+s_j$.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderAlias{sec:blowup-centers}{s_j}{s_0}
+\ReaderAlias{sec:blowup-centers}{s_j}{s_{c-2}}
+\ReaderDetail{sec:blowup-centers}{s_j}{fact}
+  {Its component in $H^2(Z)$ is written $s_j^{(2)}$. The exponentials $\exp(s_j^{(2)}\cdot d)$ of distinct curve classes $d$ are kept in full; the proof of injectivity rests on their independence.}
+\ReaderSymbol{sec:blowup-centers}{c}
+  {Center codimension}{Integer at least two}
+  {The codimension of the center $Z$ in the ambient variety $Y$.}
+  {}
+  {eq:numerical-blowup}
+\ReaderDetail{sec:blowup-centers}{c}{fact}
+  {The blowup comparison has one ambient copy and $c-1$ center copies, indexed by $j=0,\ldots,c-2$.}
+\ReaderSymbol{sec:blowup-centers}{g(C)}
+  {Curve genus}{Nonnegative integer}
+  {The genus of the smooth projective curve $C$.}
+  {}
+  {lem:ruled-product}
+\ReaderAlias{sec:blowup-centers}{g(C)}{g}
+\ReaderDetail{sec:blowup-centers}{g(C)}{fact}
+  {For genus one the centered operator of every rank-two block is zero. For genus at least two the residue discriminant of every rank-two block is zero. Both hold for the curve and for its product with the projective line.}
+\ReaderSymbol{proof-lem:ruled-product}{h}
+  {Curve point class}{Degree-two cohomology class}
+  {Pull the class of a point back from the curve factor.}
+  {}
+  {lem:ruled-product}
+\ReaderDetail{proof-lem:ruled-product}{h}{fact}
+  {It satisfies $h\star h=0$ and $\int hp=1$.}
+\ReaderSymbol{proof-lem:ruled-product}{p}
+  {Point class of the line factor}{Degree-two cohomology class}
+  {The pullback to $C\times\PP^1$ of the class of a point of the projective line. It has degree one on a fiber of the projection to $C$.}
+  {}
+  {lem:ruled-product}
+\ReaderDetail{proof-lem:ruled-product}{p}{fact}
+  {Its bulk coordinate is $b$, and $p\star p=Q(1+ch)$.}
+\ReaderSymbol{proof-lem:ruled-product}{c}
+  {Top-degree bulk coordinate}{Formal parameter}
+  {The coefficient of $hp$ in the even bulk class of the ruled product.}
+  {}
+  {lem:ruled-product}
+\ReaderDetail{proof-lem:ruled-product}{c}{fact}
+  {It enters the product through $p\star p=Q(1+ch)$ and the Euler field through the term $-chp$.}
+\ReaderSymbol{proof-lem:ruled-product}{Q}
+  {Shifted fiber variable}{Novikov monomial times a divisor exponential}
+  {The fiber Novikov variable is multiplied by $e^b$, with $b$ the bulk coordinate of the fiber point class.}
+  {}
+  {lem:ruled-product}
+\ReaderDetail{proof-lem:ruled-product}{Q}{fact}
+  {After a square root of $Q$ is adjoined, the idempotents $(1\pm p'/\sqrt Q)/2$ split the even quantum ring into two factors of rank two.}
+\ReaderSymbol{proof-lem:ruled-product}{\kappa}
+  {Euler number of the curve}{Integer}
+  {The number $2-2g$, where $g$ is the genus of $C$. The centered operator of each rank-two factor of $C\times\PP^1$ is $\kappa h$.}
+  {}
+  {lem:ruled-product}
+\ReaderDetail{proof-lem:ruled-product}{\kappa}{fact}
+  {It is zero for genus one and negative for genus at least two.}
+\ReaderSymbol{proof-lem:ruled-product}{F}
+  {Even quantum potential}{Formal function of the bulk coordinates $v,a,b,c$}
+  {The genus-zero potential of $C\times\PP^1$ on the even bulk class $v\,1+ah+bp+chp$, for genus at least one. Modulo terms of degree at most two it equals $\tfrac12v^2c+vab+cQ$.}
+  {}
+  {lem:ruled-product}
+\ReaderDetail{proof-lem:ruled-product}{F}{fact}
+  {Its third derivatives give the quantum product, so terms of degree at most two play no role.}
+
+% The two-parameter matrix and the cubic calculation.
+\ReaderUse{sec:cubic-proof}{sec:introduction}{z}
+\ReaderUse{sec:cubic-proof}{sec:introduction}{\Z}
+\ReaderUse{sec:cubic-proof}{sec:introduction}{\mathcal F}
+\ReaderSymbol{sec:cubic-proof}{U_{a,b}}
+  {Two-parameter leading matrix}{Four-by-four matrix}
+  {The model operator has characteristic polynomial $T^2(T^2-sq)$ with $s=2a+b$.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderAlias{sec:cubic-proof}{U_{a,b}}{U_{6,15},U_{24,60}}
+\ReaderSymbol{prop:universal-rank-two-residue}{s}
+  {Parameter combination}{Scalar}
+  {The combination $2a+b$. The characteristic polynomial has the quadratic factor $T^2-sq$, and the residue has powers of $s$ in its denominators.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderUse{proof-prop:universal-rank-two-residue}{prop:universal-rank-two-residue}{s}
+\ReaderSymbol{prop:universal-rank-two-residue}{D}
+  {Model grading term}{Diagonal matrix}
+  {The coefficient of $z$ in the horizontal equation has entries $3/2,1/2,-1/2,-3/2$.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderUse{proof-prop:universal-rank-two-residue}{prop:universal-rank-two-residue}{D}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{C}
+  {Splitting frame}{Invertible four-by-four matrix}
+  {Its columns give bases of the image and kernel of $U^2$, splitting off the zero-primary block.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{J}
+  {Split leading operator}{Block diagonal matrix}
+  {Conjugating the model operator by the splitting frame gives a nonsingular block and a nilpotent block.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{B}
+  {Grading in the split frame}{Four-by-four matrix}
+  {The matrix $C^{-1}DC$ expresses the grading term in the new basis.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{N}
+  {Nilpotent block}{Two-by-two matrix}
+  {The block of $J$ on $\ker U^2$, the zero-primary block. It is nonzero with square zero.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderUse{proof-prop:universal-rank-two-residue}{prop:generic-spectral-connection-splitting}{G}
+\ReaderSymbol{sec:cubic-proof}{P}
+  {Cubic hyperplane class}{Degree-two cohomology class}
+  {Restrict the hyperplane class of projective four-space to the smooth cubic threefold.}
+  {}
+  {eq:beauville-cubic-products}
+\ReaderSymbol{subsec:shared-cubic-packet}{Q^\ell}
+  {Line class monomial}{Novikov parameter}
+  {The small cubic calculation writes $q$ for the monomial attached to the class of a line on the cubic.}
+  {}
+  {subsec:shared-cubic-packet}
+\ReaderUse{subsec:shared-cubic-packet}{thm:every-cubic}{X}
+\ReaderUse{subsec:projective-endpoint}{thm:every-cubic}{X}
+\ReaderAlias{subsec:shared-cubic-packet}{Q^\ell}{q}
+\ReaderSymbol{sec:cubic-proof}{\delta^\sharp(X)}
+  {Cubic discriminant}{Rational number}
+  {The residue discriminant of the rank-two zero block of the cubic. The square of the difference of the residue eigenvalues $-1/6$ and $-5/6$ is $4/9$.}
+  {}
+  {eq:cubic-delta}
+\ReaderSymbol{sec:cubic-proof}{q_f}
+  {New fiber variable}{Independent Novikov parameter}
+  {The two Euler eigenvalues of the added projective line are $\pm2\sqrt{q_f}$.}
+  {}
+  {lem:special-projective-line}
+\ReaderSymbol{sec:cubic-proof}{\Lambda}
+  {Generic Novikov field}{Fraction field}
+  {The projective-space comparison uses the fraction field of the formal power series ring over the complex numbers in $Q$.}
+  {}
+  {eq:atomic-projective-value}
+\ReaderSymbol{sec:cubic-proof}{QH^\bullet(\PP^4)}
+  {Quantum cohomology of projective four-space}{Algebra over the generic Novikov field}
+  {The hyperplane generator satisfies $H^5=Q$. Multiplication by $5H$ therefore has five distinct eigenvalues over an algebraic closure.}
+  {}
+  {eq:atomic-projective-value}
+
+% Section 5. H^3 alone can mean either a divisor cube or a cohomology group.
+\ReaderSymbol{sec:fano-classification}{R_{48,160}}
+  {Resonant residue}{Two-by-two matrix}
+  {The degree-two index-two calculation specializes the universal rank-two residue at $a=48$ and $b=160$. Its eigenvalues are $0$ and $-1$.}
+  {}
+  {eq:universal-residue}
+\ReaderDetail{sec:fano-classification}{R_{48,160}}{fact}
+  {Its two eigenvalues differ by an integer, so the block is not counted by $I_{\mathrm{exp}}$. Its discriminant is $\delta^\sharp=1$, so the block is counted by $I_{\mathrm{lat}}$.}
+\ReaderSymbol{sec:fano-classification}{E^{\mathrm{ev}}}
+  {Even part of a primary factor}{Vector space over the algebraically closed coefficient field}
+  {The even-degree part of a whole primary factor $E$ of the full quantum cohomology: the image in even cohomology of a spectral projector of Euler multiplication. The count $O_3$ selects the factor exactly when this part has rank three.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{sec:fano-classification}{E^{\mathrm{odd}}}
+  {Odd part of a primary factor}{Vector space over the algebraically closed coefficient field}
+  {The odd-degree part of the same primary factor $E$: the image in odd cohomology of the spectral projector that cuts out $E^{\mathrm{ev}}$. Its whole dimension is added to $O_3$ when $E^{\mathrm{ev}}$ has rank three.}
+  {}
+  {sec:fano-classification}
+\ReaderDetail{sec:fano-classification}{E^{\mathrm{odd}}}{fact}
+  {It is zero when $E^{\mathrm{ev}}$ has rank one.}
+\ReaderSymbol{lem:odd-selector}{\Bl_ZY}
+  {Blowup}{Smooth projective variety}
+  {The blowup of the smooth projective variety $Y$ along a smooth center $Z$ of codimension $c$.}
+  {}
+  {lem:odd-selector}
+\ReaderDetail{lem:odd-selector}{\Bl_ZY}{fact}
+  {The count $O_3$ satisfies $O_3(\Bl_ZY)=O_3(Y)+(c-1)O_3(Z)$.}
+\ReaderDetail{lem:odd-selector}{\Bl_ZY}{fact}
+  {In a factorization between smooth projective fourfolds every center has dimension at most two, where $O_3$ vanishes, so no step changes $O_3$.}
+\ReaderSymbol{proof-lem:odd-selector}{b_2}
+  {Second Betti number}{Nonnegative integer}
+  {The dimension of the surface’s second cohomology. In the minimal case considered here the even factor has rank $b_2+2$.}
+  {}
+  {lem:odd-selector}
+\ReaderDetail{proof-lem:odd-selector}{b_2}{fact}
+  {The factor has even rank three, and so is counted by $O_3$, only when $b_2=1$. In that case the proof shows that the surface has no odd cohomology.}
+\ReaderSymbol{proof-lem:odd-selector}{\gamma}
+  {Odd product coefficient}{Scalar in the coefficient field}
+  {In a factor with even part spanned by its unit $e$, two odd elements satisfy $\xi\eta=\gamma e$.}
+  {}
+  {lem:odd-selector}
+\ReaderDetail{proof-lem:odd-selector}{\gamma}{fact}
+  {Supercommutativity gives $(\xi\eta)^2=0$, so $\gamma=0$. The pairing on the odd part of the factor is then zero, and the odd part vanishes.}
+\ReaderSymbol{sec:fano-classification}{d}
+  {Degree in index two}{Positive intersection number}
+  {The ample generator $H$ satisfies $-K_X=2H$. Its triple intersection is $d=H^3$.}
+  {}
+  {sec:fano-classification}
+\ReaderDetail{sec:fano-classification}{d}{fact}
+  {The three index-two families in the table have $d=1,2,3$. The families with $d=4$ and $d=5$ are rational.}
+\ReaderSymbol{sec:fano-classification}{g}
+  {Genus in index one}{Integer at least two}
+  {The genus of a Fano threefold $X$ of index one, defined by $g=\tfrac12(-K_X)^3+1$. The anticanonical degree is $(-K_X)^3=2g-2$.}
+  {}
+  {sec:fano-classification}
+\ReaderDetail{sec:fano-classification}{g}{fact}
+  {The six index-one families in the table have $g=2,3,4,5,6,8$. The families with $g=7,9,10,12$ are rational.}
+\ReaderSymbol{sec:fano-classification}{d=H^3}
+  {Degree in index two}{Triple intersection number}
+  {The degree $d$ of a Fano threefold of index two is the self-intersection number $H\cdot H\cdot H$ of the ample generator $H$ of its Picard group, where $-K_X=2H$. In this formula $H^3$ is a number, not a cohomology group.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{sec:fano-classification}{-K_X}
+  {Anticanonical class}{Ample divisor class}
+  {The negative of the canonical class of $X$, a smooth Fano threefold of Picard rank one. In index two it equals $2H$ for the ample generator $H$ of the Picard group.}
+  {}
+  {sec:fano-classification}
+\ReaderDetail{sec:fano-classification}{-K_X}{fact}
+  {The degree in index two is computed from the generator $H$, and the genus in index one from $-K_X$ itself, by $g=\tfrac12(-K_X)^3+1$.}
+\ReaderAlias{sec:fano-classification}{I_{\mathrm{lat}}}{I_{\rm lat}}
+\ReaderUse{sec:fano-classification}{paper-start}{\PP^1}
+\ReaderUse{sec:fano-classification}{sec:cubic-proof}{\PP^4}
+
+% Section 6. The letter V changes family after the index-two theorem.
+\ReaderSymbol{thm:index-two-classification}{V}
+  {Index-two threefold}{Smooth complex Fano threefold of Picard rank one}
+  {Here the anticanonical class is twice the ample generator of the Picard group.}
+  {}
+  {thm:index-two-classification}
+\ReaderDetail{thm:index-two-classification}{V}{fact}
+  {By the theorem, $V\times\PP^1$ is rational exactly when $V$ is rational, and exactly when $H^3$ is four or five.}
+\ReaderSymbol{thm:index-two-classification}{H}
+  {Ample generator}{Divisor class on $V$}
+  {Every line bundle class on $V$ is an integral multiple of this generator.}
+  {}
+  {thm:index-two-classification}
+\ReaderDetail{thm:index-two-classification}{H}{fact}
+  {It satisfies $-K_V=2H$.}
+\ReaderSymbol{thm:index-two-classification}{H^3}
+  {Index-two degree}{Triple intersection number}
+  {Intersect three copies of the ample class $H$ on $V$.}
+  {}
+  {thm:index-two-classification}
+\ReaderDetail{thm:index-two-classification}{H^3}{fact}
+  {The superscript is an intersection power, not a cohomological degree. The values four and five are the rational cases.}
+\ReaderSymbol{thm:index-two-classification}{\operatorname{Pic}(V)}
+  {Picard group}{Abelian group}
+  {The group of isomorphism classes of line bundles on $V$. In the theorem it is generated by the ample class $H$.}
+  {}
+  {thm:index-two-classification}
+\ReaderSymbol{sec:applications}{V\times\PP^1}
+  {Stabilization of a Fano threefold}{Fourfold}
+  {The product of the Fano threefold $V$ with the projective line. In the index-two theorem $V$ has index two; in the genus-eight corollary it has index one and genus eight.}
+  {}
+  {sec:applications}
+\ReaderSymbol{cor:v14-one-step}{V}
+  {Genus-eight threefold}{Smooth Fano threefold of Picard rank one and index one}
+  {A smooth Fano threefold of Picard rank one, index one and genus eight. Its anticanonical degree is $14$, and the family is written $V_{14}$.}
+  {}
+  {cor:v14-one-step}
+\ReaderDetail{cor:v14-one-step}{V}{fact}
+  {The corollary states that $V\times\PP^1$ is irrational.}
+\ReaderUse{proof-cor:v14-one-step}{cor:v14-one-step}{V}
+\ReaderSymbol{proof-cor:v14-one-step}{\PP_V(U)}
+  {Projective bundle over the genus-eight threefold}{Projectivization of a vector bundle of rank two}
+  {The projectivization of the vector bundle $U$ of rank two on $V$ that is the restriction of the tautological bundle of the Grassmannian containing $V$. A flop relates it to $\PP_X(E^*)$, and it is birational to $V\times\PP^1$.}
+  {}
+  {cor:v14-one-step}
+\ReaderSymbol{proof-cor:v14-one-step}{\PP_X(E^*)}
+  {Projective bundle over the Pfaffian cubic}{Projectivization of a vector bundle of rank two}
+  {The projectivization of the dual of a vector bundle $E$ of rank two on $X$, the Pfaffian cubic threefold associated with $V$. It is birational to $X\times\PP^1$.}
+  {}
+  {cor:v14-one-step}
+\ReaderDetail{proof-cor:v14-one-step}{\PP_X(E^*)}{fact}
+  {The cubic theorem shows that $X\times\PP^1$ is irrational, and so $V\times\PP^1$ is irrational.}
+\ReaderUse{sec:applications}{paper-start}{X\times\PP^1}
+\ReaderSymbol{sec:applications}{CH_0}
+  {Chow group of zero-cycles}{Abelian group}
+  {Zero-cycles are formal integer sums of closed points, taken modulo rational equivalence. Universal triviality means the degree map is an isomorphism to the integers after every field extension.}
+  {}
+  {cor:voisin-separation}
+\ReaderDetail{sec:applications}{CH_0}{fact}
+  {The paper gives cubic threefolds $X$ for which $X\times\PP^1$ is universally $CH_0$-trivial and irrational.}
+\ReaderSymbol{proof-cor:voisin-separation}{\Theta^4/4!}
+  {Primitive minimal class}{Cohomology class of degree eight on the intermediate Jacobian}
+  {The fourth power of the class $\Theta$ of the theta divisor, divided by $4!$, on the intermediate Jacobian of a smooth cubic threefold. The intermediate Jacobian is a principally polarized abelian variety of dimension five. The cited source calls this the minimal class.}
+  {}
+  {cor:voisin-separation}
+\ReaderDetail{proof-cor:voisin-separation}{\Theta^4/4!}{fact}
+  {By the cited theorem of Voisin, a smooth cubic threefold is universally $CH_0$-trivial exactly when this class is algebraic. This holds along a nonempty countable union of subvarieties of codimension at most three in the moduli space.}
+\ReaderSymbol{cor:fermat-separation}{X}
+  {Fermat cubic}{Smooth cubic threefold in projective four-space}
+  {The sum of the cubes of the five homogeneous coordinates vanishes on $X$.}
+  {}
+  {cor:fermat-separation}
+\ReaderDetail{cor:fermat-separation}{X}{fact}
+  {The corollary states that $X\times\PP^1$ is universally $CH_0$-trivial and irrational.}
+\ReaderSymbol{cor:fermat-separation}{\PP^4}
+  {Ambient projective space}{Complex projective space of dimension four}
+  {The Fermat equation in five homogeneous coordinates cuts out a cubic threefold here.}
+  {}
+  {cor:fermat-separation}
+
+% Section 7. Keep the restricted base separate from the full fiber.
+\ReaderSymbol{sec:hodge-conservation}{G}
+  {Common group}{Reductive algebraic group over the rationals}
+  {A quotient of the universal Hodge group, chosen once for a projective weak factorization. The cohomology representations of all varieties and centers of the factorization, of the two threefolds and of the auxiliary surface models factor through it.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{G}{fact}
+  {The universal Hodge group is the group of tensor automorphisms of the rational fiber functor on polarizable rational Hodge structures modulo Tate twists. The Hodge group of one such structure is the rational algebraic group generated by the circle that acts on $H^{p,q}$ by $\lambda^{p-q}$.}
+\ReaderDetail{sec:hodge-conservation}{G}{fact}
+  {Its image on the cohomology of each of these varieties is the Hodge group of that cohomology, so the choices for different varieties are compatible. Tate twists do not change the action.}
+\ReaderSymbol{sec:hodge-conservation}{G_\C}
+  {Complexified group}{Reductive algebraic group over the complex numbers}
+  {The base change of the common group $G$ to the complex numbers. It acts on the complexified cohomology of each variety, and the classes of this section lie in its representation group $R(G_\C)$.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{G_\C}{fact}
+  {The proof of the theorem first finds an isomorphism of representations of $G_\C$ and then descends it to the rational numbers.}
+\ReaderSymbol{sec:hodge-conservation}{\lambda^{p-q}}
+  {Hodge circle character}{Scalar on a Hodge summand}
+  {A point $\lambda$ of the unit circle acts on $H^{p,q}$ by this power.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{\lambda^{p-q}}{fact}
+  {A Tate twist shifts $p$ and $q$ equally and does not change this character. At a fixed weight $p+q$, the difference $p-q$ determines both indices.}
+\ReaderSymbol{sec:hodge-conservation}{H^*(T,\Q)^G}
+  {Invariant bulk directions}{Fixed subspace of rational cohomology}
+  {These classes are fixed by every element of $G$. The bulk parameters vary in their complexification.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{H^*(T,\Q)^G}{fact}
+  {The fixed classes are the rational Hodge classes of $T$. They have even degree, because the element $-1$ of the Hodge circle acts by cohomological parity. The unit and the classes of algebraic divisors are fixed. The fiber of the connection still contains the odd cohomology.}
+\ReaderSymbol{sec:hodge-conservation}{H^*(T,\Q)}
+  {Full cohomology}{Graded rational vector space}
+  {The connection keeps the complexification of the entire cohomology of $T$ as its fiber.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{H^*(T,\Q)}{fact}
+  {The group $G$ acts on it. On the fixed base the quantum product, its Euler operator and the whole primary projectors commute with this action.}
+\ReaderSymbol{sec:hodge-conservation}{R(G_\C)}
+  {Representation group}{Free abelian group}
+  {The free abelian group on the isomorphism classes of simple representations of $G_\C$. Square brackets denote the class of a representation: it records the multiplicity of each simple representation, and a direct sum adds classes.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{R(G_\C)}{type}
+  {The odd part of a primary factor is a vector space over an extension of the complex numbers. Its class is formed from its multiplicities after a splitting extension of the generic coefficient field; a further algebraically closed extension does not change them.}
+\ReaderDetail{sec:hodge-conservation}{R(G_\C)}{fact}
+  {The group is torsion free, so the factor two can be canceled from an equality of doubled classes.}
+\ReaderSymbol{sec:hodge-conservation}{\Bl_ZT}
+  {Blowup}{Smooth projective variety}
+  {The blowup of the smooth projective variety $T$ along a smooth center $Z$ of codimension $c\ge2$.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderDetail{sec:hodge-conservation}{\Bl_ZT}{fact}
+  {The fixed-base comparison has one ambient copy and $c-1$ center copies, and the selected class satisfies $\mathcal H_G(\Bl_ZT)=\mathcal H_G(T)+(c-1)\mathcal H_G(Z)$. The Tate twists of the center copies do not change their representations of $G$.}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{d}
+  {Curve class on the center}{Effective integral numerical curve class}
+  {In this comparison $d$ indexes the curve monomials of $Z$. Intersection with algebraic divisors distinguishes numerical classes.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderDetail{proof-lem:hodge-fixed-comparison}{d}{fact}
+  {Distinct classes can have the same pushforward to $T$. The independent divisor coordinates of the center copies keep them apart.}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{X_d}
+  {Combined generator}{Generator of the reduced coefficient ring of the center}
+  {The product $Q_Z^d\exp(\sigma^{(2)}\cdot d)$ of the Novikov monomial of an effective numerical curve class $d$ of the center $Z$ and the exponential of its pairing with the divisor coordinates $\sigma^{(2)}$. The letter is not the threefold $X$.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderDetail{proof-lem:hodge-fixed-comparison}{X_d}{fact}
+  {The reduced source keeps these generators and has no separate divisor variables.}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{R_Z^G}
+  {Reduced coefficient ring on the fixed base}{Graded completed ring}
+  {The ring $\C[[X_d,u]]_{\mathrm{gr}}[v]$ of coefficients of the reduced source of the center $Z$ over the fixed base. Its variables are the combined generators $X_d$, the coordinates $u$ of the fixed classes of higher degree and the unit coordinate $v$. The completion is graded, and $v$ enters polynomially.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderDetail{proof-lem:hodge-fixed-comparison}{R_Z^G}{type}
+  {The superscript $G$ marks the restriction of the bulk parameter to the classes fixed by $G$; the ring is not a ring of invariants. Over the whole even base the same ring is written $R_{Z,\mathrm{src}}^{\mathrm{red}}$, with $\sigma'$ and $\sigma^0$ in place of $u$ and $v$.}
+\ReaderDetail{proof-lem:hodge-fixed-comparison}{R_Z^G}{fact}
+  {Each element has only finitely many total homogeneous degrees. At a fixed curve class its coefficient is a polynomial in $u$ and $v$.}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{s_j^{(2)}}
+  {Divisor coordinate of a center copy}{Formal coordinate with values in the fixed classes of degree two}
+  {The component in degree two of the independent coordinate $s_j$ of the $j$th center copy on the target of the comparison, restricted to the classes fixed by $G$. These include the classes of all algebraic divisors of the center.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderDetail{proof-lem:hodge-fixed-comparison}{s_j^{(2)}}{fact}
+  {The factor $\exp(s_j^{(2)}\cdot d)$ distinguishes curve classes $d$ that the center Novikov map identifies.}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{D_k}
+  {Separating divisors}{Integral algebraic divisor classes}
+  {The intersections $D_k\cdot d$ distinguish the numerical curve classes in the proposed relation.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderDetail{proof-lem:hodge-fixed-comparison}{D_k}{fact}
+  {Their coordinates remain available on the fixed base. Restriction to an integral line in these coordinates that separates the exponent vectors gives an invertible Vandermonde matrix.}
+\ReaderUse{sec:hodge-conservation}{sec:atomic-one-step}{\delta^\sharp}
+\ReaderSymbol{sec:hodge-conservation}{N_E}
+  {Centered leading operator}{Endomorphism of the even part of a primary factor}
+  {Subtract the primary eigenvalue from the leading operator on the even part of $E$.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{N_E}{fact}
+  {A factor whose even part has rank two is retained only when $N_E\ne0$, $N_E^2=0$ and $\delta^\sharp(E)\ne0$.}
+\ReaderSymbol{sec:hodge-conservation}{E^\ev}
+  {Even part of a whole primary factor}{Vector space over a splitting extension of the generic coefficient field}
+  {The even-degree part of a whole primary factor $E$ of the full connection on the fixed base. The factor is retained when this part has rank two with $N_E^2=0\ne N_E$ and $\delta^\sharp(E)\ne0$, or when it has rank three.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{E^\ev}{fact}
+  {The selection rule is applied before extracting the odd representation.}
+\ReaderSymbol{sec:hodge-conservation}{E^\odd}
+  {Odd part of a whole primary factor}{Representation of the common group over a splitting extension of the generic coefficient field}
+  {The odd-degree part of a whole primary factor $E$: the image in odd cohomology of its projector, which commutes with $G$ on the fixed base. Its class $[E^\odd]$ in $R(G_\C)$ records its multiplicities in the simple representations of $G_\C$.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{E^\odd}{fact}
+  {The whole odd part is recorded, with no factor of one half.}
+\ReaderSymbol{sec:hodge-conservation}{\mathcal H_G}
+  {Selected Hodge representation class}{Element of the representation group $R(G_\C)$}
+  {For a variety $T$, the sum of the classes $[E^\odd]$ of the odd parts of the retained whole primary factors $E$ of its full connection on the fixed base. A factor is retained when its even part has rank two with $N_E^2=0\ne N_E$ and $\delta^\sharp(E)\ne0$, or rank three.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{\mathcal H_G}{type}
+  {It is a class of representations of $G_\C$, not a Hodge class in the cohomology of $T$. The sum carries no labels by eigenvalue or discriminant, so permuting splitting branches does not change it.}
+\ReaderDetail{sec:hodge-conservation}{\mathcal H_G}{fact}
+  {It is zero for smooth projective varieties of dimension at most two and is unchanged under birational maps of smooth projective fourfolds. For $X$ in the nine families, $\mathcal H_G(X)=[H^3(X,\Q)_\C]$ and $\mathcal H_G(X\times\PP^1)=2[H^3(X,\Q)_\C]$.}
+\ReaderSymbol{sec:hodge-conservation}{V_i}
+  {Simple representation}{Irreducible representation of $G_\C$}
+  {In the decomposition into isotypic summands each $V_i$ is paired with a multiplicity space $M_i$.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{V_i}{fact}
+  {An equivariant projector acts on $V_i\otimes M_i$ by the identity on $V_i$ and an idempotent on $M_i$.}
+\ReaderSymbol{sec:hodge-conservation}{M_i}
+  {Multiplicity space}{Vector space paired with $V_i$}
+  {The rank of the projector on this space counts the copies of $V_i$ in its image.}
+  {}
+  {sec:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{M_i}{fact}
+  {For a separated projector continued over a connected germ of the fixed base, this rank is locally constant and hence constant.}
+\ReaderSymbol{sec:hodge-conservation}{H^\odd(X)}
+  {Odd cohomology of the threefold}{Sum of the odd-degree cohomology groups}
+  {For these Fano threefolds the only odd cohomology is in degree three.}
+  {}
+  {prop:fano-endpoints}
+\ReaderDetail{sec:hodge-conservation}{H^\odd(X)}{fact}
+  {All rank-one complements have zero odd part, so the retained factor carries the full third cohomology.}
+\ReaderSymbol{sec:hodge-conservation}{H^3(X,\Q)_\C}
+  {Complexified third cohomology}{Complex representation of $G_\C$}
+  {Extend the rational third cohomology to the complex numbers while keeping the common group action.}
+  {}
+  {thm:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{H^3(X,\Q)_\C}{fact}
+  {Square brackets denote its class in $R(G_\C)$. For $X$ in the nine families, $\mathcal H_G(X)$ is this class and $\mathcal H_G(X\times\PP^1)$ is twice this class.}
+\ReaderSymbol{sec:hodge-conservation}{H^3(Y,\Q)_\C}
+  {Complexified third cohomology of the partner}{Complex representation of $G_\C$}
+  {The third cohomology of $Y$ after extending scalars from the rationals to the complex numbers.}
+  {}
+  {thm:hodge-conservation}
+\ReaderDetail{sec:hodge-conservation}{H^3(Y,\Q)_\C}{fact}
+  {The proof of the theorem shows $2[H^3(X,\Q)_\C]=2[H^3(Y,\Q)_\C]$ in $R(G_\C)$ and cancels the factor two.}
+\ReaderSymbol{proof-thm:hodge-conservation}{V}
+  {Source Hodge structure}{Rational Hodge structure of pure weight three}
+  {The rational Hodge structure $H^3(X,\Q)$, regarded as a representation of the common group $G$. It is not one of the simple representations $V_i$ used earlier in the section.}
+  {}
+  {thm:hodge-conservation}
+\ReaderDetail{proof-thm:hodge-conservation}{V}{fact}
+  {The weight fixes the sum of the Hodge indices at three and the circle records their difference, so a rational $G$-equivariant map from $V$ to $W$ is a morphism of rational Hodge structures.}
+\ReaderSymbol{proof-thm:hodge-conservation}{W}
+  {Target Hodge structure}{Rational Hodge structure of pure weight three}
+  {The rational Hodge structure $H^3(Y,\Q)$, regarded as a representation of the common group $G$.}
+  {}
+  {thm:hodge-conservation}
+\ReaderDetail{proof-thm:hodge-conservation}{W}{fact}
+  {The determinant argument finds an invertible rational equivariant map from $V$ to $W$.}
+\ReaderSymbol{proof-thm:hodge-conservation}{\Hom_G(V,W)}
+  {Equivariant maps}{Rational vector space}
+  {The linear maps from $V$ to $W$ commuting with the common group action are exactly the rational Hodge maps in this weight.}
+  {}
+  {thm:hodge-conservation}
+\ReaderDetail{proof-thm:hodge-conservation}{\Hom_G(V,W)}{fact}
+  {The determinant is a polynomial function on this space. It is nonzero because the complexified space contains an isomorphism, so it does not vanish at some rational point. That point is a rational Hodge isomorphism.}
+\ReaderSymbol{proof-thm:hodge-conservation}{\Hom_{G_\C}(V_\C,W_\C)}
+  {Complex equivariant maps}{Complex vector space}
+  {The complex linear maps from $V_\C=V\otimes_\Q\C$ to $W_\C=W\otimes_\Q\C$ that commute with $G_\C$. It equals $\Hom_G(V,W)\otimes_\Q\C$, because equivariant maps commute with extension of scalars.}
+  {}
+  {thm:hodge-conservation}
+\ReaderDetail{proof-thm:hodge-conservation}{\Hom_{G_\C}(V_\C,W_\C)}{fact}
+  {An invertible element here witnesses that the determinant polynomial is nonzero.}
+
+% Section 8. Keep the asymmetric genericity hypotheses visible.
+\ReaderSymbol{cor:generic-cancellation}{X}
+  {Very general hypersurface}{Smooth complex cubic or quartic threefold}
+  {A very general smooth hypersurface of degree three or four in $\PP^4$. It belongs to one of the nine families, so Hodge conservation applies to it.}
+  {}
+  {cor:generic-cancellation}
+\ReaderDetail{cor:generic-cancellation}{X}{fact}
+  {The very-general hypothesis is that of the rational generic Torelli theorem, which recovers $X$ from the rational Hodge structure on $H^3$.}
+\ReaderSymbol{cor:generic-cancellation}{Y}
+  {Comparison hypersurface}{Smooth complex threefold in projective four-space}
+  {The comparison may be any smooth hypersurface of the same degree as $X$.}
+  {}
+  {cor:generic-cancellation}
+\ReaderDetail{cor:generic-cancellation}{Y}{fact}
+  {It is not assumed to be very general.}
+\ReaderSymbol{cor:generic-cancellation}{\PP^4}
+  {Ambient projective space}{Complex projective space of dimension four}
+  {The hypersurfaces $X$ and $Y$ each have dimension three in this space.}
+  {}
+  {cor:generic-cancellation}
+\ReaderSymbol{sec:torelli}{X\cong Y}
+  {Isomorphism of the hypersurfaces}{Statement}
+  {The threefolds $X$ and $Y$ are isomorphic as algebraic varieties.}
+  {}
+  {cor:generic-cancellation}
+\ReaderDetail{sec:torelli}{X\cong Y}{fact}
+  {By the corollary, for a very general $X$ this holds exactly when $X\times\PP^1$ and $Y\times\PP^1$ are birational.}
+
+\ReaderUse{sec:general-operations}{sec:introduction}{z}
+\ReaderUse{sec:general-operations}{sec:blowup-centers}{q_{\mathrm{exc}}}
+\ReaderSymbol{sec:general-operations}{\PP_Y(V)}
+  {Projective bundle}{Smooth projective variety}
+  {The projective bundle of a vector bundle $V$ of rank $r$ on the smooth projective variety $Y$. Its fibers are projective spaces of dimension $r-1$.}
+  {}
+  {prop:intrinsic-count-formulas}
+\ReaderDetail{sec:general-operations}{\PP_Y(V)}{fact}
+  {Each of the two counts satisfies $I(\PP_Y(V))=rI(Y)$.}
+\ReaderSymbol{sec:general-operations}{c}
+  {Center codimension}{Positive integer}
+  {The codimension of the smooth center $Z$ in $Y$. Iritani's blowup comparison has one ambient summand and $c-1$ center summands, indexed by $j=0,\ldots,c-2$.}
+  {}
+  {prop:intrinsic-count-formulas}
+\ReaderDetail{sec:general-operations}{c}{restriction}
+  {The comparison and the center corrections are used for $c\ge2$. A blowup along a divisor is an isomorphism.}
+\ReaderDetail{sec:general-operations}{c}{fact}
+  {For a disconnected center the blowup formulas are applied to each component.}
+\ReaderSymbol{sec:general-operations}{r}
+  {Bundle rank}{Positive integer}
+  {The rank of the vector bundle $V$ on $Y$. The comparison of Iritani and Koto decomposes the quantum $D$-module of $\PP_Y(V)$ into $r$ copies of that of $Y$.}
+  {}
+  {prop:intrinsic-count-formulas}
+\ReaderDetail{sec:general-operations}{r}{restriction}
+  {Iritani and Koto state their theorem for $r\ge2$. For $r=1$ the projective bundle is $Y$ and the bundle formula is trivial.}
+\ReaderDetail{sec:general-operations}{r}{fact}
+  {The fibers of the projective bundle have dimension $r-1$, and the comparison map is homogeneous of degree $-(r-1)$.}
+\ReaderSymbol{sec:general-operations}{\mathfrak s}
+  {Ramification index of the blowup comparison}{Positive integer}
+  {The index of the root of the exceptional variable in Iritani's blowup comparison: the comparison is defined over Laurent series in $q_{\mathrm{exc}}^{-1/\mathfrak s}$.}
+  {}
+  {sec:general-operations}
+\ReaderDetail{sec:general-operations}{\mathfrak s}{fact}
+  {It equals $c-1$ when the codimension $c$ of the center is even and $2(c-1)$ when $c$ is odd.}
+\ReaderSymbol{sec:general-operations}{\mathcal T}
+  {Block type}{Choice of the structures that a block retains}
+  {The structures that a block is taken to carry when blocks are compared. Two blocks have the same class when a regular isomorphism between them preserves these structures.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{\mathcal T}{fact}
+  {For the two counts a block keeps its connection, its pairing and its centered Euler operator, and no absolute cohomological grading.}
+\ReaderDetail{sec:general-operations}{\mathcal T}{restriction}
+  {When the type includes a grading, an additive invariant must also be preserved by the grading suspensions recorded in the quantum comparisons.}
+\ReaderSymbol{sec:general-operations}{\mathcal L_{\mathcal T}}
+  {Monoid of block multisets}{Free commutative monoid}
+  {The monoid of finite multisets of regular-isomorphism classes of blocks of type $\mathcal T$. Its addition is the union of multisets.}
+  {}
+  {thm:marker-ledger}
+\ReaderSymbol{sec:general-operations}{\mathcal B_{\mathcal T}}
+  {Block multiset}{Element of $\mathcal L_{\mathcal T}$}
+  {For a smooth projective variety $Y$, $\mathcal B_{\mathcal T}(Y)$ is the multiset of the classes of the generic even blocks of $Y$, taken with the structures of the block type $\mathcal T$.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{\mathcal B_{\mathcal T}}{fact}
+  {In $\mathcal B_{\mathcal T}(Z;\omega_j)$ the blocks are those of the center $Z$ in the $j$th center summand of the blowup comparison, taken with the data of the occurrence $\omega_j$.}
+\ReaderSymbol{sec:general-operations}{w}
+  {Additive invariant}{Homomorphism of commutative monoids}
+  {A homomorphism from the monoid $\mathcal L_{\mathcal T}$ of block multisets to a commutative monoid $A$. Its value on a multiset is the sum of its values on the block classes in it.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{w}{restriction}
+  {The birational invariance criterion assumes that $w$ is unchanged by the allowed regular scalar extensions and formal coordinate changes.}
+\ReaderSymbol{sec:general-operations}{I_w}
+  {Value of the invariant on a variety}{Element of $A$}
+  {For a smooth projective variety $Y$, $I_w(Y)=w(\mathcal B_{\mathcal T}(Y))$ is the value of the additive invariant $w$ on the block multiset of $Y$.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{I_w}{fact}
+  {The exponent count and the lattice count have this form, with values in the nonnegative integers.}
+\ReaderDetail{sec:general-operations}{I_w}{fact}
+  {If $I_w$ satisfies the blowup formula and the correction of every smooth center of dimension at most $d-2$ is zero, then $I_w$ is a birational invariant of smooth projective varieties of dimension $d$.}
+\ReaderSymbol{sec:general-operations}{A}
+  {Target of the invariant}{Commutative monoid}
+  {The commutative monoid in which the additive invariant $w$ takes its values. It need not admit subtraction.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{A}{fact}
+  {The proof of the birational invariance criterion uses no subtraction: every center correction is zero, so no step of a weak factorization changes the value.}
+\ReaderSymbol{sec:general-operations}{\omega_j}
+  {Center occurrence}{Tuple attached to a blowup}
+  {The tuple $(\beta,Z,j,\varsigma_j)$: the blowup morphism, its center, the index $j$ of a center summand and the reconstruction parameter of that summand.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{\omega_j}{fact}
+  {There is one for each center summand, $0\le j\le c-2$, and the data of each are retained separately.}
+\ReaderSymbol{sec:general-operations}{\beta}
+  {Blowup morphism}{Morphism from $\Bl_ZY$ to $Y$}
+  {The blowup of $Y$ along a smooth center $Z$ of codimension $c\ge2$. It is the first entry of a center occurrence $\omega_j$.}
+  {}
+  {thm:marker-ledger}
+\ReaderSymbol{sec:general-operations}{\varsigma_j}
+  {Reconstruction parameter}{Formal map to the cohomology of the center or of the base}
+  {In the additive formulation, the parameter of the $j$th center summand in Iritani's blowup comparison, for $0\le j\le c-2$: the bulk parameter of the center $Z$ at which that summand is taken, as a function of the bulk parameter of the blowup. In the paragraph on parity, the corresponding map of Iritani and Koto for a projective bundle, for $0\le j\le r-1$: the bulk parameter of the base $Y$ at which the $j$th copy is taken, as a function of $\widehat\tau$.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{\varsigma_j}{fact}
+  {Each of these maps is homogeneous of degree two.}
+\ReaderDetail{sec:general-operations}{\varsigma_j}{fact}
+  {The $c-1$ center summands are taken at different parameters.}
+\ReaderDetail{sec:general-operations}{\varsigma_j}{fact}
+  {Together with the blowup $\beta$ it determines the coefficient map $\iota_j$ of the faithful center base change.}
+\ReaderSymbol{sec:general-operations}{c_w}
+  {Center correction}{Element of $A$}
+  {For a center occurrence $\omega_j$, $c_w(\omega_j)=w(\mathcal B_{\mathcal T}(Z;\omega_j))$ is the value of $w$ on the blocks of the $j$th center summand. The blowup formula adds these values to $I_w(Y)$.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{c_w}{fact}
+  {Two occurrences can have the same correction without having the same block multiset.}
+\ReaderSymbol{sec:general-operations}{d}
+  {Ambient dimension}{Integer}
+  {The criterion compares smooth projective varieties of dimension $d$.}
+  {}
+  {thm:marker-ledger}
+\ReaderDetail{sec:general-operations}{d}{fact}
+  {The centers of a weak factorization between varieties of dimension $d$ have codimension at least two, hence dimension at most $d-2$.}
+\ReaderUse{sec:motivic}{sec:general-operations}{\PP_Y(V)}
+\ReaderUse{sec:motivic}{sec:blowup-centers}{\Bl_ZY}
+\ReaderUse{sec:motivic}{paper-start}{\PP^1}
+\ReaderSymbol{sec:motivic}{G_{\mathrm{disc}}}
+  {Spectrum group}{Free abelian group}
+  {The free abelian group $\bigoplus_{\delta\in\mathcal D}\Z e_\delta$ with one basis element $e_\delta$ for each allowed discriminant $\delta$ in $\mathcal D$. The discriminant spectrum takes its values in it.}
+  {}
+  {sec:motivic}
+\ReaderDetail{sec:motivic}{G_{\mathrm{disc}}}{fact}
+  {Only finitely many coefficients in any one element are nonzero.}
+\ReaderSymbol{sec:motivic}{e_\delta}
+  {Discriminant basis element}{Basis element of $G_{\mathrm{disc}}$ or $G_{\mathrm{disc,lat}}$}
+  {The basis element indexed by the discriminant $\delta$. Each counted block with residue discriminant $\delta$ contributes one copy of it to the spectrum of its variety.}
+  {}
+  {sec:motivic}
+\ReaderAlias{sec:motivic}{e_\delta}{e_{\delta^\sharp(E)}}
+\ReaderAlias{sec:motivic}{e_\delta}{e_{\delta_d}}
+\ReaderDetail{sec:motivic}{e_\delta}{fact}
+  {Its augmentation is one.}
+\ReaderSymbol{sec:motivic}{e_{4/9}}
+  {Cubic basis element}{Basis element of $G_{\mathrm{disc}}$}
+  {The basis element $e_\delta$ at $\delta=4/9$, the residue discriminant of the single counted block of a smooth cubic threefold.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderDetail{sec:motivic}{e_{4/9}}{fact}
+  {In the factorization formula its coefficient counts contributions of centers with multiplicity. It does not count distinct centers, and it does not identify a center as a cubic threefold.}
+\ReaderSymbol{sec:motivic}{\epsilon}
+  {Augmentation}{Homomorphism from $G_{\mathrm{disc}}$ to $\Z$}
+  {The homomorphism that sends every basis element $e_\delta$ to one, so that it adds the coefficients of an element. It sends the discriminant spectrum of a variety to its exponent count.}
+  {}
+  {sec:motivic}
+\ReaderDetail{sec:motivic}{\epsilon}{fact}
+  {It forgets which discriminants occur.}
+\ReaderSymbol{sec:motivic}{\mathcal D_{\mathrm{lat}}}
+  {Allowed lattice discriminants}{Subset of the complex numbers}
+  {The set of nonzero complex numbers. It takes the place of $\mathcal D$ when the lattice count is used: the lattice rule excludes only the discriminant zero.}
+  {}
+  {sec:motivic}
+\ReaderDetail{sec:motivic}{\mathcal D_{\mathrm{lat}}}{fact}
+  {A nonzero square of an integer lies in this set, although the two exponent classes then agree modulo integers. The index-two family of degree two, with discriminant one, is an example.}
+\ReaderSymbol{sec:motivic}{\mathfrak S_{\mathrm{lat}}}
+  {Lattice spectrum}{Element of $G_{\mathrm{disc,lat}}$}
+  {The sum of the basis elements $e_{\delta^\sharp(E)}$ over the eligible blocks $E$ of a variety with $\delta^\sharp(E)\ne0$, which are the blocks that the lattice count counts.}
+  {}
+  {sec:motivic}
+\ReaderDetail{sec:motivic}{\mathfrak S_{\mathrm{lat}}}{fact}
+  {For a Fano threefold $V_d$ of Picard rank one, index two and degree $d=1,2,3$, the lattice spectrum of $V_d\times\PP^1$ is $2e_{\delta_d}$. The three values differ, so these fourfolds are not birational to one another across degrees.}
+\ReaderDetail{sec:motivic}{\mathfrak S_{\mathrm{lat}}}{fact}
+  {It records the discriminant of the canonical modified residue, which the exponent classes modulo integers do not determine: the index-two families of degrees one and three have the same classes and the discriminants $16/9$ and $4/9$.}
+\ReaderSymbol{sec:motivic}{G_{\mathrm{disc,lat}}}
+  {Lattice spectrum group}{Free abelian group}
+  {This is the group of finite integer combinations of generators indexed by nonzero discriminants.}
+  {}
+  {sec:motivic}
+\ReaderDetail{sec:motivic}{G_{\mathrm{disc,lat}}}{fact}
+  {It contains $G_{\mathrm{disc}}$ and has in addition a basis element for the square of every nonzero integer.}
+\ReaderSymbol{sec:motivic}{\epsilon_{\mathrm{lat}}}
+  {Lattice augmentation}{Homomorphism from $G_{\mathrm{disc,lat}}$ to $\Z$}
+  {The homomorphism that sends every basis element of $G_{\mathrm{disc,lat}}$ to one.}
+  {}
+  {sec:motivic}
+\ReaderDetail{sec:motivic}{\epsilon_{\mathrm{lat}}}{fact}
+  {It sends the lattice spectrum of a smooth projective variety to its lattice count.}
+\ReaderSymbol{sec:motivic}{\delta_d}
+  {Discriminant of the index-two family}{Rational number}
+  {The residue discriminant of the repeated rank-two block of a Fano threefold of Picard rank one, index two and degree $d$: $\delta_1=16/9$, $\delta_2=1$ and $\delta_3=4/9$.}
+  {}
+  {sec:motivic}
+\ReaderAlias{sec:motivic}{\delta_d}{\delta_1}
+\ReaderAlias{sec:motivic}{\delta_d}{\delta_2}
+\ReaderAlias{sec:motivic}{\delta_d}{\delta_3}
+\ReaderDetail{sec:motivic}{\delta_d}{fact}
+  {Degrees one and three have the same unordered pair of exponent classes modulo integers and different discriminants.}
+\ReaderSymbol{sec:motivic}{K_0(\operatorname{Var}_{\C})}
+  {Grothendieck ring of varieties}{Commutative ring}
+  {The abelian group generated by the isomorphism classes of complex varieties, in which the class of a variety is the sum of the classes of a closed subvariety and of its complement. The product of varieties makes it a ring. Square brackets denote the class of a variety. The paper uses the additive group of its quotient by the ideal generated by $\mathbb L-1$.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderDetail{sec:motivic}{K_0(\operatorname{Var}_{\C})}{fact}
+  {By a theorem of Bittner it is generated as a group by the classes of smooth projective varieties, subject to the relations that the empty variety has class zero and that the class of a blowup minus the class of its exceptional divisor equals the class of the variety minus the class of the center.}
+\ReaderSymbol{sec:motivic}{\mathbb L}
+  {Affine-line class}{Class in the Grothendieck ring}
+  {This is the class of the affine line over $\C$.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderDetail{sec:motivic}{\mathbb L}{fact}
+  {In the quotient by $\mathbb L-1$ it equals $1$, the class of a point.}
+\ReaderSymbol{sec:motivic}{\mathcal S}
+  {Additive extension of the spectrum}{Homomorphism of abelian groups}
+  {The unique additive homomorphism from $K_0(\operatorname{Var}_{\C})/(\mathbb L-1)$ to $G_{\mathrm{disc}}$ whose value on the class of a smooth projective variety is its discriminant spectrum $\mathfrak S$.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderDetail{sec:motivic}{\mathcal S}{fact}
+  {It is additive only. Its value on the class of a point is zero, and on the class of a smooth cubic threefold it is $e_{4/9}$.}
+\ReaderSymbol{sec:motivic}{\mathcal I}
+  {Additive extension of the exponent count}{Homomorphism of abelian groups to $\Z$}
+  {The composite $\epsilon\mathcal S$: the unique additive homomorphism from $K_0(\operatorname{Var}_{\C})/(\mathbb L-1)$ to $\Z$ whose value on the class of a smooth projective variety is its exponent count.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderDetail{sec:motivic}{\mathcal I}{fact}
+  {It is not a birational invariant in dimension five: for a cubic threefold $X$ in a hyperplane of $\PP^5$, its values on $\Bl_X\PP^5$ and on $\PP^5$ are one and zero. It does not factor through the Hodge--Deligne polynomial.}
+\ReaderDetail{sec:motivic}{\mathcal I}{fact}
+  {Its value is zero on the class of a point and on $\mathbb L$, and one on the class of a smooth cubic threefold, so it is not multiplicative.}
+\ReaderSymbol{sec:motivic}{\mathcal S_{\mathrm{lat}}}
+  {Additive extension of the lattice spectrum}{Homomorphism of abelian groups}
+  {The unique additive homomorphism from $K_0(\operatorname{Var}_{\C})/(\mathbb L-1)$ to $G_{\mathrm{disc,lat}}$ whose value on the class of a smooth projective variety is its lattice spectrum $\mathfrak S_{\mathrm{lat}}$.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderDetail{sec:motivic}{\mathcal S_{\mathrm{lat}}}{fact}
+  {Its composite with $\epsilon_{\mathrm{lat}}$ is $\mathcal I_{\mathrm{lat}}$.}
+\ReaderSymbol{sec:motivic}{\mathcal I_{\mathrm{lat}}}
+  {Additive extension of the lattice count}{Homomorphism of abelian groups to $\Z$}
+  {The composite $\epsilon_{\mathrm{lat}}\mathcal S_{\mathrm{lat}}$: the unique additive homomorphism from $K_0(\operatorname{Var}_{\C})/(\mathbb L-1)$ to $\Z$ whose value on the class of a smooth projective variety is its lattice count.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderSymbol{sec:motivic}{\Bl_pX}
+  {Cubic threefold blown up at a point}{Smooth projective threefold}
+  {The blowup of a smooth cubic threefold $X$ at a point $p$. A point center contributes zero, so the value of $\mathcal I$ on it is that of $X$, namely one.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderDetail{sec:motivic}{\Bl_pX}{fact}
+  {It has the same Hodge diamond as $\Bl_C\PP^3$, with $h^{1,1}=h^{2,2}=2$ and $h^{2,1}=h^{1,2}=5$, while the values of $\mathcal I$ on the two are one and zero.}
+\ReaderSymbol{sec:motivic}{\Bl_C\PP^3}
+  {Projective space blown up along a curve}{Smooth projective threefold}
+  {The blowup of $\PP^3$ along a smooth curve $C$ of bidegree $(2,6)$ on a quadric surface $\PP^1\times\PP^1$ in $\PP^3$.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderDetail{sec:motivic}{\Bl_C\PP^3}{fact}
+  {The curve has genus five. A curve center contributes zero, so the value of $\mathcal I$ on this blowup is that of $\PP^3$, namely zero.}
+\ReaderSymbol{sec:motivic}{c_Z}
+  {Codimension of a center of the factorization}{Integer at least two}
+  {The codimension of the connected center $Z$ of one blowup or blowdown in the weak factorization. That step changes the spectrum by $(c_Z-1)\mathfrak S(Z)$.}
+  {}
+  {cor:factorization-spectrum}
+\ReaderDetail{sec:motivic}{c_Z}{fact}
+  {With the arrows oriented from $X\times\PP^m$ to $\PP^{m+3}$, the centers of blowdowns enter the formula with a plus sign and those of blowups with a minus sign.}
+\ReaderSymbol{sec:motivic}{m}
+  {Dimension of the projective factor}{Nonnegative integer}
+  {The dimension of the projective space in the product $X\times\PP^m$ of a smooth cubic threefold $X$. A rationalization is a birational map from this product to $\PP^{m+3}$.}
+  {}
+  {cor:factorization-spectrum}
+\ReaderDetail{sec:motivic}{m}{fact}
+  {The corollary does not assert that a rationalization exists. It constrains the centers of every weak factorization of one. The spectrum of $X\times\PP^m$ is $(m+1)e_{4/9}$.}
+\ReaderSymbol{sec:motivic}{E_{ij}}
+  {Matrix unit}{Three-by-three matrix}
+  {The matrix with a one in row $i$, column $j$, and zeros elsewhere.}
+  {}
+  {sec:motivic}
+\ReaderAlias{sec:motivic}{E_{ij}}{E_{12}}
+\ReaderAlias{sec:motivic}{E_{ij}}{E_{23}}
+\ReaderAlias{sec:motivic}{E_{ij}}{E_{21}}
+\ReaderAlias{sec:motivic}{E_{ij}}{E_{32}}
+\ReaderDetail{sec:motivic}{E_{ij}}{fact}
+  {The matrix units are used in the rank-three example that marks the limit of the rank-two pairing argument.}
+\ReaderSymbol{sec:split-basis}{N}
+  {Nilpotent leading term}{Two-by-two matrix}
+  {The leading term of the zero block: the matrix of $U_X$ on its generalized eigenspace for the eigenvalue zero, in the frame given by the last two columns of $C$. Its only nonzero entry is the upper-right entry two.}
+  {}
+  {eq:cubic-shared-block-data}
+\ReaderDetail{sec:split-basis}{N}{fact}
+  {It is nonzero and satisfies $N^2=0$.}
+\ReaderSymbol{sec:split-basis}{A_0}
+  {Regular coefficient of the zero block}{Diagonal two-by-two matrix}
+  {The coefficient of $z$ in the equation for $z^2\partial_z$ on the zero block. After division by $z$ it is the regular coefficient of the centered block. Its diagonal entries are $-19/18$ and $19/18$.}
+  {}
+  {eq:cubic-shared-block-data}
+\ReaderDetail{sec:split-basis}{A_0}{fact}
+  {The modified residue uses its two diagonal entries, the upper-right entry of $N$ and the lower-left entry of $A_1$.}
+\ReaderSymbol{sec:split-basis}{A_1}
+  {First-order coefficient of the zero block}{Two-by-two matrix}
+  {The coefficient of $z^2$ in the equation for $z^2\partial_z$ on the zero block. It equals $B_{0+}(G_1)_{+0}+B_{0-}(G_1)_{-0}$, so all of it comes from the coupling of the zero block to the two eigenlines.}
+  {}
+  {eq:cubic-shared-block-data}
+\ReaderDetail{sec:split-basis}{A_1}{fact}
+  {Its lower-left entry $-8/81$ is the lower-left entry of the modified residue $R_X$. Finding it needs only the first gauge coefficient $G_1$.}
+\ReaderSymbol{sec:split-basis}{\widetilde y}
+  {Transformed unknown}{Column in the split frame}
+  {The change of variables is $y=CG(z)\widetilde y$.}
+  {}
+  {eq:cubic-integral-block-reduction}
+\ReaderAlias{sec:split-basis}{\widetilde y}{\widetilde y_+,\widetilde y_-,\widetilde y_3,\widetilde y_4}
+\ReaderDetail{sec:split-basis}{\widetilde y}{fact}
+  {The components $\widetilde y_+$ and $\widetilde y_-$ belong to the eigenvalues $6r$ and $-6r$, and $\widetilde y_3$, $\widetilde y_4$ to the zero block.}
+\ReaderSymbol{sec:split-basis}{C}
+  {Splitting matrix}{Invertible four-by-four matrix}
+  {The change of basis from the powers of the hyperplane class to a frame adapted to $U_X$. Its first two columns are eigenvectors for $6r$ and $-6r$. Its last two columns span the generalized eigenspace for zero, and $U_X$ sends the fourth column to twice the third.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderDetail{sec:split-basis}{C}{fact}
+  {Its determinant is $-486r^5$, so it is invertible once $q$ is inverted.}
+\ReaderSymbol{sec:split-basis}{J}
+  {Leading matrix in the split frame}{Block diagonal four-by-four matrix}
+  {The matrix $C^{-1}U_XC$. Its blocks for the partition $1\mid1\mid2$ are $6r$, $-6r$ and $N$.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderDetail{sec:split-basis}{J}{fact}
+  {Its three blocks have the distinct eigenvalues $6r$, $-6r$ and zero, so the Sylvester equations between different blocks have unique solutions.}
+\ReaderSymbol{sec:split-basis}{B}
+  {Grading in the split frame}{Four-by-four matrix}
+  {The matrix $C^{-1}D_XC$, the grading term $D_X$ in the frame given by the columns of $C$. It is not block diagonal. Its diagonal blocks are those of $\widehat A_0$, and its off-diagonal blocks determine $G_1$ through the first Sylvester equations.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderDetail{sec:split-basis}{B}{fact}
+  {Its blocks $B_{0+}$ and $B_{0-}$, which couple the zero block to the two eigenlines, produce $A_1$.}
+\ReaderSymbol{sec:split-basis}{G(z)}
+  {Normalized gauge}{Power series in $z$ with matrix coefficients}
+  {The change of frame $G(z)=I+\sum_{n\ge1}G_nz^n$, with every $G_n$ block off-diagonal, that makes the equation block diagonal for the partition $1\mid1\mid2$. It and its inverse are regular in $z$.}
+  {}
+  {eq:cubic-integral-block-gauge}
+\ReaderSymbol{sec:split-basis}{G_n}
+  {Gauge coefficient}{Block off-diagonal matrix}
+  {This is the coefficient of $z^n$ in the normalized gauge.}
+  {}
+  {eq:cubic-integral-block-gauge}
+\ReaderDetail{sec:split-basis}{G_n}{fact}
+  {Its blocks are the unique solutions of Sylvester equations between blocks of $J$ with disjoint spectra.}
+\ReaderSymbol{sec:split-basis}{G_1}
+  {First gauge coefficient}{Block off-diagonal four-by-four matrix}
+  {The coefficient of $z$ in $G(z)$. Its blocks are the solutions of the first Sylvester equations $J_i(G_1)_{ij}-(G_1)_{ij}J_j=-B_{ij}$ for $i\ne j$.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderDetail{sec:split-basis}{G_1}{fact}
+  {The zero block of $BG_1$ is $A_1$.}
+\ReaderSymbol{sec:split-basis}{G_2}
+  {Second gauge coefficient}{Block off-diagonal matrix}
+  {This is the coefficient of $z^2$ in the normalized gauge.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderDetail{sec:split-basis}{G_2}{fact}
+  {The diagonal blocks of $[J,G_2]$ vanish. No explicit solution for $G_2$ is needed here.}
+\ReaderSymbol{sec:split-basis}{\widehat A_0}
+  {First transformed coefficient}{Block diagonal four-by-four matrix}
+  {The coefficient of $z$ in the equation for $\widetilde y$, whose coefficient is $J+z\widehat A_0+z^2\widehat A_1+\cdots$. Its diagonal blocks are those of $B$.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderDetail{sec:split-basis}{\widehat A_0}{fact}
+  {Its zero-primary block is $A_0$.}
+\ReaderSymbol{sec:split-basis}{\widehat A_1}
+  {Transformed second coefficient}{Four-by-four block diagonal matrix}
+  {This is the coefficient of $z^2$ after applying the formal gauge.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderDetail{sec:split-basis}{\widehat A_1}{fact}
+  {Its zero-primary block is $A_1$.}
+\ReaderSymbol{sec:fano-data}{t}
+  {Anticanonical-degree parameter}{Formal parameter}
+  {The Novikov variable that records the degree of a curve class against the anticanonical class. The table gives $U$ at $t=1$. For general $t$ the entry in row $i$ and column $j$ is multiplied by $t^{j-i+1}$.}
+  {}
+  {sec:fano-data}
+\ReaderDetail{sec:fano-data}{t}{fact}
+  {For index two the integral Novikov parameter is $q=t^2$.}
+\ReaderSymbol{sec:fano-data}{q}
+  {Novikov variable}{Formal variable}
+  {In index two, the integral Novikov variable, with $q=t^2$. In the comparison of periods for the families of index one it is the variable of the period $G$ and of the matrix $M(q)$; there it records anticanonical degree, as $t$ does.}
+  {}
+  {sec:fano-data}
+\ReaderDetail{sec:fano-data}{q}{fact}
+  {The table itself is evaluated at parameter one.}
+\ReaderSymbol{sec:fano-data}{J}
+  {Leading matrix}{Block diagonal four-by-four matrix}
+  {The matrix of $U$ in a frame that consists of a Jordan chain for the repeated rank-two factor and a frame of a complementary invariant subspace.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{B}
+  {Grading coefficient}{Matrix in the chosen frame}
+  {This is the grading term in the frame used for the repeated factor.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{B_{\rm off}}
+  {Off-diagonal grading term}{Off-block part of $B$}
+  {It supplies the inhomogeneous term in the equation $[J,G_1]+B_{\rm off}=0$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{G_1}
+  {First regular gauge coefficient}{Block off-diagonal four-by-four matrix}
+  {The coefficient of $z$ in the regular gauge that splits off the repeated factor: the block off-diagonal solution of $[J,G_1]+B_{\rm off}=0$.}
+  {}
+  {sec:fano-data}
+\ReaderDetail{sec:fano-data}{G_1}{fact}
+  {The diagonal blocks of the coefficient of $z^2$ in the transformed equation are those of $BG_1$, because the derivative term $-G_1$ is off-diagonal.}
+\ReaderSymbol{sec:fano-data}{\PP(1,1,1,1,3)}
+  {Weighted projective space}{Four-dimensional ambient space}
+  {The five homogeneous coordinates have weights $1,1,1,1,3$.}
+  {}
+  {sec:fano-data}
+\ReaderDetail{sec:fano-data}{\PP(1,1,1,1,3)}{fact}
+  {The family of genus two consists of the smooth sextic hypersurfaces in this space.}
+\ReaderSymbol{sec:fano-data}{\PP(1,1,1,1,1,2)}
+  {Weighted projective space}{Five-dimensional ambient space}
+  {There are five coordinates of weight one and one of weight two.}
+  {}
+  {sec:fano-data}
+\ReaderDetail{sec:fano-data}{\PP(1,1,1,1,1,2)}{fact}
+  {The quartic threefolds and the special members of genus three are the smooth complete intersections of degrees two and four in this space. When the equation of degree two contains the coordinate of weight two, eliminating that coordinate gives a quartic.}
+\ReaderSymbol{sec:arithmetic-partners}{K}
+  {Base field}{Finitely generated subfield of $\C$}
+  {The initial smooth cubic threefold is defined over $K$.}
+  {}
+  {cor:bounded-degree-partners}
+\ReaderDetail{sec:arithmetic-partners}{K}{fact}
+  {It is fixed, while the fields $L$ of the partners vary.}
+\ReaderSymbol{sec:arithmetic-partners}{\overline K}
+  {Algebraic closure}{Algebraically closed field}
+  {The algebraic closure of $K$ in $\C$. The cubics are compared after base change to it, and the isogenies of the proof are defined over it.}
+  {}
+  {cor:bounded-degree-partners}
+\ReaderDetail{sec:arithmetic-partners}{\overline K}{fact}
+  {The corollary counts isomorphism classes over $\overline K$. It says nothing on the number of forms over $K$ in one such class.}
+\ReaderSymbol{sec:arithmetic-partners}{X/K}
+  {Initial cubic}{Smooth cubic threefold over $K$}
+  {The fixed variety determines the arithmetic intermediate Jacobian $A$.}
+  {}
+  {cor:bounded-degree-partners}
+\ReaderDetail{sec:arithmetic-partners}{X/K}{fact}
+  {Only the partner and its field of definition vary.}
+\ReaderSymbol{sec:arithmetic-partners}{Y/L}
+  {Partner cubic}{Smooth cubic threefold over $L$}
+  {The partner is defined over a finite extension of $K$ of degree at most $D$.}
+  {}
+  {cor:bounded-degree-partners}
+\ReaderDetail{sec:arithmetic-partners}{Y/L}{fact}
+  {It is a partner of $X$: the products $X_{\overline K}\times\PP^1$ and $Y_{\overline K}\times\PP^1$ are birational.}
+\ReaderSymbol{sec:arithmetic-partners}{X_{\overline K}}
+  {Geometric initial cubic}{Smooth cubic threefold over $\overline K$}
+  {The base change of $X$ from $K$ to $\overline K$.}
+  {}
+  {cor:bounded-degree-partners}
+\ReaderDetail{sec:arithmetic-partners}{X_{\overline K}}{fact}
+  {The hypothesis is that $X_{\overline K}\times\PP^1$ and $Y_{\overline K}\times\PP^1$ are birational.}
+\ReaderSymbol{sec:arithmetic-partners}{Y_{\overline K}}
+  {Geometric partner}{Smooth cubic threefold over $\overline K$}
+  {The base change of $Y$ from $L$ to $\overline K$.}
+  {}
+  {cor:bounded-degree-partners}
+\ReaderDetail{sec:arithmetic-partners}{Y_{\overline K}}{fact}
+  {The corollary counts the isomorphism classes of these varieties.}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{A}
+  {Fixed intermediate Jacobian}{Abelian variety over $K$}
+  {This is the arithmetic intermediate Jacobian $J(X)$ of the initial cubic.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderDetail{proof-cor:bounded-degree-partners}{A}{fact}
+  {The intermediate Jacobian of every partner is isogenous to it over $\overline K$.}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{J(Y)}
+  {Partner intermediate Jacobian}{Abelian variety over $L$}
+  {Hodge conservation gives an isogeny with $A$ after extension of scalars.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderDetail{proof-cor:bounded-degree-partners}{J(Y)}{fact}
+  {Together with its principal polarization it determines the geometric isomorphism class of $Y$, by the Torelli theorem for cubic threefolds.}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{A_{\overline K}}
+  {Geometric Jacobian}{Abelian variety over $\overline K$}
+  {The base change of $A$ to $\overline K$. The isogeny of bounded degree goes from it to the base change of $J(Y)$.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderDetail{proof-cor:bounded-degree-partners}{A_{\overline K}}{fact}
+  {This isogeny is defined over $\overline K$. It need not be defined over an extension of $K$ of degree at most $D$.}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{c(A,K)D^\kappa}
+  {Isogeny degree bound}{Upper bound for the degree of an isogeny}
+  {The bound of the cited isogeny theorem of Orr for an isogeny from $A_{\overline K}$. The constant $c(A,K)$ depends on $A$ and $K$, and $\kappa$ depends only on the dimension of $A$. The theorem gives the bound $c(A,K)[L:K]^\kappa$, and $[L:K]\le D$.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderDetail{proof-cor:bounded-degree-partners}{c(A,K)D^\kappa}{fact}
+  {It bounds the degree of an isogeny, which is the order of its kernel, not the degree of a field extension.}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{N}
+  {Integral degree cutoff}{Positive integer}
+  {An integer with $N\ge c(A,K)D^\kappa$, chosen once for $X$, $K$ and $D$.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderDetail{proof-cor:bounded-degree-partners}{N}{fact}
+  {The kernel of each isogeny considered has order at most $N$.}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{M}
+  {Common torsion multiple}{Positive integer}
+  {The least common multiple of the positive integers through $N$ kills every possible kernel.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderDetail{proof-cor:bounded-degree-partners}{M}{fact}
+  {Every kernel considered is therefore a subgroup of $A[M](\overline K)$.}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{A[M](\overline K)}
+  {Geometric torsion group}{Finite abelian group}
+  {These are the geometric points killed by multiplication by $M$.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderDetail{proof-cor:bounded-degree-partners}{A[M](\overline K)}{fact}
+  {It has finitely many subgroups, so only finitely many kernels can occur.}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{A_{\overline K}/H}
+  {Isogeny quotient}{Abelian variety over $\overline K$}
+  {The quotient of $A_{\overline K}$ by a finite subgroup $H$ of $A[M](\overline K)$. The base change of each $J(Y)$ to $\overline K$ is isomorphic to one of these quotients.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderDetail{proof-cor:bounded-degree-partners}{A_{\overline K}/H}{fact}
+  {For each quotient there are only finitely many principal polarizations up to automorphism.}
+
+\ReaderUse{paper-start}{sec:applications}{CH_0}
+
+\ReaderSymbol{sec:introduction}{\PP^3}
+  {Projective three-space}{Rational threefold}
+  {A threefold is rational when it is birational to this space. It is the first of the rational families in the classification.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{sec:atomic-one-step}{\lambda}
+  {Primary eigenvalue}{Scalar over the splitting field}
+  {This is the eigenvalue of Euler multiplication on the chosen generalized eigenspace.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{\lambda}{fact}
+  {Centering subtracts $\lambda I$ from the leading operator.}
+\ReaderSymbol{sec:atomic-one-step}{\lambda_i}
+  {Eigenvalue of a leading block}{Scalar in the coefficient ring}
+  {The leading block is $\lambda_i I+N_i$, with $N_i$ nilpotent.}
+  {}
+  {prop:generic-spectral-connection-splitting}
+\ReaderAlias{sec:atomic-one-step}{\lambda_i}{\lambda_j}
+\ReaderDetail{sec:atomic-one-step}{\lambda_i}{restriction}
+  {The difference for distinct indices must be invertible for the Sylvester recursion.}
+\ReaderSymbol{sec:atomic-one-step}{\partial_z}
+  {Derivative in the connection variable}{Formal derivation}
+  {Differentiate with respect to $z$ while holding the base coordinates fixed.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{\partial_z}{fact}
+  {A change of frame depending on $z$ contributes its own derivative.}
+\ReaderSymbol{sec:atomic-one-step}{n=\dim Y}
+  {Complex dimension}{Nonnegative integer}
+  {The dimension of the smooth projective variety enters the grading operator $\mu_Y$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderDetail{sec:atomic-one-step}{n=\dim Y}{fact}
+  {On degree $k$ the grading is $(k-n)/2$.}
+
+\ReaderSymbol{sec:blowup-centers}{\im N}
+  {Image of the centered operator}{Subspace of the centered block}
+  {The image of the centered operator $N$. On an eligible block, of rank two with $N\ne0$ and $N^2=0$, it is a line and equals the kernel of $N$.}
+  {}
+  {eq:atomic-modification}
+\ReaderDetail{sec:blowup-centers}{\im N}{fact}
+  {A section of the original lattice lies in the modified lattice exactly when its reduction modulo $z$ lies on this line.}
+\ReaderSymbol{sec:blowup-centers}{\varsigma_j^\circ}
+  {Initial value of the center parameter}{Fixed cohomology class of the center with coefficients in the exceptional variable}
+  {The value of the center parameter $\varsigma_j$ of the $j$th center copy where the bulk parameter of the blowup and the Novikov variables of the ambient variety vanish. The coordinate $s_j$ measures the displacement from it.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderAlias{sec:blowup-centers}{\varsigma_j^\circ}{\varsigma_j^{\circ,(2)}}
+\ReaderDetail{sec:blowup-centers}{\varsigma_j^\circ}{fact}
+  {Its component in $H^2(Z)$ is written $\varsigma_j^{\circ,(2)}$. It multiplies the image of $X_d$ by $\exp(\varsigma_j^{\circ,(2)}\cdot d)$.}
+\ReaderSymbol{sec:blowup-centers}{\varsigma_j}
+  {Center parameter of a copy}{Formal coordinate for one center copy}
+  {The bulk parameter of the center $Z$ at which the $j$th center copy of the comparison is taken, for $0\le j\le c-2$. On the comparison target it is $\varsigma_j^\circ+s_j$.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderAlias{sec:blowup-centers}{\varsigma_j}{\varsigma_0}
+\ReaderAlias{sec:blowup-centers}{\varsigma_j}{\varsigma_{c-2}}
+\ReaderDetail{sec:blowup-centers}{\varsigma_j}{fact}
+  {Together with the ambient parameter $\tau$ it forms an invertible formal change of the bulk coordinates of the blowup.}
+
+\ReaderUse{sec:cubic-proof}{sec:atomic-one-step}{\partial_z}
+\ReaderSymbol{sec:cubic-proof}{sq}
+  {Square of the nonzero eigenvalues}{Nonzero scalar}
+  {The product of $s=2a+b$ and the parameter $q$. The characteristic polynomial of $U_{a,b}$ is $T^2(T^2-sq)$, and the proposition assumes $sq\ne0$.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{sec:cubic-proof}{\im U^2}
+  {Complementary primary space}{Two-dimensional invariant subspace}
+  {Squaring the leading operator kills the zero-primary block and is invertible on the complementary factor.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{sec:cubic-proof}{\ker U^2}
+  {Zero-primary space}{Two-dimensional invariant subspace}
+  {The generalized eigenspace of $U_{a,b}$ at eigenvalue zero. The last two columns of $C$ are a basis of it, and $U_{a,b}$ acts on it by $N$.}
+  {}
+  {prop:universal-rank-two-residue}
+
+\ReaderUse{sec:fano-classification}{sec:introduction}{\Z}
+
+\ReaderSymbol{sec:applications}{V_{14}}
+  {Genus-eight Fano threefold}{Smooth Fano threefold of Picard rank one and index one}
+  {The subscript records the anticanonical degree $2g-2=14$.}
+  {}
+  {cor:v14-one-step}
+\ReaderDetail{sec:applications}{V_{14}}{fact}
+  {The proof of the corollary passes to the associated Pfaffian cubic threefold through a flop between two projective bundles.}
+
+\ReaderUse{sec:hodge-conservation}{sec:blowup-centers}{\im N}
+\ReaderUse{sec:hodge-conservation}{sec:atomic-one-step}{E^\sharp}
+\ReaderUse{sec:hodge-conservation}{sec:blowup-centers}{\varsigma_j^\circ}
+
+\ReaderSymbol{sec:general-operations}{H^{\mathrm{ev}}}
+  {Even cohomology}{Graded vector space}
+  {The direct sum of the cohomology groups of a variety in even degrees. With the odd bulk variables set to zero, the comparisons and their inverses restrict to it, and the additive invariants are defined on this even quantum $D$-module.}
+  {}
+  {sec:general-operations}
+\ReaderDetail{sec:general-operations}{H^{\mathrm{ev}}}{fact}
+  {Restricting the cohomology fiber to its even part is a further step after restricting the bulk parameters to even directions; the latter alone leaves odd cohomology in the fiber.}
+\ReaderSymbol{sec:general-operations}{\overline K[[z]]}
+  {Power series over the common field}{Ring of formal power series}
+  {Formal power series in the connection variable $z$ with coefficients in $\overline K$, the fixed algebraically closed field that contains the generic coefficient fields of a comparison. The graded completed coefficient rings of the comparison embed in it coefficient by coefficient.}
+  {}
+  {sec:general-operations}
+\ReaderDetail{sec:general-operations}{\overline K[[z]]}{fact}
+  {The embedding needs no identification of these rings with a completed tensor product.}
+
+\ReaderUse{sec:motivic}{sec:atomic-one-step}{K_Y}
+\ReaderUse{sec:motivic}{sec:atomic-one-step}{E^\sharp}
+\ReaderUse{sec:motivic}{sec:introduction}{\Z}
+
+\ReaderSymbol{sec:split-basis}{1\mid1\mid2}
+  {Split block sizes}{Partition of dimension four}
+  {Two simple eigenlines are followed by the two-dimensional generalized eigenspace at zero.}
+  {}
+  {prop:cubic-block-data}
+\ReaderDetail{sec:split-basis}{1\mid1\mid2}{fact}
+  {The normalized gauge is block off-diagonal in positive orders with respect to this partition.}
+
+\ReaderSymbol{sec:fano-data}{T}
+  {Characteristic polynomial variable}{Formal indeterminate}
+  {The roots describe the eigenvalues of the displayed Euler matrix at parameter one.}
+  {}
+  {sec:fano-data}
+\ReaderDetail{sec:fano-data}{T}{fact}
+  {Because the matrix is cyclic, the multiplicity of a root gives the size of its single Jordan block.}
+
+% ---------------------------------------------------------------- Section 4, completed
+\ReaderSymbol{sec:cubic-proof}{\C}
+  {Complex numbers}{Field}
+  {The field of complex numbers.}
+  {}
+  {sec:cubic-proof}
+\ReaderSymbol{sec:cubic-proof}{\diag}
+  {Diagonal matrix}{Matrix notation}
+  {The square matrix with the listed entries on its diagonal and zeros elsewhere.}
+  {}
+  {sec:cubic-proof}
+\ReaderSymbol{sec:cubic-proof}{y}
+  {Solution of the connection equation}{Column vector depending on $z$}
+  {The unknown in the linear differential equation in $z$.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{sec:cubic-proof}{T}
+  {Polynomial variable}{Indeterminate}
+  {The variable of the characteristic polynomials in this section.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{subsec:rational-rank-two}{a}
+  {First matrix parameter}{Scalar, constant under $\partial_z$}
+  {One of the two parameters of $U_{a,b}$. The cubic has $a=24$ after the change of basis.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{subsec:rational-rank-two}{b}
+  {Second matrix parameter}{Scalar, constant under $\partial_z$}
+  {One of the two parameters of $U_{a,b}$. The cubic has $b=60$ after the change of basis.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{subsec:rational-rank-two}{q}
+  {Model parameter}{Scalar, constant under $\partial_z$}
+  {A parameter of the matrix $U_{a,b}$, with $sq\ne0$. In the cubic calculation it is the line class monomial $Q^\ell$.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{U}
+  {Two-parameter leading matrix}{Four-by-four matrix}
+  {The matrix $U_{a,b}$ of the proposition.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{J_+}
+  {Block with nonzero eigenvalues}{Invertible two-by-two matrix}
+  {The block of $J$ on $\im U^2$. Its eigenvalues are the two square roots of $sq$.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{G_1}
+  {First gauge coefficient}{Block off-diagonal four-by-four matrix}
+  {The coefficient of $z$ in $G$.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{G_2}
+  {Second gauge coefficient}{Block off-diagonal four-by-four matrix}
+  {The coefficient of $z^2$ in $G$.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{I}
+  {Identity}{Four-by-four matrix}
+  {The identity matrix.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{(G_1)_{+0}}
+  {Blocks of the first gauge coefficient}{Two-by-two matrices}
+  {The two off-diagonal blocks of $G_1$.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderAlias{proof-prop:universal-rank-two-residue}{(G_1)_{+0}}{(G_1)_{0+},(G_1)_{ij}}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{B_1}
+  {First transformed coefficient}{Four-by-four matrix}
+  {The coefficient of $z$ after the gauge $G$ is applied.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{B_2}
+  {Second transformed coefficient}{Four-by-four matrix}
+  {The coefficient of $z^2$ after the gauge $G$ is applied.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderSymbol{lem:special-projective-line}{T}
+  {Fano threefold}{Smooth complex projective threefold}
+  {A smooth member of one of the nine families $\mathcal F$.}
+  {}
+  {lem:special-projective-line}
+\ReaderSymbol{sec:cubic-proof}{H}
+  {Hyperplane class}{Degree-two cohomology class}
+  {The hyperplane class of projective four-space. Its restriction to the cubic is $P$. In the quantum cohomology ring of projective four-space it satisfies $H^5=Q$.}
+  {}
+  {subsec:shared-cubic-packet}
+\ReaderSymbol{subsec:projective-endpoint}{Q}
+  {Novikov variable}{Formal variable}
+  {The variable of the numerical Novikov field $\Lambda$ for projective four-space.}
+  {}
+  {subsec:projective-endpoint}
+\ReaderUse{proof-lem:special-projective-line}{lem:special-projective-line}{T}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{B_{ij}}
+  {Blocks of the grading}{Two-by-two matrices}
+  {The blocks of $B$ for the splitting $\im U^2\oplus\ker U^2$. The label $+$ is the block of $J_+$ and the label $0$ is the block of $N$.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderAlias{proof-prop:universal-rank-two-residue}{B_{ij}}{B_{0+}}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{J_i}
+  {Diagonal blocks of the split operator}{Two-by-two matrices}
+  {The block $J_+$ for the label $+$ and the block $N$ for the label $0$.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderAlias{proof-prop:universal-rank-two-residue}{J_i}{J_j}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{(B_1)_{00}}
+  {Zero blocks of the transformed coefficients}{Two-by-two matrices}
+  {The blocks of $B_1$ and $B_2$ on $\ker U^2$.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderAlias{proof-prop:universal-rank-two-residue}{(B_1)_{00}}{(B_2)_{00}}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{F}
+  {Possible second-order term}{Four-by-four matrix}
+  {A coefficient of $z^2$ in the original equation, if one is present. Its diagonal blocks in the split frame are added to those of $B_2$.}
+  {}
+  {proof-prop:universal-rank-two-residue}
+\ReaderSymbol{subsec:shared-cubic-packet}{\star}
+  {Small quantum product}{Product on the even cohomology of the cubic}
+  {The quantum product at the small quantum point, with Novikov parameter $q$. Powers written $P^2$ and $P^3$ are classical powers.}
+  {}
+  {eq:beauville-cubic-products}
+
+% ---------------------------------------------------------------- Section 4, reviewed details
+\ReaderDetail{sec:cubic-proof}{R_{a,b}}{restriction}
+  {The calculation assumes $(2a+b)q\ne0$.}
+\ReaderDetail{sec:cubic-proof}{U_X}{fact}
+  {It is the leading term of the horizontal equation. Its generalized eigenspace at zero has dimension two.}
+\ReaderDetail{sec:cubic-proof}{R_X}{fact}
+  {This is the modified residue in the cubic normalization. Its lower-left entry comes from the second transformed coefficient and changes the eigenvalues.}
+\ReaderDetail{sec:cubic-proof}{D_X}{fact}
+  {It occurs in the horizontal equation as $U_X+zD_X$.}
+\ReaderDetail{sec:cubic-proof}{U_{a,b}}{restriction}
+  {The assumption $sq\ne0$ separates the rank-two zero-primary block from the other two eigenvalues.}
+\ReaderDetail{prop:universal-rank-two-residue}{D}{fact}
+  {The model varies the leading matrix while keeping this grading fixed.}
+\ReaderDetail{proof-prop:universal-rank-two-residue}{C}{fact}
+  {The determinant is $-s^2q^2$, nonzero under the model assumptions.}
+\ReaderDetail{proof-prop:universal-rank-two-residue}{J}{type}
+  {Both blocks have size two.}
+\ReaderDetail{proof-prop:universal-rank-two-residue}{B}{fact}
+  {Its off-diagonal blocks determine the first correction to the gauge.}
+\ReaderDetail{sec:cubic-proof}{P}{fact}
+  {The classical powers $1,P,P^2,P^3$ form the even basis used in the small quantum calculation.}
+\ReaderDetail{subsec:shared-cubic-packet}{Q^\ell}{fact}
+  {The projective line added in the stabilization has its own independent parameter $q_f$.}
+\ReaderDetail{sec:cubic-proof}{\delta^\sharp(X)}{fact}
+  {This is not an integer square, so the two exponent classes differ.}
+\ReaderDetail{sec:cubic-proof}{q_f}{fact}
+  {Independence from the threefold parameters keeps the oppositely shifted clusters separate.}
+\ReaderDetail{sec:cubic-proof}{\Lambda}{fact}
+  {The variable $Q$ is invertible in this field.}
+\ReaderDetail{sec:cubic-proof}{QH^\bullet(\PP^4)}{fact}
+  {All primary factors have rank one and the exponent count is zero.}
+\ReaderDetail{sec:cubic-proof}{\im U^2}{fact}
+  {The calculation can use this image without splitting the two nonzero eigenlines.}
+\ReaderDetail{sec:cubic-proof}{\ker U^2}{fact}
+  {The kernel of $U$ alone would give just one line.}
+
+% Title, abstract and Sections 1 and 2.
+\ReaderSymbol{paper-start}{X}
+  {The threefold}{Smooth complex projective threefold}
+  {A smooth cubic threefold in the first sentence. In the second sentence, any smooth Fano threefold of Picard rank one.}
+  {}
+  {thm:fano-one-step-classification}
+\ReaderSymbol{thm:hodge-conservation}{X}
+  {Fano threefold in the nine families}{Smooth complex projective threefold}
+  {One of the two threefolds compared. Each is Fano of Picard rank one, of index two and degree $1,2,3$ or of index one and genus $2,3,4,5,6,8$.}
+  {}
+  {thm:hodge-conservation}
+\ReaderSymbol{sec:atomic-one-step}{Y}
+  {The variety}{Smooth complex projective variety}
+  {The variety whose even quantum $D$-module is studied. Any dimension is allowed here.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{E}
+  {Original lattice of a block}{Free module over $\overline K_Y[[z]]$}
+  {The module of formal sections of one generic even block that are regular at $z=0$. The same letter also names the block.}
+  {}
+  {eq:atomic-block-expansion}
+\ReaderSymbol{sec:atomic-one-step}{\partial}
+  {Base derivation}{Derivation of the coefficient ring}
+  {The derivative in one base direction. The base directions are the bulk and Novikov directions, as opposed to the direction of $z$. The persistence lemmas and the invariance of the modified residue use the bulk directions only.}
+  {}
+  {prop:rank2-rigidity}
+\ReaderSymbol{sec:atomic-one-step}{\nu}
+  {Entry of the centered operator}{Nonzero scalar}
+  {The upper-right entry of $N$ in a frame $e_1,e_2$ whose first vector spans the nilpotent line, so that $Ne_2=\nu e_1$.}
+  {}
+  {eq:Asharp}
+\ReaderSymbol{sec:atomic-one-step}{q_\partial}
+  {Pole multiplier}{Element of the ring of the bulk germ}
+  {The scalar with $C_\partial=q_\partial N$: the simple pole of a centered base equation is this multiple of the centered operator $N$.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderSymbol{sec:atomic-one-step}{y}
+  {Horizontal section}{Vector of formal functions}
+  {A solution of the connection equation in which it appears.}
+  {}
+  {eq:atomic-block-expansion}
+\ReaderSymbol{sec:atomic-one-step}{I}
+  {Identity}{Matrix}
+  {The identity matrix or identity operator.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{A_1}
+  {First-order coefficient}{Linear endomorphism}
+  {The coefficient of $z$ in the centered connection matrix $A(z)$. Its lower-left entry becomes the lower-left entry of the modified residue.}
+  {}
+  {eq:atomic-block-expansion}
+\ReaderSymbol{sec:atomic-one-step}{\nabla_{z\partial_z}}
+  {Quantum connection}{Flat connection on even cohomology}
+  {The connection of the even quantum $D$-module, in the direction of the connection variable $z$ or of a bulk coordinate $t^\alpha$. The display fixes the conventions of the paper.}
+  {}
+  {subsec:primary-blocks}
+\ReaderSymbol{proof-lem:cyclic-primary-persistence}{N}
+  {Centered leading operator of the cluster}{Trace-zero endomorphism over the ring of the bulk germ}
+  {The centered coefficient of $z^{-1}$ on the rank-two cluster, continued over the formal bulk germ. At the closed point it is nonzero with square zero. The proof shows that this holds on the whole germ.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderSymbol{proof-lem:triple-primary-persistence}{N}
+  {Centered leading operator of the cluster}{Trace-zero endomorphism over the ring of the bulk germ}
+  {The centered coefficient of $z^{-1}$ on the rank-three cluster, continued over the formal bulk germ. At the closed point it is regular nilpotent. The proof shows that it stays cyclic with $N^3=0$.}
+  {}
+  {lem:triple-primary-persistence}
+\ReaderSymbol{proof-lem:cyclic-primary-persistence}{\mathcal O}
+  {Ring of the bulk germ}{Complete local ring}
+  {The complete local ring of the formal bulk germ over which the cluster is continued.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderSymbol{proof-prop:generic-spectral-connection-splitting}{X}
+  {Off-diagonal block}{Matrix}
+  {The unknown of a Sylvester equation $U_iX-XU_j=B$. First it is the $(i,j)$ block of a gauge coefficient, then the lowest coefficient of an off-diagonal block of a base-direction connection.}
+  {}
+  {prop:generic-spectral-connection-splitting}
+\ReaderSymbol{proof-prop:rank2-rigidity}{G}
+  {Regular isomorphism}{Matrix power series in $z$}
+  {The matrix of a connection isomorphism between two blocks in frames of their original lattices. It and its inverse are regular at $z=0$.}
+  {}
+  {prop:rank2-rigidity}
+\ReaderSymbol{proof-lem:A0preserve}{P(z)}
+  {Pairing matrix}{Matrix power series in $z$}
+  {The matrix of the horizontal Poincar\'e pairing restricted to the block, written $P_0+zP_1+\cdots$. Its constant term $P_0$ is nondegenerate.}
+  {}
+  {lem:A0preserve}
+\ReaderSymbol{proof-lem:cyclic-primary-persistence}{C_{\partial,0}}
+  {Regular base coefficient}{Endomorphism of the centered cluster}
+  {The coefficient of $z^0$ in the centered equation for a base derivative.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderAlias{thm:hodge-conservation}{X}{Y}
+\ReaderAlias{sec:atomic-one-step}{A(z)}{A}
+\ReaderAlias{sec:atomic-one-step}{\nabla_{z\partial_z}}{\nabla_{\partial_{t^\alpha}}}
+\ReaderAlias{prop:generic-spectral-connection-splitting}{U_i}{U_j}
+\ReaderAlias{prop:generic-spectral-connection-splitting}{N_i}{N_j}
+\ReaderAlias{proof-lem:A0preserve}{P(z)}{P_0,P_1}
+\ReaderUse{sec:introduction}{thm:every-cubic}{X}
+\ReaderUse{sec:introduction}{sec:atomic-one-step}{I_{\mathrm{lat}}}
+\ReaderUse{sec:atomic-one-step}{sec:introduction}{-1/6}
+\ReaderUse{sec:atomic-one-step}{sec:introduction}{-5/6}
+\ReaderUse{proof-prop:generic-spectral-connection-splitting}{prop:generic-spectral-connection-splitting}{U_i}
+\ReaderUse{proof-prop:generic-spectral-connection-splitting}{prop:generic-spectral-connection-splitting}{N_i}
+\ReaderUse{sec:atomic-one-step}{sec:cubic-proof}{\diag}
+
+% Section 3.
+\ReaderSymbol{sec:blowup-centers}{Z}
+  {Center}{Smooth closed subvariety of $Y$}
+  {The smooth subvariety of the ambient variety $Y$ that is blown up. Its codimension is $c\ge2$.}
+  {}
+  {prop:numerical-blowup}
+\ReaderSymbol{prop:atomic-lowdim}{Z}
+  {Variety of dimension at most two}{Smooth projective variety}
+  {Any smooth projective variety of dimension at most two: a point, a curve or a surface. These are the possible centers in a factorization between fourfolds.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{sec:blowup-centers}{Y}
+  {Ambient variety}{Smooth projective variety}
+  {The variety that contains the center $Z$ and is blown up along it.}
+  {}
+  {prop:numerical-blowup}
+\ReaderSymbol{sec:blowup-centers}{d}
+  {Curve class}{Effective numerical curve class}
+  {An effective numerical curve class on the center $Z$. In the proof of vanishing on surfaces it is a curve class on the surface $S$.}
+  {}
+  {eq:center-novikov-map-atomic}
+\ReaderSymbol{sec:blowup-centers}{i_*}
+  {Maps induced by the inclusion}{Pushforward and restriction}
+  {The inclusion $i$ of the center $Z$ in $Y$ pushes a curve class $d$ of $Z$ forward to the class $i_*d$ of $Y$ and restricts a divisor class $H$ of $Y$ to the class $i^*H$ of $Z$. They satisfy $H\cdot i_*d=(i^*H)\cdot d$.}
+  {}
+  {eq:center-novikov-map-atomic}
+\ReaderSymbol{sec:blowup-centers}{R_{Z,\mathrm{src}}^{\mathrm{red}}}
+  {Reduced coefficient ring of the center}{Graded completed ring without the connection variable}
+  {The ring $\C[[X_d,\sigma']]_{\mathrm{gr}}[\sigma^0]$ of graded power series in the generators $X_d$ and the coordinates $\sigma'$, polynomial in the unit coordinate $\sigma^0$. The divisor coordinates are not separate elements of it.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{sec:blowup-centers}{\sigma'}
+  {Higher bulk coordinates of the center}{Formal coordinates}
+  {The coordinates of the bulk parameter of the center on even cohomology of degree at least four. Each has strictly negative degree in the grading of the coefficient ring.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{sec:blowup-centers}{\sigma^0}
+  {Unit coordinate of the center}{Formal coordinate}
+  {The coordinate of the bulk parameter of the center along the unit class. Elements of the reduced coefficient ring are polynomial in it.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{sec:blowup-centers}{\overline K}
+  {Common overfield}{Algebraically closed field}
+  {An algebraically closed field that contains the generic coefficient fields of the blowup, the ambient variety and the center copies, after the Laurent extension and ramification in the exceptional variable.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{E_{21}}
+  {Matrix unit}{Two-by-two matrix}
+  {The matrix with a one in row two, column one, and zeros elsewhere.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{\star}
+  {Quantum product}{Product on even cohomology}
+  {The even quantum product of the variety under discussion, at the bulk parameters named there.}
+  {}
+  {lem:ruled-product}
+\ReaderSymbol{sec:blowup-centers}{C}
+  {Curve}{Smooth projective curve}
+  {A smooth projective curve of genus $g$. It is the base of the product $C\times\PP^1$ and of a ruled surface. In the proof of vanishing on curves it has genus at least one.}
+  {}
+  {lem:ruled-product}
+\ReaderSymbol{lem:faithful-center-base-change}{t}
+  {Ambient coordinate}{Coordinate with values in the cohomology of $Y$}
+  {The coordinate of the ambient copy on the target of the comparison. It is independent of the coordinates $s_0,\ldots,s_{c-2}$ of the center copies.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{D_k}
+  {Separating divisors}{Integral divisors on the center}
+  {Integral divisors $D_1,\ldots,D_\rho$ on the center whose intersection numbers distinguish any two numerical curve classes of $Z$.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{\rho}
+  {Number of divisors}{Nonnegative integer}
+  {The number of the chosen divisors $D_1,\ldots,D_\rho$. It is unrelated to the class $\rho_Z$.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{s_{j,k}}
+  {Divisor coordinate of a center copy}{Formal coordinate}
+  {The coordinate of $s_j^{(2)}$ dual to the divisor $D_k$, so that $s_j^{(2)}\cdot d=\sum_k(D_k\cdot d)s_{j,k}$.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{F}
+  {Collision group}{Finite set of curve classes}
+  {A finite set of curve classes of the center whose images share one target monomial once the divisor exponentials are left out.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{a_d}
+  {Coefficient in the relation}{Nonzero element of the target coefficient domain}
+  {The coefficient of the exponential attached to the curve class $d$ in the supposed relation. It does not involve the variables $s_{j,k}$.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{H}
+  {Ample class}{Integral ample divisor class on $Y$}
+  {The ample class on the ambient variety whose degree filters the Novikov monomials. Its restriction $i^*H$ is ample on the center.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{\tau}
+  {Ambient parameter}{Formal coordinate}
+  {The bulk parameter of the ambient variety $Y$ at which the ambient copy of the comparison is taken, as a function of the bulk parameter of the blowup.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{\overline{NE}(Z)}
+  {Closed cone of curves}{Closed convex cone}
+  {The closure of the cone spanned by the classes of effective curves on the center, in the real vector space of numerical curve classes.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{prop:numerical-blowup}{I}
+  {Either count}{Nonnegative integer}
+  {Either of the two counts, the exponent count $I_{\mathrm{exp}}$ or the lattice count $I_{\mathrm{lat}}$.}
+  {}
+  {prop:numerical-blowup}
+\ReaderSymbol{proof-lem:ruled-product}{v}
+  {Bulk coordinates}{Formal parameters}
+  {The coefficients $v,a,b$ of $1,h,p$ in the even bulk class $v\,1+ah+bp+chp$.}
+  {}
+  {lem:ruled-product}
+\ReaderSymbol{proof-lem:ruled-product}{q_f}
+  {Fiber Novikov variable}{Novikov variable}
+  {The Novikov variable of the class of a fiber of the projection $C\times\PP^1\to C$.}
+  {}
+  {lem:ruled-product}
+\ReaderSymbol{proof-lem:ruled-product}{p'}
+  {Corrected line class}{Even cohomology class}
+  {The class $(1-ch/2)\star p=p-\tfrac12chp$. Its quantum square is $Q$.}
+  {}
+  {lem:ruled-product}
+\ReaderSymbol{proof-lem:ruled-product}{U}
+  {Euler element}{Even cohomology class}
+  {The class $\kappa h+2p-chp=\kappa h+2p'$. It is the Euler field of $C\times\PP^1$ without its multiple $v\,1$ of the unit, and it acts by quantum multiplication.}
+  {}
+  {lem:ruled-product}
+\ReaderSymbol{proof-prop:atomic-lowdim}{p}
+  {Point class}{Degree-two cohomology class}
+  {The class of a point on a curve: on the projective line in the relation $p\star p=Qe^{t_p}$, and on the curve $C$ afterwards, where $\int_Cp=1$.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{Q}
+  {Novikov variable}{Formal variable}
+  {The Novikov variable of a projective space: of the projective line in $p\star p=Qe^{t_p}$ and of the projective plane in $H^{\star3}=Q$.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{t_p}
+  {Coordinate of the point class}{Formal parameter}
+  {The bulk coordinate of the point class $p$ of the projective line.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{\kappa}
+  {Degree of the first Chern class}{Integer}
+  {The number $2-2g$, the coefficient of the point class $p$ in the first Chern class of the curve $C$.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{a}
+  {Degree of an Euler term}{Integer}
+  {The cohomological degree of a term of the Euler field of the surface that is not a multiple of the unit.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{b}
+  {Input degree}{Even integer}
+  {The cohomological degree of the class that a term of the Euler field multiplies.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{S}
+  {Surface}{Smooth projective surface}
+  {A smooth projective surface.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{y}
+  {Solution}{Vector of formal functions}
+  {A solution of the centered connection equation of the curve.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{K_S}
+  {Canonical class}{Divisor class on the surface}
+  {The canonical class of the surface $S$. It equals $-c_1(S)$.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{H}
+  {Hyperplane class}{Degree-two cohomology class}
+  {The class of a line in the projective plane. Its quantum cube is the Novikov variable $Q$.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{\PP^2}
+  {Projective plane}{Smooth projective surface}
+  {One of the minimal surfaces whose canonical class is not nef. Its quantum cohomology is generically semisimple, so all its blocks have rank one.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{\PP_C(V)}
+  {Ruled surface}{Projective bundle over a curve}
+  {The projectivization of a vector bundle $V$ of rank two on the curve $C$. It is birational to $C\times\PP^1$.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderAlias{sec:blowup-centers}{i_*}{i^*}
+\ReaderAlias{proof-lem:faithful-center-base-change}{D_k}{D_1}
+\ReaderAlias{proof-lem:faithful-center-base-change}{D_k}{D_\rho}
+\ReaderAlias{proof-lem:ruled-product}{v}{a}
+\ReaderAlias{proof-lem:ruled-product}{v}{b}
+\ReaderDetail{sec:blowup-centers}{R_{Z,\mathrm{src}}^{\mathrm{red}}}{fact}
+  {For a fixed curve class, the coefficient of an element is a polynomial in the coordinates $\sigma'$ and $\sigma^0$.}
+\ReaderDetail{sec:blowup-centers}{R_{Z,\mathrm{src}}^{\mathrm{red}}}{fact}
+  {Its fraction field is the generic coefficient field of the center.}
+\ReaderUse{sec:blowup-centers}{sec:atomic-one-step}{N}
+\ReaderUse{sec:blowup-centers}{sec:cubic-proof}{\C}
+\ReaderUse{sec:blowup-centers}{sec:cubic-proof}{\diag}
+\ReaderUse{proof-lem:ruled-product}{sec:atomic-one-step}{I}
+\ReaderUse{proof-prop:atomic-lowdim}{sec:atomic-one-step}{I}
+
+% Sections 5 and 6.
+\ReaderSymbol{proof-lem:odd-selector}{\xi}
+  {Odd elements}{Elements of the odd part of a primary factor}
+  {Two odd elements $\xi$ and $\eta$ of a primary factor whose even part is spanned by its unit $e$.}
+  {}
+  {lem:odd-selector}
+\ReaderAlias{proof-lem:odd-selector}{\xi}{\eta}
+\ReaderSymbol{sec:fano-classification}{H}
+  {Ample generator}{Divisor class on $X$}
+  {The ample generator of the Picard group of the Fano threefold $X$. In index two, $-K_X=2H$ and the degree is $d=H^3$. In index one, $-K_X=H$.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{sec:fano-classification}{H^3(X)}
+  {Third cohomology}{Cohomology group}
+  {The third cohomology group of a member $X$ of the nine families. It is the only odd cohomology of such a threefold. In $d=H^3$ the letters $H^3$ mean the triple self-intersection of the divisor class $H$.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{proof-lem:odd-selector}{H^2}
+  {Cohomology of the surface}{Cohomology groups}
+  {The cohomology groups of a minimal surface with nef canonical class and $b_2=1$. Its $H^2$ is generated by an ample class, and the proof shows that $H^1$ and $H^3$ vanish.}
+  {}
+  {lem:odd-selector}
+\ReaderSymbol{sec:fano-classification}{Y}
+  {Variety}{Smooth projective variety}
+  {A smooth projective variety. In a blowup it contains the center $Z$ and is blown up along it.}
+  {}
+  {lem:odd-selector}
+\ReaderSymbol{lem:odd-selector}{Z}
+  {Center}{Smooth closed subvariety of $Y$}
+  {The smooth subvariety of $Y$ that is blown up. Its codimension is $c$.}
+  {}
+  {lem:odd-selector}
+\ReaderSymbol{lem:odd-selector}{c}
+  {Center codimension}{Integer at least two}
+  {The codimension of the center $Z$ in $Y$.}
+  {}
+  {lem:odd-selector}
+\ReaderSymbol{sec:applications}{X}
+  {Cubic threefold}{Smooth complex cubic threefold}
+  {A smooth cubic threefold. Each statement says which one: the Pfaffian cubic associated with $V$, a member of the loci of the separation corollary, the Fermat cubic, or one of the cubics with unirational parametrizations of coprime degrees.}
+  {}
+  {sec:applications}
+\ReaderSymbol{proof-cor:v14-one-step}{X}
+  {Associated Pfaffian cubic}{Smooth cubic threefold}
+  {The Pfaffian cubic threefold that Kuznetsov associates with the genus-eight threefold $V$. The cubic theorem applies to it.}
+  {}
+  {cor:v14-one-step}
+\ReaderAlias{proof-lem:odd-selector}{H^2}{H^1}
+\ReaderAlias{proof-lem:odd-selector}{H^2}{H^3}
+\ReaderUse{sec:fano-classification}{subsec:rational-rank-two}{a}
+\ReaderUse{sec:fano-classification}{subsec:rational-rank-two}{b}
+\ReaderUse{sec:fano-classification}{sec:atomic-one-step}{I}
+\ReaderUse{sec:fano-classification}{sec:introduction}{\PP^3}
+\ReaderUse{sec:applications}{sec:cubic-proof}{\C}
+
+% Sections 7 and 8.
+\ReaderSymbol{sec:hodge-conservation}{T}
+  {Variety}{Smooth projective variety}
+  {Any one of the varieties to which the common group applies: a variety or a center of the fixed weak factorization, one of the two threefolds, or an auxiliary surface model. In a blowup $\Bl_ZT$ it is the variety that is blown up.}
+  {}
+  {sec:hodge-conservation}
+\ReaderSymbol{sec:hodge-conservation}{Z}
+  {Center}{Smooth closed subvariety of $T$}
+  {The smooth subvariety of $T$ that is blown up. Its codimension is $c\ge2$. The comparison lemma takes it connected; a disconnected center is treated component by component.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{sec:hodge-conservation}{c}
+  {Center codimension}{Integer at least two}
+  {The codimension of the center $Z$ in $T$. The blowup comparison has one ambient copy and $c-1$ center copies.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{sec:hodge-conservation}{E}
+  {Whole primary factor}{Summand of the full connection}
+  {A whole primary factor of the full connection of a variety on the fixed base: a generalized eigenspace of Euler multiplication on the full cohomology fiber, with even part $E^\ev$ and odd part $E^\odd$. In the formula for $E^\sharp$ the letter is the original lattice of the even part of an eligible rank-two factor.}
+  {}
+  {sec:hodge-conservation}
+\ReaderSymbol{sec:hodge-conservation}{\Q}
+  {Rational numbers}{Field}
+  {The field of rational numbers.}
+  {}
+  {sec:hodge-conservation}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{\sigma^{(2)}}
+  {Divisor coordinates of the center}{Degree-two part of the bulk parameter of the center}
+  {The component in degree two of the bulk parameter $\sigma$ of the center $Z$, here restricted to the classes fixed by $G$. Its pairing with a curve class $d$ gives the exponential factor of $X_d$. It is not a separate variable of the reduced ring.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{u}
+  {Fixed higher coordinates}{Formal coordinates of negative degree}
+  {The coordinates of the bulk parameter of the center along the fixed classes of cohomological degree at least four. As a variable each has strictly negative degree.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{v}
+  {Unit coordinate}{Formal coordinate}
+  {The coordinate of the bulk parameter of the center along the unit class. The ring $R_Z^G$ is polynomial in it.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{Q^{i_*d}}
+  {Pushed-forward Novikov monomial}{Formal curve-class symbol}
+  {The monomial of the Novikov variable $Q$ of $T$ at the class $i_*d$, the image of the curve class $d$ of the center under the inclusion $i$ of $Z$ in $T$.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{c_1(N_{Z/T})}
+  {Normal first Chern class}{Divisor class on the center}
+  {The first Chern class of the normal bundle $N_{Z/T}$ of the center $Z$ in $T$. Elsewhere the paper writes it $\rho_Z$.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{a_d}
+  {Coefficient in the relation}{Element of the target coefficient domain}
+  {The coefficient of the exponential attached to the curve class $d$ in the supposed relation. It does not involve the divisor coordinates $s_{j,k}$.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{s_{j,k}}
+  {Divisor coordinate of a center copy}{Formal coordinate}
+  {The coordinate of $s_j^{(2)}$ dual to the divisor $D_k$, so that $s_j^{(2)}\cdot d=\sum_k(D_k\cdot d)s_{j,k}$. It is available on the fixed base because the class of $D_k$ is fixed by $G$.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-prop:hodge-operations}{b_2}
+  {Second Betti number}{Positive integer}
+  {The dimension of the second cohomology of a minimal surface with nef canonical class. The only primary factor of such a surface has full even rank $b_2+2$, so it can be retained only when $b_2=1$.}
+  {}
+  {prop:hodge-operations}
+\ReaderSymbol{proof-prop:hodge-operations}{C}
+  {Curve}{Smooth projective curve}
+  {A smooth projective curve of genus $g(C)$, the base of the product $C\times\PP^1$. Every ruled surface is birational to such a product.}
+  {}
+  {prop:hodge-operations}
+\ReaderSymbol{proof-prop:hodge-operations}{h}
+  {Curve point class}{Degree-two cohomology class}
+  {The pullback to $C\times\PP^1$ of the class of a point of $C$. Each of the two even-rank-two factors has centered operator $(2-2g(C))h$.}
+  {}
+  {prop:hodge-operations}
+\ReaderSymbol{proof-thm:hodge-conservation}{p}
+  {Hodge indices}{Integers}
+  {The indices $p$ and $q$ of a Hodge summand $H^{p,q}$. The circle acts on it by $\lambda^{p-q}$, and on $V$ and $W$ the weight gives $p+q=3$.}
+  {}
+  {thm:hodge-conservation}
+\ReaderAlias{sec:hodge-conservation}{H^3(X,\Q)}{H^3(X)}
+\ReaderAlias{proof-thm:hodge-conservation}{p}{q}
+\ReaderDetail{sec:hodge-conservation}{\delta^\sharp}{fact}
+  {In this section $\delta^\sharp(E)$ is the discriminant of the even part of the whole primary factor $E$, computed on the fixed base.}
+\ReaderDetail{sec:hodge-conservation}{\varsigma_j^\circ}{fact}
+  {It is fixed by the common group $G$.}
+\ReaderUse{sec:hodge-conservation}{thm:hodge-conservation}{X}
+\ReaderUse{sec:hodge-conservation}{paper-start}{\PP^1}
+\ReaderUse{sec:hodge-conservation}{sec:introduction}{z}
+\ReaderUse{sec:hodge-conservation}{sec:cubic-proof}{\C}
+\ReaderUse{sec:hodge-conservation}{sec:atomic-one-step}{N}
+\ReaderUse{proof-lem:hodge-fixed-comparison}{sec:blowup-centers}{Q_Z^d}
+\ReaderUse{proof-prop:hodge-operations}{proof-lem:odd-selector}{H^2}
+\ReaderUse{proof-prop:hodge-operations}{sec:blowup-centers}{g(C)}
+\ReaderUse{proof-prop:hodge-operations}{proof-prop:atomic-lowdim}{\PP^2}
+
+% Appendices C, D and E.
+\ReaderSymbol{sec:split-basis}{q}
+  {Line class monomial}{Novikov parameter}
+  {The Novikov monomial of the class of a line on the cubic threefold, as in the small cubic connection. This calculation inverts it and adjoins the square root $r$ of $3q$.}
+  {}
+  {subsec:shared-cubic-packet}
+\ReaderSymbol{proof-prop:cubic-block-data}{B_{ij}}
+  {Blocks of the grading}{Matrices}
+  {The blocks of $B$ for the partition $1\mid1\mid2$. The labels $+$, $-$ and $0$ stand for the blocks of $J$ with the eigenvalues $6r$, $-6r$ and zero.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderSymbol{proof-prop:cubic-block-data}{J_i}
+  {Diagonal blocks of the leading matrix}{Scalars and a two-by-two matrix}
+  {The blocks of $J$: the scalar $6r$ for the label $+$, the scalar $-6r$ for the label $-$, and $N$ for the label $0$.}
+  {}
+  {proof-prop:cubic-block-data}
+\ReaderSymbol{sec:fano-data}{a}
+  {Scalar shift}{Integer}
+  {The corner entry of $U$, in the first and last places of its diagonal. The counting matrix of the family is $M=U-aI$, whose corner entries are zero. For the index-two families $a=0$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{b}
+  {Entries of the matrix}{Integers}
+  {Entries of $U$, placed as in its display: $b$ fills the two middle places of the diagonal, and $e$ and $f$ lie above the diagonal. For the index-two families $b=e=0$ and $f=c^2$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{c}
+  {Entry of the matrix}{Integer}
+  {The entry of $U$ in the first row and second column, and again in the third row and fourth column. For the index-two families $U$ is the matrix $U_{c,d}$ of the universal rank-two calculation at $q=1$, so $c$ is the parameter called $a$ there.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{d}
+  {Entry of the matrix}{Integer}
+  {The entry of $U$ in the second row and third column. For the index-two families it is the parameter called $b$ in the universal rank-two calculation. It is not the degree of a family, which appears in the row labels of the table.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{s}
+  {Number in the characteristic polynomial}{Positive integer}
+  {For genera two to five, the simple nonzero eigenvalue of $U$, in the factor $T-s$. For degrees one to three, the square of the two nonzero eigenvalues, in the factor $T^2-s$; there $s=2c+d$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{G}
+  {Normalized quantum period}{Power series in $q$}
+  {The quantum period of the Fano threefold, normalized to $G(q)=1+\sum_{n\ge2}d_nq^n$, with constant term one and no linear term. For genera two to five the cited formulas give it explicitly.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{d_n}
+  {Period coefficient}{Rational number}
+  {The coefficient of $q^n$ in the normalized quantum period $G$. The cited tables print the regularized coefficient $n!\,d_n$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{M}
+  {Counting matrix}{Four-by-four matrix}
+  {The matrix $U-aI$, with zero corner entries and unit subdiagonal. Written $M(q)$, it has the entries $M_{ij}(q)=M_{ij}(1)q^{j-i+1}$, so $M(0)$ is the subdiagonal alone.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{M_{ij}}
+  {Entry of the counting matrix}{Integer multiple of a power of $q$}
+  {The entry of $M$ in row $i$ and column $j$. It carries the power $q^{j-i+1}$, the degree of the curves that it counts.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{y}
+  {Solution}{Column of four components}
+  {In the connection equation $z^2\partial_zy=(U+zD)y$ it is a solution, a column of four functions of $z$. In the comparison of periods it is the column $(y_0,y_1,y_2,y_3)^{\mathsf t}$, the solution of $q\partial_qy=M(q)y$ whose value at $q=0$ is the last basis vector. The coefficients of that solution are found degree by degree.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{y_3}
+  {Components of the solution}{Power series in $q$}
+  {The components of $y$ are $y_0,y_1,y_2,y_3$. The last one, $y_3$, has constant term one. The check compares $y_3$ with the period $G$ through degree eight.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{M_0}
+  {Source matrix}{Four-by-four matrix}
+  {The matrix of quantum multiplication by the anticanonical class at parameter one, as printed in the cited reconstructions. It is written for the transposed convention and in a basis of cycle classes.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{D_0}
+  {Change of basis}{Diagonal four-by-four matrix}
+  {The diagonal matrix that passes from the basis of the source to the powers of the anticanonical class: $\diag(1,1,k,k)$ in index one and $\diag(1,2,4k,8k)$ in index two. It is not the grading term $D$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{k}
+  {Degree of the family}{Positive integer}
+  {In index one, the anticanonical degree $2g-2$. In index two, the degree of the ample generator, which the classification calls $d$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:arithmetic-partners}{L}
+  {Field of definition of a partner}{Finite extension of $K$}
+  {A finite extension of $K$ inside $\overline K$, of degree at most $D$, over which the cubic $Y$ is defined. It varies with $Y$.}
+  {}
+  {cor:bounded-degree-partners}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{J(Y)_{\overline K}}
+  {Geometric partner Jacobian}{Abelian variety over $\overline K$}
+  {The base change of $J(Y)$ from $L$ to $\overline K$. It is the target of the isogeny of bounded degree from $A_{\overline K}$.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderAlias{sec:split-basis}{G(z)}{G}
+\ReaderAlias{proof-prop:cubic-block-data}{B_{ij}}{B_{ii},B_{0+},B_{0-}}
+\ReaderAlias{proof-prop:cubic-block-data}{J_i}{J_j}
+\ReaderAlias{sec:fano-data}{b}{e,f}
+\ReaderAlias{sec:fano-data}{d_n}{d_2,d_3,d_4,d_5,d_6}
+\ReaderAlias{proof-cor:bounded-degree-partners}{A}{J(X)}
+\ReaderDetail{sec:split-basis}{\widehat A_0}{fact}
+  {The proof of the universal modified residue writes $B_1$ for the matrix in this role.}
+\ReaderDetail{sec:split-basis}{\widehat A_1}{fact}
+  {The proof of the universal modified residue writes $B_2$ for the matrix in this role.}
+\ReaderDetail{sec:fano-data}{a}{fact}
+  {For genera two to five it is the constant $c$ of the factor $e^{-ct}$ in the cited formulas for the quantum period. It is not the first parameter of the universal rank-two calculation.}
+\ReaderDetail{sec:fano-data}{d_n}{fact}
+  {The subscript is the degree. These numbers are unrelated to the matrix entry $d$ and to the degree of an index-two family.}
+\ReaderUse{sec:split-basis}{sec:introduction}{z}
+\ReaderUse{sec:split-basis}{sec:atomic-one-step}{\partial_z}
+\ReaderUse{prop:cubic-block-data}{sec:cubic-proof}{T}
+\ReaderUse{sec:split-basis}{sec:atomic-one-step}{I}
+\ReaderUse{proof-prop:cubic-block-data}{sec:cubic-proof}{y}
+\ReaderUse{sec:fano-data}{sec:atomic-one-step}{I}
+\ReaderUse{sec:fano-data}{sec:cubic-proof}{\diag}
+\ReaderUse{sec:fano-data}{sec:fano-classification}{g}
+\ReaderUse{sec:arithmetic-partners}{sec:cubic-proof}{\C}
+
+% Appendices A and B.
+\ReaderSymbol{sec:general-operations}{q_{\mathrm{fib}}}
+  {Fiber variable}{Novikov variable}
+  {The Novikov variable of the class of a line in a fiber of the projective bundle $\PP_Y(V)$. The comparison of Iritani and Koto is defined over Laurent series in a root of its inverse.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:general-operations}{r'}
+  {Ramification index of the bundle comparison}{Positive integer}
+  {The index of the root of the fiber variable in the comparison of Iritani and Koto: $r'=r$ when $r-1$ is even and $r'=2r$ when $r-1$ is odd. The comparison is defined over Laurent series in $q_{\mathrm{fib}}^{-1/r'}$.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:general-operations}{Q}
+  {Novikov variable}{Formal variable}
+  {The Novikov variable of $Y$: its monomials record the curve classes of $Y$. In the ring of the blowup comparison $Y$ is the variety that is blown up, and in the ring of the bundle comparison it is the base of the projective bundle.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:general-operations}{\widehat\tau}
+  {Bulk parameter of the projective bundle}{Formal coordinates}
+  {The bulk parameter of $\PP_Y(V)$: the formal coordinates on its cohomology on which its quantum product and quantum connection depend. The notation is that of Iritani and Koto.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:general-operations}{\widetilde\tau}
+  {Bulk parameter of the blowup}{Formal coordinates}
+  {The bulk parameter of $\Bl_ZY$: the formal coordinates on its cohomology on which its quantum product and quantum connection depend. The notation is Iritani's.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:general-operations}{Y}
+  {Variety}{Smooth projective variety}
+  {A smooth projective variety over the complex numbers. In a blowup it is the variety that is blown up, and in a projective bundle it is the base. In the threefold criterion it has dimension three.}
+  {}
+  {prop:intrinsic-count-formulas}
+\ReaderSymbol{sec:general-operations}{Z}
+  {Center}{Smooth closed subvariety of $Y$}
+  {The smooth subvariety of $Y$ that is blown up. Its codimension is $c$.}
+  {}
+  {prop:intrinsic-count-formulas}
+\ReaderSymbol{sec:general-operations}{V}
+  {Vector bundle}{Vector bundle on $Y$}
+  {A vector bundle of rank $r$ on $Y$. Its projective bundle is $\PP_Y(V)$.}
+  {}
+  {prop:intrinsic-count-formulas}
+\ReaderSymbol{proof-prop:intrinsic-count-formulas}{I}
+  {Either count}{Nonnegative integer attached to a variety}
+  {Either of the two counts $I_{\mathrm{exp}}$ and $I_{\mathrm{lat}}$, as in the statement.}
+  {}
+  {prop:intrinsic-count-formulas}
+\ReaderSymbol{proof-prop:intrinsic-count-formulas}{u_j}
+  {Change of the unit coordinate of a factor}{Formal scalar}
+  {The amount by which the coordinate along the unit class is changed on the $j$th of the $r$ target factors of the projective-bundle comparison. The change adds the scalar $u_j$ to Euler multiplication on that factor and leaves the other factors unchanged.}
+  {}
+  {prop:intrinsic-count-formulas}
+\ReaderSymbol{sec:motivic}{Y}
+  {Variety}{Smooth projective variety}
+  {A smooth projective variety over the complex numbers, of any dimension. In the operation formulas it is the variety that is blown up and the base of the projective bundle.}
+  {}
+  {prop:intrinsic-spectrum-formulas}
+\ReaderSymbol{sec:motivic}{Z}
+  {Center}{Smooth closed subvariety}
+  {The smooth closed subvariety of $Y$ that is blown up, of codimension $c$. In the factorization formula it is the connected center of one blowup or blowdown, of codimension $c_Z$.}
+  {}
+  {prop:intrinsic-spectrum-formulas}
+\ReaderSymbol{sec:motivic}{c}
+  {Center codimension}{Positive integer}
+  {The codimension of the center $Z$ in $Y$. For $c=1$ the blowup is an isomorphism and the term $(c-1)\mathfrak S(Z)$ is zero.}
+  {}
+  {prop:intrinsic-spectrum-formulas}
+\ReaderSymbol{prop:intrinsic-spectrum-formulas}{V}
+  {Vector bundle}{Vector bundle on $Y$}
+  {A vector bundle of rank $r$ on $Y$. Its projective bundle is $\PP_Y(V)$.}
+  {}
+  {prop:intrinsic-spectrum-formulas}
+\ReaderSymbol{sec:motivic}{r}
+  {Rank}{Positive integer}
+  {In the operation formulas, the rank of the vector bundle $V$ on $Y$. In the paragraph on the limits of the construction, the rank of a block whose leading term is a cyclic Jordan block.}
+  {}
+  {prop:intrinsic-spectrum-formulas}
+\ReaderSymbol{sec:motivic}{X}
+  {Smooth cubic threefold}{Smooth projective variety}
+  {A smooth cubic threefold over the complex numbers. In the paragraph on the dimensional limit it is instead any smooth projective variety of dimension $n$.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderSymbol{sec:motivic}{V_d}
+  {Index-two threefold}{Smooth complex Fano threefold of Picard rank one}
+  {A smooth Fano threefold of Picard rank one and index two of degree $d$, for $d=1,2,3$. The degree is the self-intersection $H^3$ of the ample generator $H$ of its Picard group.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{H}
+  {Hyperplane class}{Degree-two cohomology class}
+  {The class of a hyperplane. In the relation $H^{n+1}=Q$ it is the hyperplane class of $\PP^n$, with powers in the small quantum product. In the Chern class of the cubic it is the restriction to $X$ of the hyperplane class of $\PP^4$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{Q}
+  {Novikov variable of projective space}{Formal variable}
+  {The Novikov variable of the class of a line in $\PP^n$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{J}
+  {Invariant with the blowup formula}{Function on smooth projective varieties with values in an abelian group}
+  {Any invariant with values in an abelian group that satisfies $J(\Bl_ZY)=J(Y)+(c-1)J(Z)$ for every smooth center. If it is a birational invariant in dimension $n+2$, it vanishes on every smooth projective variety of dimension $n$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{N}
+  {Nilpotent leading term of the example}{Three-by-three matrix}
+  {The matrix $E_{12}+E_{23}$, a single nilpotent Jordan block of rank three. It is the coefficient of $z^{-1}$ in the connection matrix $A(z)=N/z+A_0$ of the example.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{P}
+  {Pairing matrix of the example}{Symmetric three-by-three matrix}
+  {The permutation matrix that exchanges the first and third basis vectors, taken as the matrix of a constant pairing. It satisfies $N^TP=PN$ and $PA_0=-A_0^TP$, which makes the pairing horizontal for $A(z)$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{A_0}
+  {Regular coefficient of the example}{Three-by-three matrix}
+  {The matrix $E_{21}-E_{32}$, the constant term of $A(z)$. It sends the first basis vector, which spans the kernel of $N$, to the second, which is not in that kernel.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{A(z)}
+  {Connection matrix of the example}{Matrix Laurent series}
+  {The matrix $N/z+A_0$ of the rank-three example, in an equation $z\partial_zy=A(z)y$ of the form of a centered block.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{S}
+  {Change of frame of a higher-rank modification}{Diagonal matrix}
+  {The matrix $\diag(1,z,\ldots,z^{r-1})$ that would modify the lattice of a block of rank $r$ whose leading term is a cyclic Jordan block. For rank two it is the matrix $\diag(1,z)$ of the modified lattice.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{A_k}
+  {Coefficient of the connection matrix}{Matrix}
+  {The coefficient of $z^k$ in the expansion $A(z)=z^{-1}N+A_0+zA_1+\cdots$ of the connection matrix of a centered block, for $k\ge0$. Its entry in row $i$, column $j$ is written $(A_k)_{ij}$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{X_d}
+  {Combined generator}{Generator of the reduced coefficient ring of $Y$}
+  {The generator of the reduced coefficient ring of $Y$ attached to an effective numerical curve class $d$: the Novikov monomial of $d$ times the exponential of its pairing with the divisor coordinates. The letter is not the cubic threefold $X$.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{D}
+  {Divisor class}{Class in the second cohomology of $Y$}
+  {A divisor class on $Y$, regarded as a direction of the bulk parameter. The derivative in this direction multiplies $X_d$ by the intersection number $D\cdot d$.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{d}
+  {Curve class}{Effective numerical curve class}
+  {An effective numerical curve class on $Y$.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderSymbol{proof-thm:additive-motivic-marker}{\PP_Z(N_{Z/Y})}
+  {Exceptional divisor}{Projective bundle over the center}
+  {The exceptional divisor of the blowup $\Bl_ZY$: the projective bundle of the normal bundle $N_{Z/Y}$ of the center $Z$ in $Y$, a vector bundle of rank $c$. Its spectrum is therefore $c\mathfrak S(Z)$.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderSymbol{proof-prop:hodge-marker-separation}{c(T_X)}
+  {Total Chern class}{Cohomology class of the cubic threefold}
+  {The total Chern class of the tangent bundle $T_X$ of the cubic threefold $X$. Its top-degree part gives the Euler characteristic $-6$.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderAlias{proof-prop:intrinsic-count-formulas}{u_j}{u_i}
+\ReaderDetail{sec:general-operations}{q_{\mathrm{fib}}}{fact}
+  {Its degree is $2r$.}
+\ReaderDetail{sec:general-operations}{Q}{fact}
+  {For a projective bundle, Iritani and Koto record a curve class of the bundle by a power of the fiber variable, whose exponent is the degree of the class on the relative hyperplane class, times the monomial of its image in $Y$.}
+\ReaderDetail{sec:general-operations}{\Bl_ZY}{fact}
+  {For a general additive invariant the $c-1$ center summands contribute separate corrections $c_w(\omega_j)$. For the two counts each of them equals $I(Z)$.}
+\ReaderDetail{sec:motivic}{\delta^\sharp}{fact}
+  {For a counted block it is a complex number, and the regular comparisons of the blowup and projective-bundle formulas preserve its value.}
+\ReaderUse{sec:general-operations}{sec:cubic-proof}{\C}
+\ReaderUse{prop:intrinsic-count-formulas}{prop:numerical-blowup}{I}
+\ReaderUse{proof-cor:threefold-marker}{sec:cubic-proof}{\PP^4}
+\ReaderUse{sec:motivic}{sec:cubic-proof}{\C}
+\ReaderUse{sec:motivic}{sec:introduction}{z}
+\ReaderUse{sec:motivic}{sec:atomic-one-step}{E}
+\ReaderUse{sec:motivic}{sec:cubic-proof}{\diag}
+\ReaderUse{proof-lem:constant-residue-spectrum}{sec:atomic-one-step}{R}
+
+% Letters introduced by the text changes of December 2026, and the conclusion.
+\ReaderSymbol{sec:blowup-centers}{\sigma}
+  {Bulk parameter of the center}{Formal parameter with values in the cohomology of the center}
+  {The bulk parameter of the center $Z$. It is written $\sigma=\sigma^01+\sigma^{(2)}+\sigma'$ with its unit, divisor and remaining components.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{i}
+  {Inclusion of the center}{Closed embedding}
+  {The inclusion of the smooth center $Z$ in the ambient variety $Y$.}
+  {}
+  {eq:center-novikov-map-atomic}
+\ReaderSymbol{sec:blowup-centers}{Q}
+  {Novikov variable of the ambient variety}{Formal variable}
+  {The Novikov variable of $Y$. Its monomials record the curve classes of $Y$.}
+  {}
+  {eq:center-novikov-map-atomic}
+\ReaderSymbol{proof-cor:voisin-separation}{\Theta}
+  {Theta divisor class}{Cohomology class of degree two}
+  {The class of the theta divisor of the intermediate Jacobian of the cubic threefold.}
+  {}
+  {cor:voisin-separation}
+\ReaderSymbol{sec:general-operations}{\overline K}
+  {Common overfield}{Algebraically closed field}
+  {A fixed algebraically closed field that contains the generic coefficient fields of the terms of a comparison. The primary blocks are formed over it.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:general-operations}{\Phi_j}
+  {Component of the bundle comparison}{Homomorphism of modules}
+  {The $j$th component, for $0\le j\le r-1$, of the comparison of Iritani and Koto. It maps the quantum $D$-module of $\PP_Y(V)$, after the Laurent extension in the fiber variable, to the $j$th copy of the quantum $D$-module of $Y$.}
+  {}
+  {sec:general-operations}
+\ReaderDetail{sec:general-operations}{\Phi_j}{fact}
+  {It is $q_{\mathrm{fib}}^{-(r-1)/(2r)}$ times a map that is homogeneous of degree zero, so it has degree $-(r-1)$ and preserves parity.}
+\ReaderSymbol{sec:general-operations}{\mathrm{FT}}
+  {Fourier transformation}{Isomorphism of modules}
+  {The Fourier transformation in the construction of Iritani and Koto. It is homogeneous of degree zero and involves no root of $q_{\mathrm{fib}}$. Its inverse is the first step of the component $\Phi_j$.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:general-operations}{\Pi_j}
+  {Second step of the component}{Homomorphism of modules}
+  {The map of Iritani and Koto that is composed with the inverse Fourier transformation to give $\Phi_j$, up to a change of bulk coordinates. It takes each basis element to $q_{\mathrm{fib}}^{-(r-1)/(2r)}$ times an element with coefficients in integral powers of $q_{\mathrm{fib}}^{1/r}$.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:conclusion}{X}
+  {Cubic threefold}{Smooth complex cubic threefold}
+  {A smooth cubic threefold over the complex numbers. In the paragraph on cancellation $X$ and $Y$ are two of them.}
+  {}
+  {sec:conclusion}
+\ReaderSymbol{sec:conclusion}{Y}
+  {Two varieties in this section}{Smooth projective varieties}
+  {In the blowup formula it is the smooth projective variety that is blown up. In the paragraph on cancellation it is a second smooth cubic threefold.}
+  {}
+  {sec:conclusion}
+\ReaderSymbol{sec:conclusion}{Z}
+  {Center}{Smooth closed subvariety of $Y$}
+  {The smooth subvariety of $Y$ that is blown up. Its codimension is $c$.}
+  {}
+  {sec:conclusion}
+\ReaderSymbol{sec:conclusion}{c}
+  {Center codimension}{Positive integer}
+  {The codimension of the center $Z$ in $Y$.}
+  {}
+  {sec:conclusion}
+\ReaderSymbol{sec:conclusion}{H^3}
+  {Third cohomology}{Rational Hodge structure of weight three}
+  {The third cohomology of a Fano threefold with rational coefficients, with its Hodge structure.}
+  {}
+  {thm:hodge-conservation}
+\ReaderSymbol{sec:conclusion}{X\cong Y}
+  {Isomorphism of cubic threefolds}{Statement}
+  {The cubic threefolds $X$ and $Y$ are isomorphic as algebraic varieties.}
+  {}
+  {sec:conclusion}
+\ReaderUse{sec:fano-classification}{sec:cubic-proof}{T}
+\ReaderUse{proof-lem:hodge-fixed-comparison}{sec:blowup-centers}{q_{\mathrm{exc}}}
+\ReaderUse{sec:conclusion}{paper-start}{X\times\PP^1}
+\ReaderUse{sec:conclusion}{paper-start}{\PP^1}
+\ReaderUse{sec:conclusion}{sec:introduction}{\PP^2}
+\ReaderUse{sec:conclusion}{sec:cubic-proof}{\PP^4}
+\ReaderUse{sec:conclusion}{sec:blowup-centers}{\Bl_ZY}
+\ReaderUse{sec:conclusion}{sec:motivic}{J}
+\ReaderAlias{sec:fano-data}{y_3}{y_0,y_1,y_2}
+\ReaderSymbol{sec:fano-classification}{U_{48,160}}
+  {Matrix of the degree-two family}{Four-by-four matrix}
+  {The matrix $U_{a,b}$ of the universal rank-two calculation with $a=48$ and $b=160$. At $q=1$ it is the matrix of the index-two family of degree two.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{sec:fano-data}{U_{c,d}}
+  {Matrix of an index-two family}{Four-by-four matrix}
+  {The matrix $U_{a,b}$ of the universal rank-two calculation with the entries $c$ and $d$ of the table as its parameters. At $q=1$ it is the matrix $U$ of each of the three index-two rows.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{proof-cor:bounded-degree-partners}{H}
+  {Kernel of an isogeny}{Finite group}
+  {A subgroup of the finite group $A[M](\overline K)$.}
+  {}
+  {proof-cor:bounded-degree-partners}
+\ReaderUse{sec:general-operations}{sec:blowup-centers}{\iota_j}
+
+% Letters of the running text and indices.
+\ReaderSymbol{paper-start}{D}
+  {Differential operators}{Ring of operators}
+  {A $D$-module is a module over a ring of differential operators: a module on which derivatives act. The quantum $D$-module is the cohomology of a variety over its ring of quantum parameters, with the quantum connection.}
+  {}
+  {paper-start}
+\ReaderUse{sec:introduction}{paper-start}{D}
+\ReaderSymbol{sec:introduction}{S}
+  {Surface}{Smooth projective surface}
+  {A surface that occurs as the center of a blowup of a fourfold.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{H^5}
+  {Fifth cohomology}{Cohomology group with its Hodge structure}
+  {The cohomology in degree five of the fourfold $X\times\PP^1$. The classical blowup formula places the contribution of a surface in this degree.}
+  {}
+  {sec:introduction}
+\ReaderAlias{sec:introduction}{H^3(X,\Q)}{H^3}
+\ReaderSymbol{sec:atomic-one-step}{H^k}
+  {Cohomology in one degree}{Complex vector space}
+  {The cohomology of $Y$ in degree $k$. The grading operator multiplies it by $(k-n)/2$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{k}
+  {Cohomological degree}{Nonnegative integer}
+  {The degree of a cohomology class.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{n}
+  {Dimension, or an integer}{Integer}
+  {In the grading operator it is the complex dimension of $Y$. In the condition that $\delta^\sharp$ is not of the form $n^2$ it is any integer.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{c_1}
+  {First Chern class}{Cohomology class of degree two}
+  {The first Chern class of the tangent bundle of $Y$, which is its anticanonical class. It is the constant term of the Euler field.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{\alpha}
+  {Index of the basis}{Index}
+  {It numbers the homogeneous basis $(\phi_\alpha)$ of the even cohomology and the bulk coordinates $t^\alpha$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{i}
+  {Index}{Index}
+  {It numbers the primary blocks, or the rows of a matrix.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{j}
+  {Index}{Index}
+  {It numbers the primary blocks, or the columns of a matrix.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{O}
+  {Order of vanishing}{Notation for a remainder}
+  {$O(z^m)$ stands for a power series in $z$ whose terms all have order at least $m$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{proof-prop:generic-spectral-connection-splitting}{n}
+  {Order in the recursion}{Positive integer}
+  {The gauge is found one power of $z$ at a time. At step $n$ the equation is read at order $z^{n-1}$.}
+  {}
+  {prop:generic-spectral-connection-splitting}
+\ReaderSymbol{proof-prop:generic-spectral-connection-splitting}{B_{n,ij}}
+  {Right-hand side of the recursion}{Matrix}
+  {The $(i,j)$-block of the terms already known at step $n$.}
+  {}
+  {prop:generic-spectral-connection-splitting}
+\ReaderSymbol{proof-prop:generic-spectral-connection-splitting}{m}
+  {Lowest order}{Integer}
+  {The exponent of $z$ in the first nonzero coefficient of an off-diagonal block.}
+  {}
+  {prop:generic-spectral-connection-splitting}
+\ReaderSymbol{sec:atomic-one-step}{A_2}
+  {Second-order coefficient}{Linear endomorphism}
+  {The coefficient of $z^2$ in the centered connection matrix $A(z)$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{a}
+  {Entry of the regular coefficient}{Scalar}
+  {The upper-left entry of the regular coefficient $A_0$ in a frame adapted to the line $L$. It is also the upper-left entry of the residue $R$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{b}
+  {Entry of the regular coefficient}{Scalar}
+  {The upper-right entry of the regular coefficient $A_0$ in a frame adapted to the line $L$. The residue $R$ does not involve it.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{c}
+  {Entry of the first-order coefficient}{Scalar}
+  {The lower-left entry of the first-order coefficient $A_1$. It is the lower-left entry of the residue $R$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{d}
+  {Entry of the regular coefficient}{Scalar}
+  {The lower-right entry of the regular coefficient $A_0$ in a frame adapted to the line $L$. The lower-right entry of the residue $R$ is $d-1$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{sec:atomic-one-step}{s}
+  {Section of the block}{Element of the lattice $E$}
+  {A formal section of the block that is regular at $z=0$. It lies in $E^\sharp$ when its value at $z=0$ lies in the line $L$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{proof-lem:A0preserve}{T}
+  {Transpose}{Operation on matrices}
+  {The superscript $T$ denotes the transpose of a matrix.}
+  {}
+  {lem:A0preserve}
+\ReaderSymbol{proof-lem:A0preserve}{x}
+  {Vector of the nilpotent line}{Element of $L$}
+  {A vector in the kernel of $N$.}
+  {}
+  {lem:A0preserve}
+\ReaderSymbol{sec:atomic-one-step}{e_1}
+  {Adapted frame}{Basis vectors of the block}
+  {The vector $e_1$ spans the line $L$, and $e_2$ completes it to a frame with $Ne_2=\nu e_1$. The modified lattice has the frame $e_1,ze_2$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderAlias{sec:atomic-one-step}{e_1}{e_2}
+\ReaderSymbol{sec:atomic-one-step}{E_{ij}}
+  {Matrix units}{Matrices}
+  {The matrix $E_{ij}$ has a one in row $i$ and column $j$ and zeros elsewhere.}
+  {}
+  {sec:atomic-one-step}
+\ReaderAlias{sec:atomic-one-step}{E_{ij}}{E_{12},E_{21}}
+\ReaderSymbol{sec:atomic-one-step}{R_1}
+  {Next coefficient}{Two-by-two matrix}
+  {The coefficient of $z$ in the modified connection matrix $A^\sharp=R+zR_1+\cdots$.}
+  {}
+  {sec:atomic-one-step}
+\ReaderSymbol{proof-lem:cyclic-primary-persistence}{v}
+  {Cyclic vector}{Element of the cluster}
+  {A vector for which $v$ and $Nv$ form a basis of the cluster.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderSymbol{proof-lem:cyclic-primary-persistence}{C}
+  {Commuting operator}{Endomorphism of the cluster}
+  {Any operator that commutes with $N$. The argument applies to the leading coefficient $C_\partial$.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderSymbol{proof-lem:cyclic-primary-persistence}{\alpha}
+  {Coefficients of the commuting operator}{Elements of the ring $\mathcal O$}
+  {The coefficients in $C=\alpha I+\beta N$.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderAlias{proof-lem:cyclic-primary-persistence}{\alpha}{\beta}
+\ReaderSymbol{proof-lem:cyclic-primary-persistence}{B}
+  {Auxiliary matrix}{Two-by-two matrix}
+  {The matrix $q_\partial A_0-C_{\partial,0}$.}
+  {}
+  {lem:cyclic-primary-persistence}
+\ReaderSymbol{proof-lem:triple-primary-persistence}{v}
+  {Cyclic vector}{Element of the cluster}
+  {A vector for which $v$, $Nv$ and $N^2v$ form a basis of the cluster.}
+  {}
+  {lem:triple-primary-persistence}
+\ReaderSymbol{proof-lem:triple-primary-persistence}{a_0}
+  {Coefficients of the commuting operator}{Elements of the ring $\mathcal O$}
+  {The coefficients in $C=a_0I+a_1N+a_2N^2$.}
+  {}
+  {lem:triple-primary-persistence}
+\ReaderAlias{proof-lem:triple-primary-persistence}{a_0}{a_1,a_2}
+\ReaderSymbol{proof-lem:triple-primary-persistence}{j}
+  {Exponent}{Positive integer}
+  {The exponent in the trace $p_j$ of the power $N^j$.}
+  {}
+  {lem:triple-primary-persistence}
+\ReaderSymbol{proof-lem:triple-primary-persistence}{T}
+  {Polynomial variable}{Formal variable}
+  {The variable of the characteristic polynomial.}
+  {}
+  {lem:triple-primary-persistence}
+\ReaderSymbol{proof-prop:rank2-rigidity}{k}
+  {Coefficient of a possible pole}{Scalar}
+  {The only coefficient that could give the modified base connection a pole. The proof shows that it is zero.}
+  {}
+  {prop:rank2-rigidity}
+\ReaderSymbol{proof-prop:rank2-rigidity}{S_{\rm target}}
+  {Changes of frame}{Diagonal matrices}
+  {The matrices $\diag(1,z)$ of the modified lattices at the target and at the source of the isomorphism $G$.}
+  {}
+  {prop:rank2-rigidity}
+\ReaderAlias{proof-prop:rank2-rigidity}{S_{\rm target}}{S_{\rm source}}
+\ReaderSymbol{sec:blowup-centers}{c_1}
+  {First Chern class}{Cohomology class of degree two}
+  {The first Chern class of a vector bundle. For a variety it is that of the tangent bundle.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{N_{Z/Y}}
+  {Normal bundle}{Vector bundle on the center}
+  {The normal bundle of the center $Z$ in $Y$. Its rank is the codimension $c$.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{H^*}
+  {Cohomology}{Graded complex vector space}
+  {The cohomology of the center $Z$ in all degrees.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{x}
+  {Generators in the model}{Formal variables}
+  {Two generators that the first map sends to the same variable $q$ and the second map keeps apart.}
+  {}
+  {sec:blowup-centers}
+\ReaderAlias{sec:blowup-centers}{x}{y}
+\ReaderSymbol{sec:blowup-centers}{q}
+  {Common image in the model}{Formal variable}
+  {The variable to which the first map sends both generators $x$ and $y$.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{s}
+  {Independent variable in the model}{Formal variable}
+  {An independent target variable. Its exponential marks the image of the generator $x$.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{t}
+  {Independent target coordinate}{Formal coordinate}
+  {In the model it is an independent target variable, whose exponential marks the image of the generator $y$. In the table it is the coordinate of the ambient copy, with values in the cohomology of $Y$.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{sec:blowup-centers}{e}
+  {Base of the exponential}{Number}
+  {The base of the natural exponential function.}
+  {}
+  {sec:blowup-centers}
+\ReaderSymbol{lem:faithful-center-base-change}{j}
+  {Index of a center copy}{Integer}
+  {It runs from $0$ to $c-2$, over the $c-1$ center copies.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{N_1}
+  {Numerical curve classes}{Free abelian group of finite rank}
+  {The group of curve classes on the center $Z$ modulo numerical equivalence.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:faithful-center-base-change}{k}
+  {Index of a divisor}{Integer}
+  {It runs from $1$ to $\rho$, over the divisors $D_1,\ldots,D_\rho$.}
+  {}
+  {lem:faithful-center-base-change}
+\ReaderSymbol{proof-lem:ruled-product}{H^1}
+  {First cohomology on the domain curve}{Obstruction space}
+  {The first cohomology of the domain curve of a stable map, with coefficients in the pullback of the tangent bundle of $C$. It holds the obstructions that come from the constant factor of the map. It is zero: the map to $C$ is constant, so the pullback is a trivial line bundle, and the domain has genus zero.}
+  {}
+  {lem:ruled-product}
+\ReaderUse{proof-prop:atomic-lowdim}{sec:atomic-one-step}{\partial_z}
+\ReaderSymbol{proof-prop:atomic-lowdim}{e_\nu}
+  {Bulk degrees}{Even integers at least two}
+  {The cohomological degrees of the bulk classes inserted in a term of the quantum product, other than the unit.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{\nu}
+  {Index of an insertion}{Index}
+  {It numbers the bulk classes inserted in a term of the quantum product.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderSymbol{proof-prop:atomic-lowdim}{b_0}
+  {Even Betti numbers}{Positive integers}
+  {The dimensions of the cohomology of the surface $S$ in degrees zero, two and four.}
+  {}
+  {prop:atomic-lowdim}
+\ReaderAlias{proof-prop:atomic-lowdim}{b_0}{b_2,b_4}
+\ReaderSymbol{proof-prop:universal-rank-two-residue}{i}
+  {Label of a block}{Label}
+  {Either $+$, for the block with nonzero eigenvalues, or $0$, for the nilpotent block.}
+  {}
+  {prop:universal-rank-two-residue}
+\ReaderSymbol{proof-lem:special-projective-line}{\alpha}
+  {Class on the threefold}{Even cohomology class}
+  {A class in the even cohomology of $T$.}
+  {}
+  {lem:special-projective-line}
+\ReaderSymbol{proof-lem:special-projective-line}{p}
+  {Point class}{Cohomology class of degree two}
+  {The point class of the factor $\PP^1$.}
+  {}
+  {lem:special-projective-line}
+\ReaderSymbol{sec:fano-classification}{c=48}
+  {First parameter of the example}{Entry of a matrix}
+  {The entry written $c$ in the table of the appendix on Fano data. It is the parameter $a$ of the universal rank-two calculation.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{sec:fano-classification}{d=160}
+  {Second parameter of the example}{Entry of a matrix}
+  {The entry written $d$ in the table of the appendix on Fano data. It is the parameter $b$ of the universal rank-two calculation, and not the degree of the family.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{sec:fano-classification}{q}
+  {Novikov variable}{Formal variable}
+  {The parameter $q$ of the universal rank-two calculation. The example takes $q=1$.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{sec:fano-classification}{X}
+  {Fano threefold}{Smooth complex threefold}
+  {A smooth Fano threefold of Picard rank one.}
+  {}
+  {sec:fano-classification}
+\ReaderSymbol{proof-lem:odd-selector}{e}
+  {Unit of the factor}{Element of the even part}
+  {The unit of a primary factor whose even part has rank one. It spans the even part.}
+  {}
+  {lem:odd-selector}
+\ReaderSymbol{proof-lem:odd-selector}{\alpha}
+  {Holomorphic one-form}{Differential form on the surface}
+  {A nonzero holomorphic one-form on the surface, assumed to exist for a contradiction.}
+  {}
+  {lem:odd-selector}
+\ReaderSymbol{proof-lem:odd-selector}{i}
+  {Imaginary unit}{Complex number}
+  {The square root of $-1$. With this factor the class $i\alpha\wedge\bar\alpha$ is real.}
+  {}
+  {lem:odd-selector}
+\ReaderSymbol{proof-cor:v14-one-step}{U}
+  {Bundle on the genus-eight threefold}{Vector bundle of rank two}
+  {The rank-two bundle on $V$ in the flop of Kuznetsov.}
+  {}
+  {cor:v14-one-step}
+\ReaderSymbol{proof-cor:v14-one-step}{E^*}
+  {Bundle on the Pfaffian cubic}{Vector bundle of rank two}
+  {The rank-two bundle on the cubic threefold $X$ in the flop of Kuznetsov. It is the dual of a bundle $E$.}
+  {}
+  {cor:v14-one-step}
+\ReaderSymbol{cor:fermat-separation}{x_1}
+  {Homogeneous coordinates}{Coordinates on $\PP^4$}
+  {The homogeneous coordinates $x_1,\ldots,x_5$ of projective four-space.}
+  {}
+  {cor:fermat-separation}
+\ReaderAlias{cor:fermat-separation}{x_1}{x_2,x_3,x_4,x_5}
+\ReaderSymbol{sec:hodge-conservation}{s}
+  {Section of the lattice}{Element of $E$}
+  {A formal section that is regular at $z=0$. It lies in $E^\sharp$ when its value at $z=0$ lies in the image of $N$.}
+  {}
+  {sec:hodge-conservation}
+\ReaderSymbol{sec:hodge-conservation}{i}
+  {Index of a representation}{Index}
+  {It numbers the irreducible representations $V_i$ of $G_\C$.}
+  {}
+  {sec:hodge-conservation}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{j}
+  {Index of a center copy}{Integer}
+  {It runs from $0$ to $c-2$, over the $c-1$ center copies.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{k}
+  {Index of a divisor}{Index}
+  {It numbers the separating divisors $D_k$.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-prop:hodge-operations}{\alpha}
+  {Holomorphic one-form}{Differential form on the surface}
+  {A holomorphic one-form on the surface.}
+  {}
+  {prop:hodge-operations}
+\ReaderSymbol{proof-prop:hodge-operations}{i}
+  {Imaginary unit}{Complex number}
+  {The square root of $-1$. With this factor the class $i\alpha\wedge\bar\alpha$ is real.}
+  {}
+  {prop:hodge-operations}
+\ReaderSymbol{sec:general-operations}{j}
+  {Index of a summand}{Integer}
+  {It numbers the copies in a comparison: from $0$ to $c-2$ over the center, and from $0$ to $r-1$ for a projective bundle.}
+  {}
+  {sec:general-operations}
+\ReaderSymbol{sec:motivic}{n}
+  {Dimension, or an integer}{Integer}
+  {The dimension of a projective space or of a variety. In the definition of $\mathcal D$ it is any integer.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{lem:constant-residue-spectrum}{n}
+  {Integer}{Integer}
+  {Any integer. Its square is excluded from the allowed discriminants.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{f}
+  {Numerator and denominator}{Elements of the reduced coefficient ring}
+  {A fraction $f/g$ that all the derivations annihilate.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderAlias{proof-lem:constant-residue-spectrum}{f}{g}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{x}
+  {The monomials}{Formal variables}
+  {All the monomials of the reduced coefficient ring together.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{e}
+  {Base of the exponential}{Number}
+  {The base of the natural exponential function.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{t}
+  {Scaling parameters}{Formal variables}
+  {The parameters of the rescaling $x\mapsto e^tx$, which multiplies each monomial by its own character.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{f_a}
+  {Coefficients of the numerator}{Constants}
+  {The coefficient of the monomial with index $a$ in $f$, and likewise for $b$.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderAlias{proof-lem:constant-residue-spectrum}{f_a}{f_b}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{g_a}
+  {Coefficients of the denominator}{Constants}
+  {The coefficient of the monomial with index $a$ in $g$, and likewise for $b$.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderAlias{proof-lem:constant-residue-spectrum}{g_a}{g_b}
+\ReaderSymbol{proof-lem:constant-residue-spectrum}{a}
+  {Indices of monomials}{Indices}
+  {Two indices of monomials of the reduced coefficient ring.}
+  {}
+  {lem:constant-residue-spectrum}
+\ReaderAlias{proof-lem:constant-residue-spectrum}{a}{b}
+\ReaderSymbol{sec:motivic}{\delta}
+  {Allowed discriminant}{Element of $\mathcal D$}
+  {A value of the residue discriminant that the count admits. It indexes the basis element $e_\delta$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{d}
+  {Degree of an index-two threefold}{Integer}
+  {The degree $d=1,2,3$ of the Fano threefold $V_d$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{a}
+  {Class of varieties}{Element of $K_0(\operatorname{Var}_{\C})$}
+  {Any class in the Grothendieck group of varieties.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{\PP^n}
+  {Projective space}{Smooth projective variety}
+  {Projective space of dimension $n$. Its spectrum is zero.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{\Bl_X\PP^5}
+  {Blowup along the cubic}{Smooth projective fivefold}
+  {The blowup of $\PP^5$ along a smooth cubic threefold $X$. It is birational to $\PP^5$, and its count is one.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{\PP^5}
+  {Projective five-space}{Smooth projective fivefold}
+  {Projective space of dimension five, which contains the cubic threefold $X$ through $\PP^4$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{\PP^2}
+  {Projective plane}{Smooth projective surface}
+  {Projective space of dimension two. Blowing up $X\times\PP^2$ along a copy of $X$ shows the dimensional limit.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{p}
+  {Point}{Point of a variety}
+  {A point: of the plane $\PP^2$ in the dimensional limit, and of the cubic threefold $X$ in the comparison of Hodge diamonds.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{C}
+  {Curve}{Smooth projective curve of genus five}
+  {A smooth curve of bidegree $(2,6)$ on the quadric surface $\PP^1\times\PP^1$ in $\PP^3$.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderSymbol{proof-prop:hodge-marker-separation}{\OO(2,6)}
+  {Line bundle}{Line bundle on $\PP^1\times\PP^1$}
+  {The line bundle of bidegree $(2,6)$. The curve $C$ is a smooth member of its linear system.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderSymbol{proof-prop:hodge-marker-separation}{K_X}
+  {Canonical class}{Line bundle on the cubic threefold}
+  {The canonical bundle of the cubic threefold $X$, equal to $\OO_X(-2)$.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderSymbol{proof-prop:hodge-marker-separation}{\OO_X}
+  {Line bundle on the cubic}{Line bundle}
+  {$\OO_X(-2)$ is the restriction to $X$ of the line bundle of degree $-2$ on $\PP^4$.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderSymbol{proof-prop:hodge-marker-separation}{h^{1,1}}
+  {Hodge numbers}{Nonnegative integers}
+  {The number $h^{p,q}$ is the dimension of the Hodge summand $H^{p,q}$ of the variety in question.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderAlias{proof-prop:hodge-marker-separation}{h^{1,1}}{h^{2,2},h^{2,1},h^{1,2},h^{3,0},h^{0,3},h^{0,0},h^{3,3}}
+\ReaderSymbol{cor:factorization-spectrum}{\PP^m}
+  {Projective spaces}{Smooth projective varieties}
+  {The factor $\PP^m$ of the stabilization, and the projective space $\PP^{m+3}$ of the same dimension as $X\times\PP^m$.}
+  {}
+  {cor:factorization-spectrum}
+\ReaderAlias{cor:factorization-spectrum}{\PP^m}{\PP^{m+3}}
+\ReaderSymbol{sec:motivic}{T}
+  {Transpose}{Operation on matrices}
+  {The superscript $T$ denotes the transpose of a matrix.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{i}
+  {Row index}{Integer}
+  {It numbers the rows of a matrix.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{j}
+  {Column index}{Integer}
+  {It numbers the columns of a matrix.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{k}
+  {Order in the connection variable}{Nonnegative integer}
+  {The exponent of $z$ at which the coefficient $A_k$ stands.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:split-basis}{O}
+  {Order of vanishing}{Notation for a remainder}
+  {$O(z^m)$ stands for a power series in $z$ whose terms all have order at least $m$.}
+  {}
+  {sec:split-basis}
+\ReaderSymbol{sec:split-basis}{n}
+  {Order in the connection variable}{Positive integer}
+  {The exponent of $z$ at which the gauge coefficient $G_n$ stands.}
+  {}
+  {sec:split-basis}
+\ReaderSymbol{sec:split-basis}{i}
+  {Labels of the blocks}{Labels}
+  {The labels $+$, $-$ and $0$ of the three blocks.}
+  {}
+  {sec:split-basis}
+\ReaderAlias{sec:split-basis}{i}{j}
+\ReaderUse{sec:fano-data}{sec:introduction}{z}
+\ReaderUse{sec:fano-data}{sec:atomic-one-step}{\partial_z}
+\ReaderSymbol{sec:fano-data}{i}
+  {Row and column}{Integers}
+  {The row $i$ and the column $j$ of a matrix entry.}
+  {}
+  {sec:fano-data}
+\ReaderAlias{sec:fano-data}{i}{j}
+\ReaderSymbol{sec:fano-data}{n}
+  {Degree in the period}{Nonnegative integer}
+  {The exponent of $q$ at which a coefficient stands.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:fano-data}{\partial_q}
+  {Derivative in the Novikov variable}{Derivation}
+  {The derivative with respect to $q$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:introduction}{\mathbf Q}
+  {Rational numbers}{Field}
+  {The field of rational numbers. The cited cubic threefolds are defined over it.}
+  {}
+  {sec:introduction}
+\ReaderUse{sec:torelli}{sec:introduction}{\mathcal F}
+\ReaderSymbol{sec:motivic}{\mathbf A^1}
+  {Affine line}{Algebraic variety}
+  {The affine line over the complex numbers. Its class is $\mathbb L$.}
+  {}
+  {thm:additive-motivic-marker}
+\ReaderSymbol{sec:fano-data}{\mathsf t}
+  {Transpose}{Operation on matrices}
+  {The superscript denotes the transpose of a matrix. It is not the parameter $t$.}
+  {}
+  {sec:fano-data}
+\ReaderSymbol{sec:atomic-one-step}{\Lambda}
+  {Novikov field}{Field}
+  {The field $\Lambda$ is the fraction field of the numerical Novikov ring of $Y$, and $\overline\Lambda$ is an algebraic closure of it. Their elements are constant in the bulk directions.}
+  {}
+  {subsec:rank-two-counts}
+\ReaderAlias{sec:atomic-one-step}{\Lambda}{\overline\Lambda}
+\ReaderSymbol{sec:atomic-one-step}{\mathcal O}
+  {Power series in the bulk coordinates}{Complete local ring}
+  {The ring $\overline\Lambda[[t]]$ of formal power series in the even bulk coordinates, over an algebraic closure of the Novikov field. Its fraction field contains the generic coefficient field $K_Y$.}
+  {}
+  {subsec:rank-two-counts}
+\ReaderSymbol{sec:atomic-one-step}{t}
+  {Even bulk coordinates}{Formal coordinates}
+  {All the even bulk coordinates $t^\alpha$ together. The small quantum point is $t=0$.}
+  {}
+  {subsec:rank-two-counts}
+\ReaderSymbol{sec:atomic-one-step}{H}
+  {Hyperplane class}{Cohomology class of degree two}
+  {The class of a point on $\PP^1$, in the example of the projective line.}
+  {}
+  {subsec:rank-two-counts}
+\ReaderSymbol{sec:atomic-one-step}{Q}
+  {Novikov variable of the line}{Formal variable}
+  {The Novikov variable of $\PP^1$, in the example of the projective line.}
+  {}
+  {subsec:rank-two-counts}
+\ReaderUse{sec:blowup-centers}{sec:hodge-conservation}{H^{p,q}}
+\ReaderUse{sec:blowup-centers}{paper-start}{D}
+\ReaderSymbol{sec:blowup-centers}{(-1)^{p-q}}
+  {Sign on a Hodge summand}{Sign}
+  {The factor by which the element $-1$ of the Hodge circle acts on the Hodge summand $H^{p,q}$. The two exponents have the same parity, so the sign depends only on the cohomological degree $p+q$.}
+  {}
+  {sec:blowup-centers}
+\ReaderAlias{sec:blowup-centers}{(-1)^{p-q}}{(-1)^{p+q}}
+\ReaderSymbol{proof-lem:hodge-fixed-comparison}{Q}
+  {Novikov variable of the ambient variety}{Formal variable}
+  {The Novikov variable of the variety $T$ that is blown up. Its monomials record the curve classes of $T$.}
+  {}
+  {lem:hodge-fixed-comparison}
+\ReaderSymbol{proof-lem:special-projective-line}{H^{\mathrm{ev}}(T)}
+  {Even cohomology}{Graded vector space}
+  {The direct sum of the cohomology groups of $T$ in even degrees.}
+  {}
+  {lem:special-projective-line}
+\ReaderSymbol{sec:motivic}{\PP^4}
+  {Projective four-space}{Smooth projective fourfold}
+  {Projective space of dimension four. It contains the cubic threefold $X$ as a hypersurface and is a hyperplane of $\PP^5$.}
+  {}
+  {sec:motivic}
+\ReaderSymbol{sec:motivic}{\PP^3}
+  {Projective three-space}{Smooth projective threefold}
+  {Projective space of dimension three. It contains the quadric surface $\PP^1\times\PP^1$ and the curve $C$ on it. Its invariant value is zero.}
+  {}
+  {prop:hodge-marker-separation}
+\ReaderSymbol{sec:atomic-one-step}{\PP^1}
+  {Projective line}{Projective space of dimension one}
+  {The example of this paragraph. Its small quantum cohomology has the relation $H^{\star2}=Q$.}
+  {}
+  {subsec:rank-two-counts}

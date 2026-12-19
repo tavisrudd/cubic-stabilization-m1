@@ -435,7 +435,7 @@
       "hypotheses": "A characteristic-zero field and a nonzero square root r of three times the line-class Novikov variable. Lean takes the two displayed matrices as data and checks the finite matrix and normalized-gauge calculations.",
       "conclusion": "The Euler matrix has eigenvalues 6r, -6r, 0, 0 with one rank-two Jordan block at zero; the first two reduced coefficients and the modified residue have the displayed values and indicial polynomial; the normalized block gauge exists and is unique coefficientwise; and the resulting exponent difference 2/3 is not an integer.",
       "cautions": "Fragment. Lean checks the algebraic reduction but does not derive the quantum products or identify the input matrices with the cubic QDM. That identification is now derived in the manuscript from Beauville’s published formulas. Higher gauge coefficients are established recursively rather than explicitly computed.",
-      "statement_digest": "1c7f425320cb2dfafaa938410cd591cd7046cf5440d00d8f181a1f9e0a96af7d",
+      "statement_digest": "8d9d8fcd780590df45327c596c7b4d55743e228bede471f98992b89a070b51f4",
       "terminal_digest": "ef30fb83a5f676b8b5cefdbd458b64c2167358fb669bad8af85a8ce511455d44"
     },
     {
@@ -467,7 +467,7 @@
       "hypotheses": "The frame is adapted: the leading coefficient of the loop direction is the square-zero matrix whose only nonzero entry is an invertible upper-right entry, the unit coming from the leading Euler operator. Two is invertible in the coefficient ring, which over the germ ring is automatic. The pairing is horizontal for the loop direction and its leading coefficient has invertible determinant, which is nondegeneracy in the form the germ ring supports; and the pair of connection matrices is flat, in every coordinate direction for the germ statement. The two final terminals instead assume the coefficient equations directly: for the first, that the upper-right entry of the residue is invertible and that the order minus-one coefficient of flatness in the modified lattice vanishes; for the second, that the entrywise derivation carries the residue to its commutator with a supplied regular matrix.",
       "conclusion": "Flatness forces the leading coefficient of the modified base direction to vanish, so the modified connection is regular in that direction; the next order of flatness is then the Lax equation, with the regular coefficient of the modified base direction itself as the conjugating matrix rather than a supplied one; consequently every derivation of the coefficient ring annihilates the residue discriminant, and over the germ that discriminant equals the constant series with its own constant coefficient, so it does not vary over the germ. Horizontality of the pairing, not an assumption on the connection, supplies the property of the regular coefficient that the modification needs. The two final terminals record the same vanishing of the residual pole and the same annihilation of the discriminant from the supplied coefficient equations alone.",
       "cautions": "The geometry is not constructed and remains the input, exposed as typed premises: that a rank-two formal connection block of the A-model F-bundle supplies a connection of this shape in an adapted frame, that the Poincare pairing of that block is the horizontal pairing of the connection, and that the formal power-series model computes the germ of the spectral component. Lean builds no F-bundle, spectral cover, connected component of one, or geometric lattice, and the centering of the scalar irregular part is part of the presentation rather than a formalized step. Constancy is proved over the formal germ, not analytic local constancy on a rigid chart. The preliminary continuation of the separated cluster, the cyclic-centralizer argument before nilpotence is known, and the recursion proving persistence of N squared equal to zero are manuscript arguments, not conclusions of these terminals. Cluster persistence is stated separately with absent coverage. Conjugation on the modified lattice can depend on the first jet of the original gauge.",
-      "statement_digest": "a9e102c963f5aedef2c9fb90f0eb1b5fa447b70a6914aa8cb3996af8c59522d9",
+      "statement_digest": "8d735c4ca36051573cf115684049414c5675c5f1c955cab8394610a4dbf8048b",
       "terminal_digest": "b00cc1f9bab60ae27069c500c8fbeab2130c6537b9b1a87fc3b13f22fe1a1259"
     },
     {
@@ -745,7 +745,7 @@
       "hypotheses": "Each projectivization is birational to the one-projective-line product of its base, the two projectivizations are birational through the flop, rationality transports along the context's birational relation, and the associated cubic satisfies the hypotheses used in the one-stabilization marker theorem.",
       "conclusion": "The product of the represented Fano threefold with one projective line is irrational.",
       "cautions": "Conditional deduction. Lean constructs neither the Fano threefold, Pfaffian cubic, bundles, projectivizations, nor flop, and does not prove that a rank-two projectivization is birational to the corresponding product. No higher stabilization is represented.",
-      "statement_digest": "3eb15babef9517601b6cebae13065dd178bf9a62325dc14f87534123b978ad13",
+      "statement_digest": "3d597f421337a249202e1d5106f8dc473c899e2b2ac8595cb8f4d2e4c0f06c65",
       "terminal_digest": "b331627f1fd37385eb2217f78ad8c401959b1057677a37d7667571e03dce284a"
     },
     {
@@ -896,7 +896,7 @@
       "hypotheses": "Divisor pairings separate numerical curve classes; fibres of the untagged center monomial map are finite in every bounded ample-degree slice; the reduced source does not contain the independent target coordinates as coefficients; Iritani's reduced center connection and external direct-sum comparison are defined over the stated rings; and the combined bulk Jacobian is invertible. The source uses graded completion and polynomial unit dependence; at fixed curve class its other even nondivisor coefficients are polynomial. The initial form is taken only in Novikov degree, retaining full divisor exponentials.",
       "conclusion": "The pullback from the reduced source to the external direct-sum target is injective because the exponential characters in the independent target coordinates separate every finite collision fibre. After passage to generic fraction fields, every center summand is a faithful scalar extension and formal reparametrization of the intrinsic generic numerical even QDM of the center.",
       "cautions": "Fragment. Lean proves the completed-series injection from the stated initial-form hypotheses involving independent target coordinates, and the source type deliberately contains no target coordinate variables. It does not construct the geometric reduced source, the independent target coordinates, the completed filtrations and initial-form detector from Iritani's rings, the comparison and inverse, the bulk Jacobian, or the claimed QDM base-change diagram.",
-      "statement_digest": "f4df859785bc1925094e5390fe4af08bd6c47acbbfd4652382ef1aeb1fcb7d65",
+      "statement_digest": "c935afc6b7da87806e0b654f682e30ee2e2bf0f3fed3d2a9bdec564d370cfd59",
       "terminal_digest": "be590125a3df1d1b3fcc5f61b18adae20fb8fb14cb93839ae248b8c14c566ff7"
     },
     {
@@ -1082,7 +1082,7 @@
       "hypotheses": "Smooth projective complex varieties and smooth centers.",
       "conclusion": "Even-rank-one factors have no odd part; rank-three odd dimension satisfies the blowup formula, vanishes through dimension two and is invariant on fourfolds.",
       "cautions": "No reviewer terminal is assigned to this geometric statement. The written proof and imported sources establish the manuscript claim; finite certificates only check their stated algebraic domains. No additional Lean coverage is claimed by this integration.",
-      "statement_digest": "d5edb4b2eebddbebf59b71858726611b74d742fd5b5946f878c221bc9e695cba"
+      "statement_digest": "6dcf6fd7523f607f8f00b8b068cd386eea3a1a59eb6aec891d5b127cd7f54a51"
     },
     {
       "manuscript_label": "prop:fano-endpoints",
@@ -1112,7 +1112,7 @@
       "hypotheses": "One common rational reductive group for a projective weak factorization.",
       "conclusion": "Blowup additivity, vanishing on points, curves and surfaces, and fourfold birational invariance.",
       "cautions": "No reviewer terminal is assigned to this geometric statement. The written proof and imported sources establish the manuscript claim; finite certificates only check their stated algebraic domains. No additional Lean coverage is claimed by this integration.",
-      "statement_digest": "c27cb1a96f1b199f6c7e2b802fc81f5471aee94e5bdf21cfc277d4027ca7987f"
+      "statement_digest": "828ca903cbc84c3fbcb424e7a08184f1fdd306d998d61bdf41ea9ce55711f310"
     },
     {
       "manuscript_label": "thm:fano-one-step-classification",
@@ -1152,7 +1152,7 @@
       "hypotheses": "A fixed cubic and a positive bound on the extension degrees.",
       "conclusion": "Finitely many geometric cubic isomorphism classes have geometrically birational first stabilization.",
       "cautions": "No reviewer terminal is assigned to this geometric statement. The written proof and imported sources establish the manuscript claim; finite certificates only check their stated algebraic domains. No additional Lean coverage is claimed by this integration.",
-      "statement_digest": "c0e25a9c30c7fd3a75f86b9bd78f952a33a0ce6fd4d1aec1afee433417a372d7"
+      "statement_digest": "a2dac3d7828eee373a76ff04ff681bc07e2b29f49add0154f5ca8673e046e107"
     }
   ],
   "machinery": [

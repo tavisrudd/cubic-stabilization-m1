@@ -15,18 +15,33 @@
     },
     "Beauville:quantum-products": {
       "citation": "Beauville",
-      "pinpoint": "Main theorem and equations (2.1)--(2.3)",
-      "used": "The three hyperplane quantum products from which the small even cubic connection matrix is derived.",
+      "pinpoint": "Main theorem; properties (1.3) and (1.4); Proposition 1 with equations (1.6)--(1.8) and the case n = 2k-1 of its proof; equations (2.1)--(2.3)",
+      "used": "The quantum products of the hyperplane class with its classical powers on a cubic threefold (n = 3, k = 2, d = 3). Equation (1.6) gives H.H_1 = H_2 + l_0 and H.H_2 = H_3 + l_1 H. The case n = 2k-1 in the proof of Proposition 1 gives H.H_3 = l_2 H^2, where H^2 = H_2 + l_0 is the quantum square and the further constant m is zero because H^3(X,Q) is nonzero. Equations (2.1)--(2.3) give l_0 = l_2 = 6 and l_1 = 15, so the constant term is l_2 l_0 = 36. The relation H^4 = 27 H^2 of the main theorem gives the same constant.",
       "conventions": [
         {
           "aspect": "Novikov normalization",
-          "requirement": "The Novikov variable records the line class and the hyperplane class pairs to one with that class.",
-          "matched": "The manuscript fixes the line class by this pairing and writes its monomial as q before forming the Euler matrix."
+          "requirement": "The source writes no Novikov variable. By (1.3) the correction (x.y)_j has degree deg x + deg y - 2kj, and by (1.4) it is defined by rational curves of degree j with respect to the hyperplane class H.",
+          "matched": "The manuscript multiplies the correction of degree j by q^j, where q is the monomial of the line class. The hyperplane class has degree one on a line."
         },
         {
           "aspect": "Euler normalization",
-          "requirement": "Euler multiplication on a cubic threefold is multiplication by c1(X)=2H.",
-          "matched": "The displayed matrix K_X is twice the matrix of multiplication by the hyperplane class."
+          "requirement": "The canonical class is -kH, with k=2 for a cubic threefold.",
+          "matched": "Euler multiplication at the small point is multiplication by c_1(X)=2P, so the displayed matrix U_X is twice the matrix of multiplication by P."
+        },
+        {
+          "aspect": "notation",
+          "requirement": "H_p is a classical power of H. The power H^p and the dot are taken in quantum cohomology.",
+          "matched": "The manuscript writes P for H. Its P^2 and P^3 are classical powers, and the quantum product is written as a star."
+        },
+        {
+          "aspect": "hypotheses",
+          "requirement": "The theorem needs a smooth complete intersection of dimension n >= 2 with n >= 2 sum(d_i - 1) - 1.",
+          "matched": "For a cubic threefold both sides equal 3. Every smooth cubic threefold is covered; no generality assumption is used."
+        },
+        {
+          "aspect": "even part",
+          "requirement": "The theorem describes all of H^*(X,Q), with H.alpha = 0 for primitive alpha in H^3.",
+          "matched": "The manuscript uses only the span of 1, P, P^2, P^3, which the three displayed products show to be closed under the quantum product."
         }
       ]
     },
@@ -44,18 +59,23 @@
     },
     "IritaniBlowup:thm-5.18": {
       "citation": "IritaniBlowup",
-      "pinpoint": "Section 2.2, Equation (1.1), Theorem 5.18, especially parts (3), (4), (6), and (7), Section 5.8.2, especially equations (5.47)--(5.48), Remarks 2.3 and 5.6, equation (5.15), and the reduced-ring pullback discussion after (5.36)",
-      "used": "The regular parity-preserving quantum-D-module comparison for a blowup, with one ambient summand, c-1 occurrence-indexed center summands, explicit homogeneous degree shifts, leading branch asymptotics, and an invertible reconstruction Jacobian.",
+      "pinpoint": "Section 2.2; equations (2.2)--(2.3); Remark 2.3; equation (1.1) and Remarks 1.3--1.5; equation (5.11); equation (5.15) and Remark 5.6; the discussion of the reduced-ring pullback after (5.36); Theorem 5.18, especially parts (1), (2), (3), (4), (6) and (7); Section 5.8, especially equations (5.45) and (5.47)--(5.48)",
+      "used": "The quantum-D-module comparison for a blowup, regular in z in both directions, with one ambient summand, c-1 center summands indexed by j, homogeneous degrees 0 and -c, compatibility with the pairings, leading asymptotics, and an invertible Jacobian of the combined change of bulk coordinates.",
       "conventions": [
         {
+          "aspect": "quantum connection",
+          "requirement": "Equations (2.2)--(2.3) give the quantum connection, the Euler field and the grading operator. The bulk derivative has +z^{-1} times quantum multiplication, the z-derivative has -z^{-1} times Euler multiplication plus mu, and mu is half the degree minus half the dimension.",
+          "matched": "The manuscript uses the same signs and normalization. It writes t^alpha, phi_alpha and Y for the tau^i, phi_i and X of the source."
+        },
+        {
           "aspect": "coefficient maps",
-          "requirement": "Equation (1.1) supplies common graded completed coefficient maps; the raw center Novikov map can be noninjective, and no finite algebraic coefficient algebra is asserted for an arbitrary non-Fano fourfold.",
+          "requirement": "Equation (1.1) maps the Novikov rings of the ambient variety, the blowup and the center to one ring of Laurent series in a root of the inverse of the exceptional variable, with coefficients in the Novikov ring of the ambient variety. The first two maps are injective. The third sends Q_Z^d to Q^{i_*d} q^{-rho_Z.d/(r-1)} and need not be injective, as stated at (5.15). All rings are graded completions (Remark 1.3 and Section 2.2).",
           "matched": "Generic fields are fraction fields of the numerical reduced graded domains. The raw map restricted to the reduced source is already injective because its target retains independent divisor coordinates. The translated map is proved injective separately, before extension to the common algebraically closed generic overfield."
         },
         {
-          "aspect": "loop coordinate",
-          "requirement": "The comparison and its inverse are regular in z over the stated Laurent-Novikov coefficient ring.",
-          "matched": "Marker transport permits scalar extension and formal bulk reparametrization but no negative or fractional power of z."
+          "aspect": "connection variable z",
+          "requirement": "By Remark 1.5 the comparison is defined over a ring that can be written with formal power series in z, so it uses no negative power of z. It is an isomorphism of modules over that ring, so the same holds for its inverse.",
+          "matched": "The counts are carried only across isomorphisms regular at z = 0, after scalar extension and formal change of bulk coordinates. No negative or fractional power of z is used."
         },
         {
           "aspect": "center variables",
@@ -64,50 +84,65 @@
         },
         {
           "aspect": "parity",
-          "requirement": "Parity is independent of the formal homogeneous degree, and the pull-push and Fourier comparison formulas are parity-preserving.",
-          "matched": "The atomic ledger is formed on H^ev after odd bulk variables are set to zero; the comparison and inverse are restricted to that invariant carrier."
+          "requirement": "Section 2.2: the rings and modules carry a parity, and the parity need not equal the degree modulo two. The source does not state that the comparison preserves parity. Section 2 of IritaniHodge, properties (a) and (d), states this for the same comparison and notes that it was omitted here.",
+          "matched": "After the odd bulk variables are set to zero, the comparison and its inverse restrict to mutually inverse maps on even cohomology, where the two counts are defined. On the full fiber they carry odd parts to odd parts; the count O_3 of Lemma 5.1 and the class of Section 7 use this."
         },
         {
           "aspect": "homogeneous degree",
           "requirement": "The ambient component has degree zero and each center component has degree minus the center codimension.",
-          "matched": "Absolute cohomological grading is omitted from the atomic block type; a graded refinement must record these degrees as suspensions and use a suspension-invariant fold."
+          "matched": "A block does not retain an absolute cohomological grading. A common grading normalization shifts the residue by a scalar and leaves the discriminant unchanged; no eigenline is regraded separately."
         },
         {
           "aspect": "spectral separation",
           "requirement": "Parts (4) and (6) give the branch asymptotics and leading reconstruction parameters, while part (7) gives the invertible combined bulk Jacobian.",
-          "matched": "Independent target unit coordinates translate the finite Euler spectra independently; the resultant argument proves pairwise generic disjointness before ledger additivity is invoked."
+          "matched": "The unit coordinates of the ambient copy and the center copies are independent and translate their Euler spectra independently. The resultant argument shows that the spectra are pairwise disjoint generically, before the contributions are added."
+        },
+        {
+          "aspect": "Novikov classes",
+          "requirement": "The Novikov rings of the source are completed monoid rings of the classes of effective curves in H_2 with integer coefficients (Section 2.2).",
+          "matched": "The manuscript replaces each class by its numerical class, in all three Novikov rings at once. This is a base change of the comparison."
+        },
+        {
+          "aspect": "notation",
+          "requirement": "The source writes X for the ambient variety and a tilde X for its blowup, r for the codimension of the center, a Fraktur q for the exceptional variable, and s for the ramification index. Its ring R in Remark 5.6 is the image of the reduced ring under the center map.",
+          "matched": "The manuscript writes Y and Bl_Z Y, c, q_exc and a Fraktur s; in Section 7 the ambient variety is T and its blowup Bl_Z T. The inclusion of the center is i, the source's dotless i. Its ring R^red_{Z,src} is the source of that map, without z. The symbols Q, Q_Z, rho_Z, sigma, tau, tilde tau, varsigma_j, s_j, t and z agree."
         }
       ]
     },
     "IritaniKoto:thm-5.1": {
       "citation": "IritaniKoto",
-      "pinpoint": "Theorem 5.1, especially parts (3)--(6), and Remarks 1.2, 5.2, and 5.3",
-      "used": "The regular parity-preserving quantum-D-module decomposition of a rank-r projective bundle into r reconstructed copies of the base module, with its homogeneous shift and invertible joint bulk Jacobian.",
+      "pinpoint": "Theorem 5.1, especially parts (1), (3) and (5), with Section 5.1 and equations (5.1)--(5.3); Notation 3.1; Remarks 1.2, 5.2 and 5.3; for the derivation of parity, Section 2.1, Theorem 4.2, Propositions 5.6 and 5.8 and Section 5.6",
+      "used": "The decomposition of the quantum D-module of the projective bundle of a vector bundle of rank r, after the Laurent extension in a root of the fiber Novikov variable, into r copies of the quantum D-module of the base, each pulled back along a formal map varsigma_j. The decomposition is an isomorphism of modules over a ring without negative powers of z, it intertwines the quantum connections, it is homogeneous of degree -(r-1), and the Jacobian of the joint map (varsigma_0, ..., varsigma_{r-1}) is invertible. The source does not state that the decomposition preserves parity; the manuscript derives this from the homogeneity statements of the source.",
       "conventions": [
         {
-          "aspect": "loop coordinate",
-          "requirement": "The comparison and inverse are regular in z after the Laurent fibre-Novikov extension.",
-          "matched": "Both marker folds are transported only across regular z-gauges."
+          "aspect": "hypotheses on the bundle",
+          "requirement": "The theorem is for a vector bundle V of rank r at least 2 on a smooth projective variety B whose dual is generated by global sections (Theorem 1.1, to which Theorems 1.7 and 5.1 refer). By Remark 1.2 this can be arranged by tensoring V with a sufficiently negative line bundle, which does not change P(V). By Remark 5.2 the identification (5.2) of the Novikov variables is intrinsic to the projective bundle and does not depend on the choice of V up to such a twist.",
+          "matched": "The proof of Proposition A.1 states the twist and cites both remarks. The manuscript states the bundle formula for every rank; for rank one the projective bundle is the base and the formula is trivial."
         },
         {
-          "aspect": "bundle normalization",
-          "requirement": "Twisting by a line bundle may be used to meet the global-generation convention without changing the projective bundle.",
-          "matched": "The proof records this twist and checks that the intrinsic Novikov embedding is unchanged."
+          "aspect": "coefficient ring and the connection variable z",
+          "requirement": "Section 5.1: the quantum D-module of P(V) is defined over C[z,q][[Q, tau-hat]] and its localized version over C[z]((q^{-1/r'}))[[Q, tau-hat]], where q is the Novikov variable of a line in a fiber, Q the Novikov variable of the base, tau-hat the bulk parameter of P(V), and r' = r when r-1 is even and 2r when r-1 is odd (5.1). Theorem 5.1 gives an isomorphism of modules over the localized ring, so neither it nor its inverse involves a negative power of z. By Remark 5.3 the homogeneous completion of the ring lies in C[q^{1/r'}, q^{-1/r'}][[z]].",
+          "matched": "Appendix A states both rings and the rule for r'. The two counts and the additive invariants are carried only across isomorphisms that are regular in z in both directions, so the original lattices and the modified residues correspond."
         },
         {
           "aspect": "parity",
-          "requirement": "The Fourier comparison preserves the supermodule parity even though roots of even Novikov variables can have odd homogeneous degree.",
-          "matched": "The proof restricts both comparison directions to H^ev and does not infer parity from homogeneous degree."
+          "requirement": "The source does not state that Phi or the maps varsigma_j preserve parity. Section 2.1 fixes the conventions: the variables of odd classes are odd and the Novikov variables are even. Theorem 5.1(3) makes varsigma_j homogeneous of degree 2 and Phi homogeneous of degree -(r-1), with deg q = 2r, deg z = 2, deg Q^d even and deg tau-hat^{i,k} = 2 - deg phi_i - 2k. By Proposition 5.6, Proposition 5.8(7) and Section 5.6 the half-integral power of q^{1/r} enters Phi_j only through the factor lambda_j^{-(r-1)/2}.",
+          "matched": "Appendix A derives parity from homogeneity. In the coefficient rings the parity of every variable is its degree modulo two, except for the root q_fib^{1/(2r)} of degree one, which occurs for even r and is even. Each varsigma_j is homogeneous of degree two over C((q_fib^{-1/r}))[[Q, tau-hat]], and each Phi_j is q_fib^{-(r-1)/(2r)} times a map of degree zero over C[z]((q_fib^{-1/r}))[[Q, tau-hat]]; both therefore preserve parity. That the root is even, and the form of Phi_j away from Q = tau-hat = 0, are deductions of the manuscript, not statements of the source. After the odd bulk variables are set to zero, the comparison and its inverse restrict to mutually inverse maps on even cohomology."
         },
         {
           "aspect": "homogeneous degree",
-          "requirement": "The comparison has homogeneous degree minus (r-1), not degree zero.",
-          "matched": "The atomic block type forgets absolute grading; a graded refinement records the shift and requires suspension invariance of the fold."
+          "requirement": "Phi is homogeneous of degree -(r-1), not of degree zero (Theorem 5.1(3)). It intertwines the quantum connections, including the one in the direction of z (Theorem 5.1(1)).",
+          "matched": "Appendix A states the degree. A block does not retain an absolute cohomological grading. A common grading normalization shifts the residue by a scalar and leaves its discriminant unchanged; no eigenline is regraded separately. Proposition A.3 asks an invariant whose block type retains a grading to be preserved by the recorded suspensions."
         },
         {
           "aspect": "spectral separation",
-          "requirement": "The joint bulk Jacobian is invertible and the reconstructed factors have independent unit coordinates.",
-          "matched": "Independent scalar translations have generically nonzero pairwise resultants, so primary blocks of distinct factors do not fuse."
+          "requirement": "Theorem 5.1(5): the Jacobian of the joint map varsigma = (varsigma_0, ..., varsigma_{r-1}) along Q = tau-hat = 0 is invertible over C((q^{-1/r})).",
+          "matched": "The manuscript concludes that the unit coordinates of the r target factors are independent; this step is the manuscript's. A change of the unit coordinate of one factor adds a scalar to its Euler multiplication, and the resultant of two translated characteristic polynomials is a nonzero polynomial in the difference of the shifts. The spectra of distinct factors are therefore disjoint generically, and their primary blocks do not fuse."
+        },
+        {
+          "aspect": "notation",
+          "requirement": "The source writes B for the base, V for the bundle and P(V) for its projective bundle, which by the first sentence of Section 1 is the bundle of lines in the fibers of V; r for the rank and r' for the ramification index; q for the Novikov variable of a line in a fiber and Q for that of the base, with a further copy Q_B; tau-hat and sigma for the bulk parameters of P(V) and B; varsigma_j, Phi and Phi_j for the maps and the decomposition, with j from 0 to r-1; lambda_j for e^{2 pi i j/r} q^{1/r}; and p for the relative hyperplane class.",
+          "matched": "The manuscript writes Y for the base and P_Y(V) for the bundle, and does not say whether it is the bundle of lines or of hyperplanes; the formulas do not depend on it. It writes q_fib for q. The symbols V, r, r', Q, tau-hat and z agree, and so do varsigma_j and Phi_j in the paragraph on parity. In Section A.1 the letter varsigma_j is the parameter of a center summand of the blowup comparison, with j from 0 to c-2. Q_B, sigma, lambda_j and p are not used."
         }
       ]
     },
@@ -377,24 +412,29 @@
         {
           "aspect": "group presentation",
           "requirement": "Values must satisfy the empty-class and blowup relations in an abelian group. Multiplicativity is not required.",
-          "matched": "The finite discriminant monoid is group-completed; intrinsic blowup and exceptional projective-bundle formulas give the relation, with sums over components."
+          "matched": "The target is the free abelian group G_disc on the allowed discriminants, or G_disc,lat for the lattice rule. Proposition B.2, applied to the blowup and to the exceptional divisor P_Z(N_{Z/Y}), gives the blowup relation, and the empty variety has spectrum zero. Centers with components of different dimensions are treated component by component."
         },
         {
           "aspect": "L-1 quotient",
           "requirement": "The presentation itself does not assert annihilation of L-1 by an arbitrary additive invariant.",
           "matched": "The manuscript proves annihilation on every smooth projective generator from the P1 bundle formula, then extends additively to all classes."
+        },
+        {
+          "aspect": "notation",
+          "requirement": "The source writes K_0(Var_k) for the Grothendieck group of varieties over a field k of characteristic zero, L for the class of the affine line, Bl_Y X for the blowup of X along Y and E for its exceptional divisor.",
+          "matched": "The manuscript writes K_0(Var_C), a blackboard L, Bl_Z Y for the blowup of Y along Z, and P_Z(N_{Z/Y}) for the exceptional divisor. The roles of the letters X and Y are exchanged."
         }
       ]
     },
     "Przyjalkowski:counting-matrices": {
       "citation": "Przyjalkowski",
-      "pinpoint": "arXiv:math/0507232v3, Proposition 2.6.4 and Theorem 2.6.6",
+      "pinpoint": "arXiv:math/0507232v3, Definition 2.6.1, Proposition 2.6.4 and Theorem 2.6.6 (cases 1 and 2)",
       "used": "Small Euler matrices for degree-one and degree-two Picard-rank-one index-two Fano threefolds.",
       "conventions": [
         {
           "aspect": "basis",
-          "requirement": "Classical anticanonical powers and multiplication by c1.",
-          "matched": "U_(240,1248) and U_(48,160) use that basis; no additional factor two."
+          "requirement": "The counting matrix A = (a_ij) of Definition 2.6.1 has rows and columns numbered from 0; a_ij times deg X is the three-point invariant of K^(3-i), K^j and K in anticanonical degree j-i+1, so a_ij is the coefficient of K^i in the quantum product of K with K^j at parameter one. The subdiagonal is 1 and a_00 = a_33 = 0.",
+          "matched": "The rows d=1 and d=2 of the table in Appendix D are M(V_1) and M(V_2) entry for entry, with the manuscript's letters a = a_00 = 0, b = a_11 = 0, c = a_01, d = a_12, e = a_02 = 0, f = a_03. They are U_(240,1248) and U_(48,160) of Proposition 4.1 at q = 1; no additional factor two."
         },
         {
           "aspect": "Novikov degree",
@@ -404,7 +444,7 @@
         {
           "aspect": "family",
           "requirement": "Smooth V1 and V2, anticanonical volumes 8 and 16.",
-          "matched": "Degrees H^3=1 and 2; the distinct index-one V2-prime family is not used."
+          "matched": "Degrees H^3 = 1 and 2. The source's V_2-prime, of index one and anticanonical degree 2, is the manuscript's genus two and is not imported from this theorem. Its printed matrix has 119681240 where the manuscript has e = 119681280; the manuscript's value is the one that reproduces the CCGK period (d_3 = 9200000) and satisfies Example 5.4 of arXiv:math/0410327."
         }
       ]
     },
@@ -422,31 +462,51 @@
     },
     "Behrend:product": {
       "citation": "Behrend",
-      "pinpoint": "Formula (1), Theorem 1",
-      "used": "Small quantum Kunneth and the constant-curve-factor product calculation.",
+      "pinpoint": "Formula (1) of the Introduction. It is the cohomological form of Theorem 9, which the source deduces from Theorem 1, the compatibility of virtual fundamental classes.",
+      "used": "The genus-zero three-point invariants of a product are products of those of its factors. The manuscript deduces that the small quantum product of a product with a projective line is the tensor product of those of the factors.",
       "conventions": [
         {
-          "aspect": "scope and transport",
-          "requirement": "Small quantum Kunneth and the constant-curve-factor product calculation.",
-          "matched": "Only the small tensor connection is used; full mixed bulk is treated by flatness or explicit potential, not by a big tensor formula."
+          "aspect": "sign",
+          "requirement": "Formula (1) carries the sign (-1)^s, where s is the sum of deg(gamma_i)deg(epsilon_j) over i>j.",
+          "matched": "One factor is always the projective line, whose classes all have even degree, so the sign is +1."
+        },
+        {
+          "aspect": "curve classes",
+          "requirement": "The curve class of the product is recorded by its pushforwards to the two factors. The source writes no Novikov variable.",
+          "matched": "The degree on the projective line is recorded by the independent variable q_f."
+        },
+        {
+          "aspect": "scope",
+          "requirement": "The formula takes values in the cohomology of the moduli space of stable curves. In genus zero with three marked points that space is a point.",
+          "matched": "Only small quantum multiplication is taken from the source. That Euler multiplication and grading are sums over the factors is a deduction of the manuscript. Bulk parameters are treated by flatness or by an explicit potential."
         }
       ]
     },
     "IritaniHodge:equivariance": {
       "citation": "IritaniHodge",
-      "pinpoint": "Section 3, Lemmas 7 and 10, Proposition 8",
-      "used": "Universal Hodge group, quantum equivariance, equivariant blowup maps and fixed shifts.",
+      "pinpoint": "Section 1, Remark 2; Section 2, properties (a) and (d) with the sentence that follows each; Section 3, the definition of the universal Hodge group, Lemma 7, Proposition 8 and Lemma 10",
+      "used": "Universal Hodge group, quantum equivariance, equivariant blowup maps and fixed shifts, and preservation of parity by the blowup comparison.",
       "conventions": [
         {
           "aspect": "scope and transport",
           "requirement": "Universal Hodge group, quantum equivariance, equivariant blowup maps and fixed shifts.",
           "matched": "One rational reductive quotient handles the finite factorization; parameters are fixed while the full fiber is retained, and Tate twists are forgotten."
+        },
+        {
+          "aspect": "parity",
+          "requirement": "Section 2, (a): the components of the change of bulk coordinates have the parities of the variables they replace. Section 2, (d): the components of the decomposition isomorphism preserve parity. The source says that both statements were omitted in the blowup paper and are obvious from the construction; it gives no further proof. Section 1, Remark 2: only the parameters of odd cohomology classes are odd; Q, z and the root of the exceptional variable are even, also when that root has odd degree.",
+          "matched": "The comparison restricts to even cohomology on the even bulk base, and preserves odd dimensions on the full fiber. At an even bulk parameter Section 3 also derives parity from Proposition 8: the element -1 of the Hodge circle acts on H^{p,q} by cohomological parity and fixes the parameter."
+        },
+        {
+          "aspect": "notation",
+          "requirement": "The source writes Hod for the universal Hodge group, Hod_H for the Hodge group of a rational Hodge structure H, and a subscript C for complexification. Its H^*(Y) is cohomology with complex coefficients, and the classes fixed by Hod_C are called complexified Hodge classes. The circle acts on H^{p,q} by lambda^{p-q}. The ambient variety is X, its blowup a tilde X, the center Z has codimension r, the exceptional variable is a Fraktur q, and the coordinates are tau = tau\u00b0 + t and varsigma_j = varsigma_j\u00b0 + s_j.",
+          "matched": "The manuscript gives the universal group no symbol. Its G is one reductive quotient of it, chosen for a finite collection of varieties, and G_C is the complexification. It writes H^*(T,Q) for rational cohomology, H^*(T,Q)^G tensor C for the complexified Hodge classes, and calls that space the fixed base. The ambient variety is T, its blowup Bl_Z T, the codimension c. It writes q_exc for the exceptional variable. The map of Lemma 7.1 writes c_1(N_{Z/T}) for rho_Z. The symbols H^{p,q}, lambda^{p-q}, z, Q, Q_Z, varsigma_j\u00b0 and s_j agree. The group R(G_C), the class H_G, the ring R_Z^G and the letters u, v have no counterpart in the source."
         }
       ]
     },
     "Fano:quantum-data": {
       "citation": "CCGK",
-      "pinpoint": "arXiv:1303.3288v3, Assumptions D.1, Corollary D.5, Proposition D.9 and Sections 8--11",
+      "pinpoint": "arXiv:1303.3288v3, Section B (definition of the quantum period and its regularization), Assumptions D.1, Corollary D.5, Proposition D.9 and Sections 8--11",
       "used": "Geometric normalized quantum periods for genera 2,3,4,5; other family matrices have separate direct imports.",
       "conventions": [
         {
@@ -461,8 +521,8 @@
         },
         {
           "aspect": "normalization and all members",
-          "requirement": "Normalized quantum period has constant term 1 and no linear term; regularization multiplies degree n by n!.",
-          "matched": "The exact period inputs follow Sections 8--11; special genus-three models are handled by the printed smooth-deformation bridge."
+          "requirement": "The quantum period is G_X(t) = 1 + sum over d >= 2 of c_d t^d, with no linear term; the regularized period has coefficients d! c_d. In Corollary D.5 and Proposition D.9 the factor e^(-ct) is fixed by this normalization.",
+          "matched": "The manuscript writes G(q) for G_X(t) and d_n for c_d, and divides the printed regularized coefficient of degree n by n!. The source's V_2, V_4, V_6, V_8, named by anticanonical degree, are genera 2, 3, 4, 5. The constants c = 120, 24, 12, 8 of the factors e^(-ct) are the entries a of the four rows. Special genus-three models are handled by the smooth-deformation bridge of Appendix D, which uses the remark of Section 9 that both cases are complete intersections of type (2,4) in P(1,1,1,1,1,2)."
         }
       ]
     },
@@ -473,8 +533,8 @@
       "conventions": [
         {
           "aspect": "scope and transport",
-          "requirement": "Seventeen smooth Picard-rank-one deformation families and their Hodge numbers, recalled from Iskovskikh--Prokhorov.",
-          "matched": "Use the smooth classification, not the nodal classification; convert index-two anticanonical genus to degree. This is an explicitly secondary classification statement."
+          "requirement": "For Picard rank one there are 17 deformation families of smooth Fano threefolds, uniquely characterized by the index and the genus or degree: P3, the quadric, index two with degree 1 to 5, index one with genus 2, 3, 4, 5, 6, 7, 8, 9, 10, 12 (Introduction). Table 5 lists h = h^(1,2) for each.",
+          "matched": "The manuscript uses the smooth classification, not the nodal one, and names index-two families by the degree d, where the table has the genus 4d+1. The table's h is h^(1,2); the manuscript's dimension of H^3 is 2h, which gives O_3 = 104, 60, 40, 28 for genera 2, 3, 4, 5. The source works over an algebraically closed field of characteristic zero. This is an explicitly secondary classification statement, recalled from Iskovskikh--Prokhorov."
         }
       ]
     },
@@ -485,8 +545,8 @@
       "conventions": [
         {
           "aspect": "scope and transport",
-          "requirement": "All-member geometric rationality of P3, Q3, degrees 4 and 5, and genera 7, 9, 10 and 12.",
-          "matched": "The ground field is complex; no rationality deformation principle or rationality assertion for arbitrary forms is inferred."
+          "requirement": "Section 1.1 lists the eight families of geometrically rational Fano threefolds of geometric Picard rank one, over a field of characteristic zero: P3, Q3, V_4, V_5, X_12, X_16, X_18, X_22.",
+          "matched": "Over the complex numbers geometrically rational means rational, for every smooth member. The source's V_4 and V_5 are index two of degree 4 and 5, and X_12, X_16, X_18, X_22, named by anticanonical degree, are genera 7, 9, 10, 12. The source's V_4 is not the V_4 of CCGK, which is the quartic of genus three. No rationality deformation principle or rationality assertion for forms over other fields is inferred."
         }
       ]
     },
@@ -504,25 +564,25 @@
     },
     "Achter:intermediate-jacobian": {
       "citation": "AchterTorelli",
-      "pinpoint": "Theorem B",
+      "pinpoint": "arXiv:1005.2131v4, Theorem B, with Theorem 3.4 and Corollary 3.5",
       "used": "Intermediate Jacobian over the field of definition of a smooth cubic threefold.",
       "conventions": [
         {
           "aspect": "scope and transport",
-          "requirement": "Intermediate Jacobian over the field of definition of a smooth cubic threefold.",
-          "matched": "The fields are finitely generated of characteristic zero and the varieties are smooth cubics."
+          "requirement": "Theorem 3.4: for a relative smooth cubic threefold Z over a normal Noetherian scheme S over Z[1/2] there is a principally polarized abelian scheme P(Z) over S whose fibers are the Prym varieties P(Z_s). Theorem B: the resulting morphism from smooth cubic forms to A_5 specializes to the complex intermediate Jacobian functor.",
+          "matched": "S is the spectrum of K or of L, fields of characteristic zero. The manuscript writes J(X) and J(Y) for the source's P(Z), A for J(X), and X, Y for the source's Z. The abelian varieties have dimension five and carry a principal polarization over the field of definition; the manuscript uses the polarization only in the last step."
         }
       ]
     },
     "Orr:bounded-isogenies": {
       "citation": "OrrIsogenies",
-      "pinpoint": "Theorem 5.1, corrected arXiv v4",
+      "pinpoint": "arXiv:1209.3653v4, Theorem 5.1. The correction in this version concerns Lemma 3.3 (Proposition 4.A), not Theorem 5.1.",
       "used": "A geometric isogeny from a fixed abelian variety to each isogenous target with degree polynomially bounded by the target field degree.",
       "conventions": [
         {
           "aspect": "scope and transport",
-          "requirement": "A geometric isogeny from a fixed abelian variety to each isogenous target with degree polynomially bounded by the target field degree.",
-          "matched": "The source and finitely generated field are fixed; targets are defined over degree-bounded finite extensions. The isogeny is geometric and need not have that field-degree bound."
+          "requirement": "K finitely generated of characteristic 0 and A an abelian variety over K. There are constants c(A,K) and kappa, with kappa depending only on dim A, such that for every abelian variety B over a finite extension L of K that is isogenous to A over the algebraic closure there is an isogeny from A to B, defined over the algebraic closure, of degree at most c(A,K) [L:K]^kappa.",
+          "matched": "A = J(X) and B = J(Y), with the source's letters A, K, L, c(A,K) and kappa kept; [L:K] <= D gives the bound c(A,K) D^kappa. That J(Y) is isogenous to A over the algebraic closure comes from Theorem 1.3 and the invariance of homomorphisms under extension of algebraically closed fields. The isogeny is geometric and need not be defined over an extension of bounded degree."
         }
       ]
     },
@@ -533,20 +593,20 @@
       "conventions": [
         {
           "aspect": "scope and transport",
-          "requirement": "Finitely many polarizations of fixed degree on a fixed abelian variety, modulo automorphisms.",
-          "matched": "Apply degree one to the finitely many geometric quotient abelian varieties; no polarized initial isogeny is assumed."
+          "requirement": "Theorem 1.1: for an abelian variety X over an algebraically closed field and an integer d not zero, the set P_d of elements of degree d of the Neron-Severi group has finitely many orbits under Aut(X); in particular the principal polarisations form finitely many orbits.",
+          "matched": "The source's X is each of the finitely many quotients of A over the algebraic closure of K, not the manuscript's cubic X; its d is the degree of a class, taken to be the degree of a principal polarization. No polarized initial isogeny is assumed."
         }
       ]
     },
     "CG:cubic-torelli": {
       "citation": "CG",
-      "pinpoint": "Cubic Torelli theorem",
+      "pinpoint": "Theorem (0.11) of the introduction, proved as Theorem 13.11 (p. 349)",
       "used": "A smooth complex cubic threefold is determined by its principally polarized intermediate Jacobian.",
       "conventions": [
         {
           "aspect": "scope and transport",
-          "requirement": "A smooth complex cubic threefold is determined by its principally polarized intermediate Jacobian.",
-          "matched": "A principal polarization is supplied only after the finite-polarization step; Hodge conservation itself is unpolarized."
+          "requirement": "Theorem 13.11: two non-singular complex cubic threefolds V_1, V_2 whose principally polarized intermediate Jacobians are isomorphic are isomorphic.",
+          "matched": "The source's V is the manuscript's cubic; the manuscript's V denotes other threefolds. The theorem is applied over the complex numbers to the base changes of the cubics Y. A principal polarization is supplied only after the finite-polarization step; Hodge conservation itself is unpolarized."
         }
       ]
     },
@@ -562,8 +622,8 @@
         },
         {
           "aspect": "normalization",
-          "requirement": "Classical anticanonical-power counting basis, a00=a33=0 and unit subdiagonal; d_n are unregularized normalized period coefficients.",
-          "matched": "Subtract the scalar a from U; restore M_ij(q)=M_ij(1)q^(j-i+1); divide the CCGK degree-n regularized coefficient by n!."
+          "requirement": "Definition 2.1.1: the counting matrix A = (a_ij), rows and columns numbered from 0, in the basis of anticanonical powers, with a_00 = a_33 = 0, unit subdiagonal and a_ij = a_(3-j)(3-i). The constant term of the I-series is 1 + d_2 q^2 + d_3 q^3 + ..., with unregularized coefficients. Example 5.4 prints d_2, d_3, d_4 as polynomials in the a_ij; Proposition 6.2.2 states that the map from the five a_ij to (d_2, ..., d_6) is birational, and biregular where the displayed expression is nonzero, with proof by direct computation.",
+          "matched": "M = U - aI is the source's A, with a_01 = c, a_11 = b - a, a_12 = d, a_02 = e, a_03 = f; restore M_ij(q) = M_ij(1) q^(j-i+1); divide the CCGK regularized coefficient of degree n by n!. The manuscript's period is the last component y_3, numbered from 0, of the solution of q dy/dq = M(q) y with y(0) = (0,0,0,1). The source does not print the components of its map in degrees five and six; the manuscript's recursion supplies them, and agrees with Example 5.4 in degrees two to four. The source writes E for the identity matrix, D for t d/dt and lambda for a scalar shift; these are not the manuscript's E and D."
         },
         {
           "aspect": "nonvanishing",
@@ -579,20 +639,20 @@
       "conventions": [
         {
           "aspect": "geometric identification",
-          "requirement": "The genus-six and genus-eight small quantum matrices and shifts 6 and 4.",
-          "matched": "The displayed normalized matrices add the stated scalar shifts in the classical anticanonical-power basis."
+          "requirement": "Theorem 6.1.1 prints the counting matrices M(V_10) and M(V_14), with a_00 = a_33 = 0, and the shifts 6 and 4. V_10 and V_14, named by anticanonical degree, are genera six and eight.",
+          "matched": "U = M + (shift) I: the rows g=6 and g=8 are a = 6, b = 10 + 6, (c, d, e, f) = (156, 380, 3600, 33120) and a = 4, b = 5 + 4, (c, d, e, f) = (64, 140, 924, 5936). The shift places the repeated eigenvalue at zero and changes only the removed exponential."
         }
       ]
     },
     "Fano:gm-models": {
       "citation": "DebarreGM",
-      "pinpoint": "Sections 2--3, including ordinary/special cone presentations and Theorem 3.7",
+      "pinpoint": "arXiv:2001.03485v2, Section 2: Theorem 2.1 (ordinary and special cases) and the sketch of its proof (the cone over Gr(2,5) with its vertex, corank-one case)",
       "used": "Ordinary and special smooth Gushel--Mukai presentations.",
       "conventions": [
         {
           "aspect": "geometric identification",
-          "requirement": "Ordinary and special smooth Gushel--Mukai presentations.",
-          "matched": "Perturb the linear cone section while the quadric avoids the vertex; openness of smoothness gives the local bridge used for GW deformation invariance."
+          "requirement": "A smooth Fano threefold of Picard number one, index one and degree 10 is either an intersection of Gr(2,5) with a linear space and a quadric (ordinary), or a double cover of a linear section of Gr(2,5), which is the intersection of the smooth locus of the cone over that section with a quadric (special).",
+          "matched": "The source's degree 10 is the manuscript's genus six. The source supplies the two presentations only. The deformation from a special to an ordinary member, by moving the linear section of the cone off the vertex, and the appeal to openness of smoothness and to deformation invariance of Gromov--Witten invariants are the manuscript's own argument in Appendix D."
         }
       ]
     }

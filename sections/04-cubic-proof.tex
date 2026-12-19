@@ -1,5 +1,7 @@
 \section{The cubic calculation and one stabilization}\label{sec:cubic-proof}
-\subsection{A rational rank-two calculation}
+\ReaderFocus{prop:universal-rank-two-residue}
+\subsection{A rational rank-two calculation}\label{subsec:rational-rank-two}
+\ReaderFormerly{subsec-4.1}
 
 The zero-primary block can be separated without splitting the complementary
 eigenlines. This gives one calculation for three Fano families. On a first
@@ -9,6 +11,7 @@ in Section~\ref{subsec:shared-cubic-packet}.
 \begin{proposition}[A universal modified residue]
 \label{prop:universal-rank-two-residue}
 \coverage{fragment}%
+\ReaderPlate{5}%
 \lean{parameterizedRankTwo_finiteReduction,parameterizedRankTwo_normalizedGauge_and_modifiedResidue}%
 \uses{lem:A0preserve}%
 For \(s=2a+b\), \(sq\ne0\), consider
@@ -47,23 +50,23 @@ give \(\im U^2\oplus\ker U^2\).  Direct multiplication gives
  J_+=\begin{pmatrix}0&sq\\1&0\end{pmatrix},\quad
  N=\begin{pmatrix}0&1\\0&0\end{pmatrix}.
 \]
-Put \(B=C^{-1}DC\).  The normalized gauge \(G=I+zX+z^2Y+\cdots\),
+Put \(B=C^{-1}DC\).  The normalized gauge \(G=I+zG_1+z^2G_2+\cdots\),
 with zero diagonal blocks in positive orders, starts with
 \[
- X_{+0}=\diag(2a/s,2/(qs)),\qquad
- X_{0+}=\diag(-2/(qs),-2a/s).
+ (G_1)_{+0}=\diag(2a/s,2/(qs)),\qquad
+ (G_1)_{0+}=\diag(-2/(qs),-2a/s).
 \]
-These matrices solve \(J_iX_{ij}-X_{ij}J_j=-B_{ij}\).
+These matrices solve \(J_i(G_1)_{ij}-(G_1)_{ij}J_j=-B_{ij}\).
 Writing the transformed coefficient as \(J+zB_1+z^2B_2+\cdots\), its
 gauge equation gives
 \[
- B_1=B+[J,X],\qquad B_2=BX-XB_1-X+[J,Y].
+ B_1=B+[J,G_1],\qquad B_2=BG_1-G_1B_1-G_1+[J,G_2].
 \]
-The derivative contributes \(-X\).  Its diagonal blocks vanish, as do
-those of \(XB_1\) and \([J,Y]\), so
+The derivative contributes \(-G_1\).  Its diagonal blocks vanish, as do
+those of \(G_1B_1\) and \([J,G_2]\), so
 \[
  (B_1)_{00}=\diag\left(-\frac{2a+3b}{2s},\frac{2a+3b}{2s}\right),
- \qquad ((B_2)_{00})_{21}=(B_{0+}X_{+0})_{21}
+ \qquad ((B_2)_{00})_{21}=(B_{0+}(G_1)_{+0})_{21}
  =-\frac{4a^2}{s^2}.
 \]
 Modification by \(\diag(1,z)\) gives \(R_{a,b}\).  Its characteristic
@@ -141,6 +144,7 @@ Consequently both rank-two counts double.
 The small genus-zero product formula identifies the full connection and
 original lattice with the tensor product: Euler multiplication and grading
 are sums of those on the factors \cite[formula~(1)]{Behrend}.
+Let $q_f$ be the Novikov variable of the fiber class of $T\times\PP^1\to T$.
 The two $\PP^1$ eigenvalues are $\pm2\sqrt{q_f}$. All shifted $T$ clusters
 are distinct, since equality between opposite shifts would make the
 independent $q_f$ algebraic over the coefficient field of $T$.
@@ -148,7 +152,8 @@ The regular splitting of each rank-one $\PP^1$ factor preserves its original
 lattice. Tensoring with it adds only scalar connection coefficients, so
 rank-two residue discriminants are unchanged.
 Lemmas~\ref{lem:cyclic-primary-persistence} and~\ref{lem:triple-primary-persistence} continue each cyclic cluster in
-all even bulk coordinates, including the mixed classes $\alpha\otimes p$.
+all even bulk coordinates, including the mixed classes $\alpha\otimes p$ with
+$\alpha\in H^{\mathrm{ev}}(T)$ and $p$ the point class of $\PP^1$.
 Proposition~\ref{prop:rank2-rigidity} continues the discriminant.
 This uses flatness in the transverse directions; a big quantum tensor
 formula at mixed bulk is not required.
@@ -156,7 +161,8 @@ formula at mixed bulk is not required.
 \imports{Behrend:product}%
 \end{proof}
 
-\subsection{The projective endpoint and the contradiction}
+\subsection{The projective endpoint and the contradiction}\label{subsec:projective-endpoint}
+\ReaderFormerly{subsec-4.3}
 
 Lemma~\ref{lem:special-projective-line} gives
 \begin{equation}

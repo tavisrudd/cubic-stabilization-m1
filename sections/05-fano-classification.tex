@@ -7,7 +7,8 @@ cohomology. No Hodge group is needed for either construction.
 
 \paragraph{A resonant example: degree two.}
 For an index-two Fano threefold of degree two, the small matrix in
-Appendix~\ref{sec:fano-data} has $a=48$, $b=160$ in
+Appendix~\ref{sec:fano-data} is $U_{48,160}$ at $q=1$: its entries $c=48$
+and $d=160$ there are the parameters $a$ and $b$ of
 \eqref{eq:universal-residue}. Substitution gives
 \[
  R_{48,160}=\begin{pmatrix}-9/8&1\\-9/64&1/8\end{pmatrix},
@@ -20,13 +21,14 @@ $\delta^\sharp=1$, so it contributes one to $I_{\mathrm{lat}}$.
 The rank-one complements contribute nothing. This is why retaining the
 lattice detects a family that the exponent count misses.
 
-\subsection{Odd dimension on rank-three factors}
+\subsection{Odd dimension on rank-three factors}\label{subsec:odd-dimension}
+\ReaderFormerly{subsec-5.1}
 Use the full quantum cohomology supermodule over the same even bulk base.
 The even Frobenius algebra acts on it. Its spectral projectors split both
-parities, and the full even rank determines the primary factor.
+parities; a factor is selected according to the rank of its even part.
 Define
 \[
- O_3(T)=\sum_{\rk E^{\mathrm{ev}}=3}\dim E^{\mathrm{odd}},
+ O_3(Y)=\sum_{\rk E^{\mathrm{ev}}=3}\dim E^{\mathrm{odd}},
 \]
 where the sum runs over whole primary factors. We use the full odd dimension,
 so no divisibility convention is needed.
@@ -36,18 +38,19 @@ so no divisibility convention is needed.
 An even-rank-one primary factor of a Frobenius superalgebra has zero odd
 part. The count $O_3$ satisfies
 \[
- O_3(\Bl_ZT)=O_3(T)+(c-1)O_3(Z)
+ O_3(\Bl_ZY)=O_3(Y)+(c-1)O_3(Z)
 \]
 for a smooth codimension-$c$ center. It vanishes in dimensions at most two
 and is a birational invariant of smooth projective fourfolds.
 \end{lemma}
 \begin{proof}
-Let $e$ be the unit of an even-rank-one factor. For odd $a,b$ write
-$ab=\gamma e$. Supercommutativity gives $(ab)^2=0$, hence $\gamma=0$.
+Let $e$ be the unit of an even-rank-one factor. For odd $\xi,\eta$ write
+$\xi\eta=\gamma e$. Supercommutativity gives $(\xi\eta)^2=0$, hence $\gamma=0$.
 The odd Frobenius pairing is therefore zero; nondegeneracy forces the odd
 part to be zero.
 
-The blowup comparison and its inverse preserve parity on the full fiber.
+The blowup comparison and its inverse preserve parity on the full fiber
+\cite[Section~2, property~(d)]{IritaniHodge}.
 They preserve full even ranks; independent occurrence-unit shifts separate
 their primary factors as in Proposition~\ref{prop:numerical-blowup}.
 The odd dimensions consequently add, and Tate suspensions preserve parity.
@@ -67,14 +70,16 @@ The selected odd dimension is zero. Surface classification and point
 blowups finish the vanishing proof. Weak factorization in dimension four
 then has zero correction at every step.
 \uses{prop:numerical-blowup,prop:atomic-lowdim,lem:ruled-product}%
-\imports{IritaniBlowup:thm-5.18,AKMW:weak-factorization,BeauvilleSurfaces:minimal-surface-classification}%
+\imports{IritaniBlowup:thm-5.18,IritaniHodge:equivariance,AKMW:weak-factorization,BeauvilleSurfaces:minimal-surface-classification}%
 \end{proof}
 
-\subsection{The nine detected families}
-For index two put $d=H^3$, where $-K_X=2H$. For index one put
-$g=\tfrac12(-K_X)^3+1$. Let $\mathcal F$ be the nine families in the
+\subsection{The nine detected families}\label{subsec:nine-families}
+\ReaderFormerly{subsec-5.2}
+Let $X$ be a smooth Fano threefold of Picard rank one and let $H$ be the
+ample generator of its Picard group. In index two, where $-K_X=2H$, put
+$d=H^3$. In index one, where $-K_X=H$, put $g=\tfrac12(-K_X)^3+1$. Let $\mathcal F$ be the nine families in the
 following table. The even cohomology of each member has rank four, and
-its only odd cohomology is $H^3$.
+its only odd cohomology is $H^3(X)$.
 
 \Needspace{20\baselineskip}
 \begin{proposition}[Fano endpoint data]
@@ -108,14 +113,14 @@ three residue computation is also Proposition~\ref{prop:universal-rank-two-resid
 The family formulas apply to every smooth member by smooth deformation
 invariance of Gromov--Witten invariants, including the special quartic and
 Gushel--Mukai presentations discussed in that appendix.
-The general Fano cohomological shape and the positive $H^3$ dimensions in
+The general Fano cohomological shape and the positive dimensions of $H^3(X)$ in
 genera two through five are those of the smooth classification
 \cite[Introduction and Table~5]{KuznetsovProkhorovNodal}.
 Lemmas~\ref{lem:cyclic-primary-persistence} and~\ref{lem:triple-primary-persistence}
 continue the repeated factors in all even bulk directions;
 Proposition~\ref{prop:rank2-rigidity} continues the rank-two residues.
 By Lemma~\ref{lem:odd-selector}, no rank-one complement carries odd
-cohomology. Hence all of $H^3$ belongs to the repeated factor, giving $O_3$.
+cohomology. Hence all of $H^3(X)$ belongs to the repeated factor, giving $O_3$.
 Only its positivity is needed for irrationality.
 \uses{prop:universal-rank-two-residue,lem:cyclic-primary-persistence,lem:triple-primary-persistence,prop:rank2-rigidity,lem:odd-selector}%
 \imports{Fano:quantum-data,Fano:classification,Fano:reconstruction,Fano:genus-six-eight,Fano:gm-models,Przyjalkowski:counting-matrices}%
@@ -136,7 +141,8 @@ Lemma~\ref{lem:special-projective-line} doubles the former.
 For the latter, its tensor-product proof doubles the odd dimension at the
 small point; a continued projector has constant rank on a formal germ,
 so the same value holds in all even bulk directions.
-Both counts vanish on surface centers and on $\PP^4$, and are birationally
+The counts $I_{\rm lat}$ and $O_3$ vanish on centers of dimension at most
+two and on $\PP^4$, and are birationally
 invariant in dimension four. Thus these nine products are irrational.
 A rational threefold has rational product with $\PP^1$, proving the reverse
 implication as well. No deformation invariance of rationality is used.

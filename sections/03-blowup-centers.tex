@@ -1,4 +1,5 @@
 \section{Blowups and surface centers}\label{sec:blowup-centers}
+\ReaderFocus{prop:atomic-lowdim}
 
 The blowup formula needs three properties: faithful recovery of each
 intrinsic center coefficient field, transport of the original $z$-lattice,
@@ -14,15 +15,31 @@ The original lattice is essential for the resonant rank-two cases.
 Use Iritani's reduced graded source, its ambient and separate center images,
 and the independent external coordinates of Section~5.8.2
 \cite[Remarks~2.3 and~5.6, Theorem~5.18]{IritaniBlowup}.
-Their generic fields embed in a common algebraically closed overfield after
+Their generic fields embed in a common algebraically closed overfield
+\(\overline K\) after
 the prescribed exceptional Novikov Laurent extension and ramification.
 This does not identify two differently directed Novikov completions.
-The comparison is parity preserving; on the even bulk base it and its inverse
-restrict to even cohomology. The same maps act on the full supermodule when
+The comparison is parity preserving
+\cite[Section~2, properties (a) and~(d)]{IritaniHodge}. At an even bulk
+parameter this also follows from its equivariance under the universal Hodge
+group \cite[Proposition~8]{IritaniHodge}, recalled in
+Section~\ref{subsec:common-group}: the element \(-1\) of the Hodge circle acts
+through that group, on \(H^{p,q}\) by \((-1)^{p-q}=(-1)^{p+q}\), that is, by
+cohomological parity, and it fixes an even parameter. Thus on the even bulk base the comparison and its
+inverse restrict to even cohomology. The same maps act on the full supermodule when
 odd dimensions are retained below.
 
-Theorem~5.18 gives mutually inverse maps of the specified graded completed
-$\C[z]$-modules, intertwining the actual $z$-connections. Their positive
+Theorem~5.18 decomposes the quantum $D$-module of \(\Bl_ZY\), for a smooth
+center \(Z\) of codimension \(c\ge2\) in a smooth projective variety \(Y\), into one copy of that of \(Y\) and
+\(c-1\) copies of that of \(Z\), each taken at its own bulk parameter. The
+decomposition is an isomorphism of modules over a Laurent extension of the
+Novikov and bulk coefficients that contains \(z\) but not \(z^{-1}\). It commutes
+with the quantum connection, in the direction of \(z\) as well, and intertwines
+the pairings. The joint map of bulk parameters is formally invertible
+\cite[Theorem~5.18(7) and Section~5.8.2]{IritaniBlowup}, so the
+parameters of the copies are independent coordinates. The isomorphism and its
+inverse are thus maps of graded completed
+$\C[z]$-modules. Their positive
 coefficientwise realization is regular in $z$ in both directions
 \cite[Remark~1.5]{IritaniBlowup}. Hence they
 preserve the original lattices, and their leading terms conjugate $N$ and
@@ -38,14 +55,21 @@ Iritani's center map need not be injective
  Q^{i_*d}q_{\mathrm{exc}}^{-\rho_Z\cdot d/(c-1)}.
  \label{eq:center-novikov-map-atomic}
 \end{equation}
-Here \(\rho_Z=c_1(N_{Z/Y})\).
+Here \(i:Z\to Y\) is the inclusion, \(\rho_Z=c_1(N_{Z/Y})\),
+\(Q\) and \(Q_Z\) are the Novikov variables of \(Y\) and \(Z\),
+and \(q_{\mathrm{exc}}\) is the Novikov variable of the class of a line in
+the exceptional divisor that maps to a point of \(Z\)
+\cite[(1.1)]{IritaniBlowup}.
 The raw map is not the coefficient map used below.  Remark~2.3 gives the
 intrinsic divisor-equation-reduced coefficient ring, whose Novikov generators
 are the combined symbols
 \[
- X_d=Q_Z^d\exp\!\bigl(\sigma^{(2)}\cdot d\bigr);
+ X_d=Q_Z^d\exp\!\bigl(\sigma^{(2)}\cdot d\bigr).
 \]
-the divisor coordinates \(\sigma^{(2)}\) are not separate elements of this
+Here \(\sigma\) is the bulk parameter of \(Z\), written
+\(\sigma=\sigma^01+\sigma^{(2)}+\sigma'\) with its unit, divisor and
+remaining components as in \cite[Remark~2.3]{IritaniBlowup}, and \(d\) runs
+over the effective numerical curve classes of \(Z\).  The divisor coordinates \(\sigma^{(2)}\) are not separate elements of this
 ring.  Remark~5.6 places its pushforward under the raw Novikov map over the
 image of that reduced ring \cite[Remarks~2.3 and~5.6]{IritaniBlowup}.  In the
 external direct sum of Section~5.8.2, by contrast, the variables
@@ -59,7 +83,8 @@ independent target coordinates retain the curve-class information lost by
 The distinction is modeled by \(x,y\mapsto q\), which identifies two
 generators, and \(x\mapsto qe^s,\ y\mapsto qe^t\), which retains independent
 characters.  Source coefficients must not already depend on the target
-variables \(s,t\).  The comparison uses the following conventions:
+variables \(s,t\).  The comparison uses the following conventions; a subscript \(\mathrm{gr}\)
+marks a graded completion \cite[Section~2.2]{IritaniBlowup}:
 \begin{center}
 \small
 \begin{tabular}{@{}p{.22\linewidth}p{.72\linewidth}@{}}
@@ -70,7 +95,7 @@ Source & Reduced graded coefficients \(\C[[X_d,\sigma']]_{\rm gr}[\sigma^0]\);
 no independent source divisor variables. \\
 Target & Independent ambient and center-copy coordinates \(t,s_0,\ldots,s_{c-2}\);
 all center divisor directions retained. \\
-Scalars & The displayed exceptional or fibre Novikov Laurent extensions and
+Scalars & The displayed exceptional or fiber Novikov Laurent extensions and
 ramification; their \(z\)-free fraction fields in a common algebraic closure. \\
 Connections & Graded completed \(z\)-enhancements embedded coefficientwise
 in the common field's \(\overline K[[z]]\); comparison and inverse regular. \\
@@ -85,18 +110,19 @@ eigenlines. \\
 \begin{lemma}[Faithful center base change]
 \label{lem:faithful-center-base-change}
 \coverage{fragment}%
+\ReaderPlate{2}%
 \lean{faithfulCenterBaseChange_targetOnly_injective}%
 Let \(R_{Z,\mathrm{src}}^{\mathrm{red}}
 =\C[[X_d,\sigma']]_{\mathrm{gr}}[\sigma^0]\) be the coefficient domain
 whose graded completed \(z\)-enhancement is Iritani's reduced source ring
 \[\C[z][[Q_Ze^{\sigma^{(2)}},\sigma']][\sigma^0].\]
-Let \(A_j\) be the
+Let \(\mathcal A\) be the
 numerical coefficient domain of the external direct sum in Section~5.8.2,
 with the independent target coordinates \(t,s_0,\ldots,s_{c-2}\) and with
-\(z\) omitted.  The pullback determined by the center Novikov map and
-\(\varsigma_j=\varsigma_j^\circ+s_j\) gives a continuous homomorphism
+\(z\) omitted.  For \(0\le j\le c-2\), the pullback determined by the center
+Novikov map and \(\varsigma_j=\varsigma_j^\circ+s_j\) gives a continuous homomorphism
 \[
- \iota_j:R_{Z,\mathrm{src}}^{\mathrm{red}}\longrightarrow A_j.
+ \iota_j:R_{Z,\mathrm{src}}^{\mathrm{red}}\longrightarrow \mathcal A.
 \]
 On a combined divisor-equation generator it is
 \begin{equation}
@@ -110,7 +136,7 @@ This map is injective.  In particular, it induces a field embedding
 \[
  \operatorname{Frac}(R_{Z,\mathrm{src}}^{\mathrm{red}})
  \lhook\joinrel\longrightarrow
- \operatorname{Frac}(A_j).
+ \operatorname{Frac}(\mathcal A).
 \]
 After this field extension, each center summand in Iritani's comparison is the
 faithful scalar extension, followed by the formal coordinate change
@@ -126,16 +152,17 @@ ring.  We prove injectivity using the first nonzero Novikov degree, retaining
 the full exponentials in the target divisor coordinates.
 Choose integral divisors \(D_1,\ldots,D_\rho\) whose pairings separate
 \(N_1(Z)\), and use their dual coordinates in \(s_j^{(2)}\).  The variables
-\(s_j\) occur only in the target \(A_j\), not as coefficients in
+\(s_j\) occur only in the target \(\mathcal A\), not as coefficients in
 \(R_{Z,\mathrm{src}}^{\mathrm{red}}\).  This asymmetry is essential.
 
-Filter by an integral ample degree pulled back from \(Y\).  Every fibre of
+Let \(H\) be an integral ample class on \(Y\), and filter the source by the
+degree against \(i^*H\).  Every fiber of
 the untagged monomial map in a bounded piece is finite: the restriction
 of an ample divisor from \(Y\) is
 ample on \(Z\), and its bounded slice of \(\overline{NE}(Z)\) contains only
 finitely many lattice points.  This filtration is respected by the target
-map because \(H\cdot i_*d=(i^*H)\cdot d\), and the fixed shifts have
-nonnegative Novikov degree.
+map because \(H\cdot i_*d=(i^*H)\cdot d\), and the fixed shifts do
+not involve \(Q\).
 
 For a fixed curve class, the coefficient of an element of the reduced ring
 is polynomial in the nondivisor and unit coordinates.  Indeed, an element
@@ -145,12 +172,12 @@ finitely many of its monomials occur at that curve class.  This is where
 the reduced, graded source is essential.
 
 Suppose a nonzero source element maps to zero and take its first nonzero
-Novikov-degree part.  At that degree only the Novikov-degree-zero part of
-\(\varsigma_j^\circ\) enters.  Translation by its nondivisor and unit
+Novikov-degree part.  The coefficients of the shift
+\(\varsigma_j^\circ\) lie in \(\C((q_{\mathrm{exc}}^{-1/(c-1)}))\).  Translation by its nondivisor and unit
 components is an injective substitution on the polynomial coefficients,
-over the target Laurent coefficient field.  Its divisor component
+over that field.  Its divisor component
 multiplies each exponential by a nonzero scalar.  Group the terms by their
-common untagged target monomial.  On one nonzero group the
+common untagged target monomial.  On one nonzero group \(F\) the
 remaining relation has the form
 \[
  \sum_{d\in F}a_d
@@ -172,7 +199,7 @@ Although that map can be noninjective on the unrestricted source, it retains
 the independent \(\sigma^{(2)}\) coordinates in its target.  Its restriction
 to the reduced source is injective by the same argument, with zero shift.
 Equations~(5.47)--(5.48) then pull that image into the external direct sum over
-\(A_j\), where the variables \(s_j\) are independent, and identify the direct
+\(\mathcal A\), where the variables \(s_j\) are independent, and identify the direct
 sum with the blowup module.  Associativity of scalar extension therefore
 identifies the center summand with scalar extension directly along the
 injective composite \(\iota_j\).  Passing to fraction fields is faithfully
@@ -204,7 +231,7 @@ its intrinsic generic connection. Contributions therefore add.
 Each operation uses its own common field; no successive Laurent expansions
 are composed.
 \uses{lem:faithful-center-base-change,prop:rank2-rigidity}%
-\imports{IritaniBlowup:thm-5.18}%
+\imports{IritaniBlowup:thm-5.18,IritaniHodge:equivariance}%
 \end{proof}
 
 \begin{lemma}[The ruled product in full even bulk]
@@ -217,7 +244,8 @@ every rank-two canonical residue discriminant is zero.
 \begin{proof}
 For $g=g(C)\ge1$, use the flat even basis $1,h,p,hp$, with $h$ and $p$
 the point classes of the factors and $\int hp=1$. Write the bulk as
-$v\,1+ah+bp+chp$, set $Q=q_f e^b$ and $\kappa=2-2g$.
+$v\,1+ah+bp+chp$, let $q_f$ be the Novikov variable of the fiber class of
+$C\times\PP^1\to C$, and set $Q=q_f e^b$ and $\kappa=2-2g$.
 The horizontal Novikov variable remains an independent spectator.
 Every genus-zero map to $C$ is constant. The positive-degree moduli space
 is $C$ times the corresponding $\PP^1$ moduli space, with no $H^1$
@@ -232,7 +260,8 @@ terms of degree at most two, is therefore
  F=\tfrac12v^2c+vab+cQ.
 \]
 Its third derivatives give $h\star h=0$, $h\star p=hp$ and
-$p\star p=Q(1+ch)$. The centered Euler element is $\kappa h+2p-chp$.
+$p\star p=Q(1+ch)$. Up to the scalar term $v\,1$, the Euler element is
+$\kappa h+2p-chp$.
 Put $p'=(1-ch/2)\star p$. Then $(p')^{\star2}=Q$ and
 $U=\kappa h+2p'$. After adjoining $\sqrt Q$, the two projectors
 $(1\pm p'/\sqrt Q)/2$ have even rank two, with centered operator
@@ -250,11 +279,13 @@ directions by Proposition~\ref{prop:generic-spectral-connection-splitting}.
 \imports{Behrend:product}%
 \end{proof}
 
-\subsection{Vanishing on centers through dimension two}
+\subsection{Vanishing on centers through dimension two}\label{subsec:low-dimensional-centers}
+\ReaderFormerly{subsec-3.1}
 
 \begin{proposition}[Vanishing on low-dimensional centers]
 \label{prop:atomic-lowdim}
 \coverage{fragment}%
+\ReaderPlate{7}%
 \lean{rankTwoResidueMarker_lowDimensionalOccurrenceNullity}%
 \uses{prop:rank2-rigidity}%
 \imports{BeauvilleSurfaces:minimal-surface-classification}%
@@ -272,13 +303,13 @@ A point has one rank-one block.  For \(\PP^1\), the relation
 
 Let \(C\) have genus \(g\ge1\).  There is no nonconstant genus-zero map to
 \(C\), so its even big quantum product is classical.  With
-\(\int_Cp=1\) and \(a=2-2g\), its centered even connection is
+\(\int_Cp=1\) and \(\kappa=2-2g\), its centered even connection is
 \[
- z\partial_zY=
- \left[z^{-1}aE_{21}+\diag(1/2,-1/2)\right]Y.
+ z\partial_zy=
+ \left[z^{-1}\kappa E_{21}+\diag(1/2,-1/2)\right]y.
 \]
 For \(g=1\), \(N=0\).  For \(g>1\), the modification
-\(S=\diag(z,1)\) gives residue \(aE_{21}-\tfrac12I\), of discriminant zero.
+\(\diag(z,1)\) gives residue \(\kappa E_{21}-\tfrac12I\), of discriminant zero.
 Its two eigenvalues, and therefore its two exponent classes, are equal.  Thus
 every curve has zero invariant.
 

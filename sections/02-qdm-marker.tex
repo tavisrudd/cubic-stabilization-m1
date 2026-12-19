@@ -16,13 +16,14 @@ Section~\ref{subsec:shared-cubic-packet} and the product
 Lemma~\ref{lem:special-projective-line}. The persistence arguments justify
 using those small calculations in all even bulk directions.
 
-\subsection{Whole primary connection blocks}
+\subsection{Whole primary connection blocks}\label{subsec:primary-blocks}
+\ReaderFormerly{subsec-2.1}
 
 Let \(Y\) be smooth and projective.  We first make three setup choices.
 Pass to numerical Novikov variables, set the odd bulk variables to zero, and
 restrict the underlying cohomology space to \(H^{\mathrm{ev}}(Y)\).  The
 last restriction is essential: restricting the bulk base alone would still
-leave odd cohomology in the fibre.  Use graded completions as in
+leave odd cohomology in the fiber.  Use graded completions as in
 \cite[Section~2.2]{IritaniBlowup}, and let \(K_Y\) be the fraction field of
 the numerical divisor-equation-reduced coefficient domain defined in
 Section~\ref{sec:blowup-centers}.
@@ -58,6 +59,7 @@ regular at \(z=0\):
 \begin{proposition}[Formal spectral connection splitting]
 \label{prop:generic-spectral-connection-splitting}
 \coverage{fragment}%
+\ReaderPlate{3}%
 \lean{genericSpectralConnection_normalizedSplitting}%
 Suppose the leading operator of a finite free formal QDM has block-diagonal
 form \(U_i=\lambda_iI+N_i\), where each \(N_i\) is nilpotent and
@@ -95,7 +97,8 @@ regular connection isomorphisms after scalar extension and formal change
 of bulk coordinates.  In particular, their gauges use
 neither negative nor fractional powers of the connection variable \(z\).
 
-\subsection{Rank-two residues and two counts}
+\subsection{Rank-two residues and two counts}\label{subsec:rank-two-counts}
+\ReaderFormerly{subsec-2.2}
 
 Write \(E\) for the original \(\overline K_Y[[z]]\)-lattice of a generic
 even block: its module of formal sections regular at \(z=0\). Inverting
@@ -137,6 +140,7 @@ preserve \(L\).  Pairing horizontality supplies exactly that condition.
 \begin{lemma}[The regular coefficient preserves the nilpotent line]
 \label{lem:A0preserve}
 \coverage{conditional_deduction}%
+\ReaderPlate{4}%
 \lean{atomicRankTwo_regularCoefficient_preserves_nilpotentLine,%
   atomicRankTwo_pairingEquations_of_loopHorizontality}%
 Horizontality of the Poincar\'e pairing implies \(A_0L\subset L\).
@@ -167,7 +171,8 @@ Choose a frame with \(L=\langle e_1\rangle\) and
  \qquad S=\diag(1,z).
  \label{eq:Asharp}
 \end{equation}
-The term \(z^{-1}N\) becomes regular.  The only possible new pole is the
+The term \(z^{-1}N\) becomes regular.  Write \(E_{ij}\) for the matrix
+units.  The only possible new pole is the
 \(E_{21}\)-coefficient of \(A_0\), which vanishes by
 Lemma~\ref{lem:A0preserve}.  Thus
 \(A^\sharp=R+zR_1+\cdots\).  Define
@@ -189,7 +194,8 @@ remains nonzero square-zero throughout the germ.
 \end{lemma}
 
 \begin{proof}
-Write a centered base equation as
+Let \(\partial\) be the derivation in a base direction, and write the
+centered base equation as
 \(\partial y=(z^{-1}C_\partial+C_{\partial,0}+O(z))y\).  The
 \(z^{-2}\) coefficient of flatness gives \([N,C_\partial]=0\), and the trace
 of the \(z^{-1}\) coefficient gives \(\tr C_\partial=0\); here the base
@@ -249,6 +255,7 @@ polynomial is $T^3$ and $N^3=0$. Cyclicity gives $N^2\ne0$.
 \begin{proposition}[Invariance of the modified residue]
 \label{prop:rank2-rigidity}
 \coverage{conditional_deduction}%
+\ReaderPlate{6}%
 \lean{atomicRankTwo_modifiedBase_regular_of_flat_connection,%
   atomicRankTwo_modifiedResidue_lax_of_flat_connection,%
   atomicRankTwo_residueDiscriminant_frozen_by_horizontality_and_flatness,%
@@ -256,7 +263,8 @@ polynomial is $T^3$ and $N^3=0$. Cyclicity gives $N^2\ne0$.
   atomicRankTwo_modifiedBase_pole_eq_zero,%
   atomicRankTwo_residueDiscriminant_constant_along_base}%
 Under formal change of even bulk coordinates, the modified connection is
-regular in every base direction and
+regular in every base direction and, for the derivation \(\partial\) in
+such a direction,
 \begin{equation}
  \partial R=[G_\partial,R]
  \label{eq:atomic-lax}
@@ -273,7 +281,7 @@ Its centralizer argument writes the centered leading base coefficient as
 \(\diag(1,z)\) makes this upper-right pole regular.  Only the lower-left
 entry of the regular base coefficient can then create a pole, of the form
 \(z^{-1}kE_{21}\).  If
-\(R=\left(\begin{smallmatrix}a&\nu\\c&d\end{smallmatrix}\right)\), the
+\(R=\left(\begin{smallmatrix}a&\nu\\c&d-1\end{smallmatrix}\right)\), the
 \(z^{-1}\) flatness equation is
 \(kE_{21}+[R,kE_{21}]=0\).  Its diagonal entries are \(\nu k\) and
 \(-\nu k\), so \(k=0\).  The constant term of the flatness equation is now
@@ -291,6 +299,7 @@ need not be \(G(0)\) in the original frames.
 \begin{proposition}[Exponent interpretation]
 \label{prop:residue-discriminant-exponents}
 \coverage{fragment}%
+\ReaderPlate{4}%
 \lean{residueDiscriminant_eq_squared_eigenvalue_separation}%
 \imports{PutSinger:ch-3}%
 If \(\rho_1,\rho_2\) are the eigenvalues of \(R\), their classes modulo
@@ -311,13 +320,13 @@ discriminant formula.
 
 For such a block \(E\), write \(\rho_1,\rho_2\) for the eigenvalues of its
 modified residue in the
-fixed algebraic closure \(\overline K\) of the generic coefficient field.
+fixed algebraic closure \(\overline K_Y\) of the generic coefficient field.
 Define the invariant on each block by
 \begin{equation}
  w_{\mathrm{exp}}(E)=
  \begin{cases}
  1,&\rk E=2,\ N\ne0,\ N^2=0,\
-      [\rho_1]\ne[\rho_2]\text{ in }\overline K/\Z,\\
+      [\rho_1]\ne[\rho_2]\text{ in }\overline K_Y/\Z,\\
  0,&\text{otherwise},
  \end{cases}
  \label{eq:atomic-fold}
@@ -338,3 +347,34 @@ scalar shifts of the residue.  For \(I_{\mathrm{lat}}\), preservation of
 the canonical modified lattice is essential: separate integral shifts of
 the two residue eigenvalues need not preserve their difference.
 Neither cyclic persistence nor residue conjugacy uses nonresonance.
+
+\paragraph{From the small point to the generic point.}
+The examples below are computed at the small quantum point, where all even
+bulk coordinates \(t\) vanish, and used over the generic coefficient field
+\(K_Y\). Let \(\Lambda\) be the fraction field of the numerical Novikov ring of
+\(Y\), let \(\overline\Lambda\) be an algebraic closure of it, and put
+\(\mathcal O=\overline\Lambda[[t]]\). The reduced coefficient domain embeds in
+\(\mathcal O\), so the fraction field of \(\mathcal O\) contains \(K_Y\).
+Take a generalized eigenspace of Euler multiplication at \(t=0\). The Sylvester
+operators between it and its complement are invertible at \(t=0\), hence over
+\(\mathcal O\), so the proof of
+Proposition~\ref{prop:generic-spectral-connection-splitting} continues it to a
+summand of the connection over \(\mathcal O\), separated from the others.
+Suppose that it has rank two and that its centered operator at \(t=0\) is
+nonzero with square zero. By Lemma~\ref{lem:cyclic-primary-persistence},
+applied to the derivations \(\partial/\partial t^\alpha\), the continued
+summand keeps this form. Over the fraction field of \(\mathcal O\) it is
+therefore one eligible block, and its eigenvalue is algebraic over \(K_Y\), so
+it is the scalar extension of one generic even block of \(Y\). In a frame over
+\(\mathcal O\) adapted to \(\im N\),
+Proposition~\ref{prop:rank2-rigidity} gives
+\(\partial\delta^\sharp/\partial t^\alpha=0\) for every \(\alpha\), so
+\(\delta^\sharp\) is the constant computed at \(t=0\). In the same way
+Lemma~\ref{lem:triple-primary-persistence} shows that a summand of rank three
+whose centered operator is regular nilpotent at \(t=0\) is one generic block
+of rank three, which is not eligible. The Novikov variables must be constants
+of \(\mathcal O\), not coordinates of the germ: the connection is logarithmic
+in them, and the persistence lemmas do not hold for logarithmic derivations.
+For \(\PP^1\), with Novikov variable \(Q\) and hyperplane class \(H\),
+\(H^{\star2}=Q\), so Euler multiplication is nonzero with square zero at
+\(Q=0\) and has two distinct eigenvalues elsewhere.

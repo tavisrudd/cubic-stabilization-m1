@@ -16,39 +16,47 @@ reconstruction with its nonvanishing condition; smooth deformation bridges.\\
 \bottomrule
 \end{tabular}
 \end{center}
-\subsection{Finite algebra: matrices and residues}
+\subsection{Finite algebra: matrices and residues}\label{subsec:finite-algebra}
+\ReaderFormerly{subsec-D.1}
 In the classical anticanonical-power basis, up to a scalar Euler shift,
 write the matrix at Novikov parameter one as
 \[
  U=\begin{pmatrix}a&c&e&f\\1&b&d&e\\0&1&b&c\\0&0&1&a\end{pmatrix},
  \qquad D=\tfrac12\diag(3,1,-1,-3).
 \]
+The connection is $z^2\partial_zy=(U+zD)y$, as in
+Proposition~\ref{prop:universal-rank-two-residue}.
 \Needspace{14\baselineskip}
 The nine inputs are:
 \begin{center}\small
 \begin{tabular}{@{}lrrrrrr@{}}
 \toprule
 Family & $a$ & $b$ & $c$ & $d$ & $e$ & $f$\\\midrule
-g=2 & 120&744&137520&650016&119681280&21690374400\\
-g=3 & 24&104&3888&13600&504576&18323712\\
-g=4 & 12&42&792&2340&43632&793152\\
-g=5 & 8&24&304&800&9984&121088\\
-g=6 & 6&16&156&380&3600&33120\\
-g=8 & 4&9&64&140&924&5936\\
-d=1 & 0&0&240&1248&0&57600\\
-d=2 & 0&0&48&160&0&2304\\
-d=3 & 0&0&24&60&0&576\\
+$g=2$ & 120&744&137520&650016&119681280&21690374400\\
+$g=3$ & 24&104&3888&13600&504576&18323712\\
+$g=4$ & 12&42&792&2340&43632&793152\\
+$g=5$ & 8&24&304&800&9984&121088\\
+$g=6$ & 6&16&156&380&3600&33120\\
+$g=8$ & 4&9&64&140&924&5936\\
+degree 1 & 0&0&240&1248&0&57600\\
+degree 2 & 0&0&48&160&0&2304\\
+degree 3 & 0&0&24&60&0&576\\
 \bottomrule
 \end{tabular}
 \end{center}
-The columns $(1,U1,U^21,U^31)$ have determinant one, so the matrix is cyclic.
+In the three index-two rows $a=b=e=0$ and $f=c^2$, so $U$ is the matrix
+$U_{c,d}$ of Proposition~\ref{prop:universal-rank-two-residue} at $q=1$:
+the parameters $a,b$ of that proposition are the entries $c,d$ here.
+
+The columns $(1,U1,U^21,U^31)$, where $1$ is the first basis vector, have determinant one, so the matrix is cyclic.
 For genera $2,3,4,5$ the characteristic polynomial is $T^3(T-s)$, with
 $s=1728,256,108,64$, respectively. For genera $6,8$ it is
 $T^2(T^2-44T-16)$ and $T^2(T-27)(T+1)$.
 For degrees $1,2,3$ it is $T^2(T^2-s)$, with $s=1728,256,108$.
 Thus the displayed repeated factors are whole primary factors.
-Restoring the anticanonical-degree parameter $t$ gives
-$tB(t)UB(t)^{-1}$, where $B(t)=\diag(1,t^{-1},t^{-2},t^{-3})$;
+Restoring the anticanonical-degree parameter $t$ multiplies the entry of
+$U$ in row $i$ and column $j$ by $t^{j-i+1}$: this is conjugation by
+$\diag(1,t^{-1},t^{-2},t^{-3})$ followed by multiplication by $t$;
 in index two the integral Novikov variable is $q=t^2$.
 This homogeneous substitution, after inverting $t$, preserves primary ranks
 and the canonical residue discriminant. A scalar Euler shift changes only
@@ -57,15 +65,16 @@ the removed exponential.
 For a repeated rank-two factor, choose a Jordan chain and a complementary
 invariant frame. In that frame let $J$ be the leading matrix and $B$ the
 grading coefficient. Solve the off-diagonal Sylvester equation
-$[J,X]+B_{\rm off}=0$ for the first regular gauge coefficient.
-The next diagonal coefficient is $(BX)_{ii}$: the derivative term $-X$
-is off-diagonal. Applying the elementary modification to this finite jet
+$[J,G_1]+B_{\rm off}=0$ for the first regular gauge coefficient $G_1$.
+The diagonal blocks of the next coefficient are those of $BG_1$: the
+derivative term $-G_1$ is off-diagonal. Applying the elementary modification to this finite jet
 gives exactly the five discriminants in Proposition~\ref{prop:fano-endpoints}.
 The independent checker constructs the frame by rational elimination;
 the other checker computes the projector and reduced inverse directly.
 Neither requires a higher-rank logarithmic lattice.
 
-\subsection{Geometric identification for every smooth member}
+\subsection{Geometric identification for every smooth member}\label{subsec:geometric-identification}
+\ReaderFormerly{subsec-D.2}
 For index-two degrees $1,2$, the counting matrices are
 \cite[Theorem~2.6.6]{Przyjalkowski}; degree $3$ is the cubic calculation
 from Beauville's theorem. For genera $6,8$, the matrices and scalar shifts
@@ -76,7 +85,7 @@ For genera $2,3,4,5$, the geometric period formulas are those in
 the divisibility hypothesis of Proposition~D.9 there. The quartic,
 the $(2,3)$ intersection and the $(2,2,2)$ intersection satisfy the
 ampleness hypotheses of Corollary~D.5. These results identify the
-normalized quantum period $G(q)=1+\sum_{n\geq2}d_nq^n$.
+normalized quantum period $G(q)=1+\sum_{n\geq2}d_nq^n$, where $q=t$ in index one.
 The printed regularized coefficient of degree $n$ is $n!d_n$.
 
 The reconstruction input is \cite[Proposition~6.2.2]{PrzyjalkowskiGenera}.
@@ -87,8 +96,9 @@ five counting-matrix coefficients to $d_2,\ldots,d_6$ is invertible when
 \]
 For each of the four families this condition holds. The finite check uses
 $M=U-aI$, with entries $M_{ij}(q)=M_{ij}(1)q^{j-i+1}$ and unit
-subdiagonal. It solves $q\partial_q y=M(q)y$, $y(0)=(0,0,0,1)^t$,
-and compares $y_3$ with $G$ through degree eight. At degree $n>0$ the
+subdiagonal. It solves $q\partial_q y=M(q)y$, $y(0)=(0,0,0,1)^{\mathsf t}$,
+and compares the last component $y_3$ of $y=(y_0,y_1,y_2,y_3)^{\mathsf t}$
+with $G$ through degree eight. At degree $n>0$ the
 recursion is uniquely solvable because $nI-M(0)$ is invertible.
 The resulting coefficients agree with the cited periods, and the
 reconstruction criterion identifies $M$ with the geometric counting matrix.
@@ -130,7 +140,8 @@ The remaining eight families are rational for every smooth complex member
 \cite[Section~1.1]{KuznetsovProkhorov}. No quantum matrix for those controls
 is a premise of the classification theorem.
 
-\subsection{Reproduction and formal boundary}
+\subsection{Reproduction and formal boundary}\label{subsec:reproduction}
+\ReaderFormerly{subsec-D.3}
 The matrix and reconstruction arithmetic behind
 Proposition~\ref{prop:fano-endpoints} is a trusted exact computation. It does
 not establish the cited Gromov--Witten formulas, classification, deformation

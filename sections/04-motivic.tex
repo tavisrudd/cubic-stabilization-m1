@@ -24,16 +24,20 @@ The finite jet defining the residue is over a finite algebraic extension
 of the reduced generic coefficient field \(K_Y\): spectral projectors
 and the finitely many Sylvester equations needed for this jet require
 only algebraic scalar extension.  Proposition~\ref{prop:rank2-rigidity}
-makes its discriminant constant in every even bulk direction.  On the
-reduced source, a divisor direction acts by
+makes its discriminant constant in every even bulk direction.  The reduced
+coefficient ring of \(Y\) has a generator \(X_d\) for each effective
+numerical curve class \(d\) of \(Y\), defined as for a center in
+Section~\ref{sec:blowup-centers}.  On it the derivative in the direction of
+a divisor class \(D\) acts by
 \(X_d\mapsto(D\cdot d)X_d\), while the other bulk directions are ordinary
 partial derivatives.  Thus the discriminant is killed by all logarithmic
 derivations in the numerical curve and remaining bulk variables.
 
 The common constants of \(K_Y\) under these derivations are \(\C\).
 Here is a coefficient argument that also applies to the completed ring.
-Write a constant fraction as \(f/g\).  Simultaneous formal rescaling of
-the monomials gives \(f(e^t x)g(x)=f(x)g(e^t x)\), by uniqueness of formal
+Write a constant fraction as \(f/g\).  Let \(x\) stand for the monomials,
+and let \(x\mapsto e^tx\) rescale each of them by its own character.  Then
+\(f(e^t x)g(x)=f(x)g(e^t x)\), by uniqueness of formal
 Taylor expansion.  At each bounded ample-plus-bulk degree only finitely
 many monomials occur.  Their distinct exponential characters are linearly
 independent, by the Vandermonde argument in
@@ -72,8 +76,10 @@ written $G_{\mathrm{disc,lat}}$, $\mathfrak S_{\mathrm{lat}}$ and
 $\epsilon_{\mathrm{lat}}$. The preceding proof uses exponent separation
 only to exclude integer squares; with the lattice rule it instead excludes
 zero. All formulas below therefore apply to both spectra.
-In particular, for the three families in
-Theorem~\ref{thm:index-two-classification},
+In particular, let \(V_d\) be a smooth Fano threefold of Picard rank one,
+index two and degree \(d\in\{1,2,3\}\), as in
+Theorem~\ref{thm:index-two-classification} and
+Proposition~\ref{prop:fano-endpoints}.  Then
 \[
  \mathfrak S_{\mathrm{lat}}(V_d\times\PP^1)=2e_{\delta_d},
  \qquad (\delta_1,\delta_2,\delta_3)=(16/9,1,4/9).
@@ -161,9 +167,10 @@ not multiplicative: its value at \(1\) is zero but its value at a cubic
 is one.  The identity \(\mathcal I(\mathbb L a)=\mathcal I(a)\) does not make
 \(\mathcal I\) a stable-birational invariant.
 
-For \(n\geq1\), the relation \(H^{n+1}=q\) in small quantum cohomology
+For \(n\geq1\), the relation \(H^{n+1}=Q\) in small quantum cohomology, for
+the hyperplane class \(H\) and the Novikov variable \(Q\) of a line,
 shows that Euler multiplication on \(\PP^n\) has distinct eigenvalues at
-\(q\ne0\).  It remains semisimple at the generic big point.  Thus
+\(Q\ne0\).  It remains semisimple at the generic big point.  Thus
 \(\mathfrak S(\PP^n)=0\) for every \(n\), including \(n=0\).
 For example, embed a cubic threefold \(X\subset\PP^4\subset\PP^5\).
 Then \(\mathcal I([\Bl_X\PP^5])=1\), whereas
@@ -258,10 +265,11 @@ Then
  N^TP=PN=E_{23}+E_{32},\qquad
  PA_0=E_{21}-E_{12}=-A_0^TP.
 \]
-Thus the constant pairing is horizontal for \(A(z)=N/z+A_0\), but
-\(A_0e_1=e_2\notin\ker N\).  Pairing horizontality alone does not
-preserve the kernel flag.  For a cyclic Jordan leading term and
-\(S=\diag(1,z,\ldots,z^{r-1})\), regularity of the modified connection
+Thus the constant pairing is horizontal for \(A(z)=N/z+A_0\), but \(A_0\)
+maps the first basis vector, which spans \(\ker N\), to the second, which
+does not lie in \(\ker N\).  Pairing horizontality alone does not
+preserve the kernel flag.  For a block of rank \(r\) with cyclic Jordan leading
+term and \(S=\diag(1,z,\ldots,z^{r-1})\), regularity of the modified connection
 requires \((A_k)_{ij}=0\) whenever \(i-j>k\), for \(k\geq0\).
 Additional geometric filtration compatibility would therefore be needed
 for that higher-rank modification.

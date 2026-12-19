@@ -3,20 +3,26 @@
 The results in this appendix use the general projective-bundle theorem of
 Iritani--Koto. For product computations, the cubic proof and the classification and Hodge
 theorems use only Lemma~\ref{lem:special-projective-line} and the ruled-product
-calculation.
+calculation.  Throughout, \(Z\subset Y\) is a smooth center of codimension
+\(c\) in a smooth projective variety, and \(V\) is a vector bundle of rank
+\(r\) on \(Y\).
 
 \paragraph{Coefficient fields.}
 The intrinsic ample-adic completion and the Laurent neighborhood of a
-fibre or exceptional cusp need not map to one another.  Iritani's
+fiber or exceptional cusp need not map to one another.  Iritani's
 display~(1.1) supplies the required common coefficient maps
 \cite[(1.1)]{IritaniBlowup}; injectivity for each center summand is
 proved in Lemma~\ref{lem:faithful-center-base-change}.  For projective bundles the common source is
-\(\C[z,q][[Q,\widehat\tau]]\).  On the blowup side the ambient term uses the
+\(\C[z,q_{\mathrm{fib}}][[Q,\widehat\tau]]\), where \(q_{\mathrm{fib}}\) is
+the Novikov variable of the class of a line in a fiber, \(Q\) is the Novikov
+variable of the base and \(\widehat\tau\) is the bulk parameter of
+\(\PP_Y(V)\) \cite[Notation~3.1 and Section~5.1]{IritaniKoto}.  On the blowup side the ambient term uses the
 corresponding graded source.  A center term begins with its intrinsic reduced
 coefficient ring from Remark~2.3, maps to the possibly smaller image ring of
-Remark~5.6, and is then pulled to a separate target ring for that summand in
-the external direct sum.  Embed the generic fields of the ambient common image
-and of these separate center images in a fixed algebraically closed overfield
+Remark~5.6 \cite[Remarks~2.3 and~5.6]{IritaniBlowup}, and is then pulled to
+the target ring of the external direct sum, in which the coordinates of that
+summand are independent of the others.  Embed the generic fields of the ambient common image
+and of these center images in a fixed algebraically closed overfield \(\overline K\)
 and form every primary block there.  Base
 change after this splitting extension preserves the rank, nilpotent Jordan
 type, regular formal gauge, and formal exponent classes of each block; forming
@@ -24,9 +30,29 @@ primary factors over a nonsplitting field before extension would not.
 
 \paragraph{Restriction to even cohomology.}
 The comparison is restricted to even cohomology, not merely to the
-even bulk base.  The supermodule conventions and the pull-push and Fourier
-formulas in Iritani's Section~5.8 and Iritani--Koto's construction are
-parity-preserving.  After the odd bulk variables are set to zero, the
+even bulk base.  Iritani's blowup comparison preserves parity
+\cite[Section~2, properties (a) and~(d)]{IritaniHodge}.  For projective bundles the source does not state parity; it follows from
+homogeneity and the construction.  The variable \(q_{\mathrm{fib}}\) has degree
+\(2r\).  In Iritani--Koto's coefficient rings the parity of every variable is
+its degree modulo two \cite[Section~2.1 and Theorem~5.1(3)]{IritaniKoto},
+except for the root \(q_{\mathrm{fib}}^{1/(2r)}\), which occurs when \(r\) is
+even: it has degree one and, being invertible, is even.  The maps
+\(\varsigma_j\) are homogeneous of degree two with coefficients in
+\(\C((q_{\mathrm{fib}}^{-1/r}))[[Q,\widehat\tau]]\)
+\cite[Theorem~5.1]{IritaniKoto}.  Each component \(\Phi_j\) is constructed as
+a composite \(\Pi_j\circ\mathrm{FT}^{-1}\) followed by a change of bulk
+coordinates defined over \(\C[q_{\mathrm{fib}}][[Q,\widehat\tau]]\).  Here
+\(\mathrm{FT}\) is homogeneous of degree zero and involves no root of
+\(q_{\mathrm{fib}}\), and \(\Pi_j\) takes each basis element to
+\(q_{\mathrm{fib}}^{-(r-1)/(2r)}\) times an element with coefficients in
+integral powers of \(q_{\mathrm{fib}}^{1/r}\)
+\cite[Theorem~4.2, Proposition~5.6, Proposition~5.8(7) and
+Section~5.6]{IritaniKoto}.  Hence \(\Phi_j\) is
+\(q_{\mathrm{fib}}^{-(r-1)/(2r)}\) times a map that is homogeneous of degree
+zero with coefficients in
+\(\C[z]((q_{\mathrm{fib}}^{-1/r}))[[Q,\widehat\tau]]\).
+A homogeneous map of even degree over a ring in which parity is degree modulo
+two preserves parity, and the prefactor is an even scalar.  After the odd bulk variables are set to zero, the
 comparison and its inverse therefore restrict to mutually inverse maps on
 \(H^{\mathrm{ev}}\).  This is the QDM on which the additive invariant is defined.
 
@@ -40,7 +66,9 @@ Iritani--Koto's Theorem~5.1 are respectively defined over rings of the form
 \]
 where Iritani--Koto take \(r'=r\) when \(r-1\) is even and \(r'=2r\) when
 \(r-1\) is odd.  Here \(\mathfrak s\in\{c-1,2(c-1)\}\) is Iritani's
-parity-dependent ramification index from \cite[(5.11)]{IritaniBlowup}.  Their
+parity-dependent ramification index from \cite[(5.11)]{IritaniBlowup}.  In both rings \(Q\) is
+the Novikov variable of \(Y\), and \(\widetilde\tau\) and \(\widehat\tau\) are
+the bulk parameters of \(\Bl_ZY\) and \(\PP_Y(V)\).  Their
 inverses use no negative powers of \(z\); see also
 \cite[Remark~5.3]{IritaniKoto}.  The maps are homogeneous but need not have
 degree zero: the projective-bundle map has degree \(-(r-1)\), while Iritani's
@@ -56,7 +84,7 @@ completion is needed.
 \label{prop:intrinsic-count-formulas}
 \coverage{absent}%
 \uses{lem:faithful-center-base-change,prop:rank2-rigidity}%
-\imports{IritaniKoto:thm-5.1,IritaniBlowup:thm-5.18}%
+\imports{IritaniKoto:thm-5.1,IritaniBlowup:thm-5.18,IritaniHodge:equivariance}%
 For either \(I=I_{\mathrm{exp}}\) or \(I=I_{\mathrm{lat}}\), a smooth
 codimension-\(c\) center \(Z\subset Y\) and a rank-\(r\) vector bundle \(V\)
 satisfy
@@ -74,7 +102,7 @@ For a rank-\(r\) bundle, Iritani--Koto's Theorem~5.1 gives \(r\) copies of
 the base QDM after Laurent extension \cite[Theorem~5.1]{IritaniKoto}.  Its
 invertible joint bulk Jacobian gives independent unit coordinates on the
 \(r\) target factors.  In the \(j\)-th factor, changing its unit coordinate
-adds an independent scalar \(u_jI\) to Euler multiplication.  For two finite
+by \(u_j\) adds the scalar \(u_j\) to Euler multiplication.  For two finite
 spectra, the resultant of their translated characteristic polynomials is a
 nonzero polynomial in \(u_i-u_j\), with leading coefficient one.  Hence the
 spectra of distinct factors are disjoint at the generic point: their primary
@@ -101,12 +129,16 @@ Lemma~\ref{lem:faithful-center-base-change} for each center copy then give
 with \(I(Z)\).  Each comparison is evaluated over its own common
 coefficient ring; the proof never composes Laurent comparisons recursively.
 \uses{lem:faithful-center-base-change,prop:rank2-rigidity}%
-\imports{IritaniKoto:thm-5.1,IritaniBlowup:thm-5.18}%
+\imports{IritaniKoto:thm-5.1,IritaniBlowup:thm-5.18,IritaniHodge:equivariance}%
 \end{proof}
 
-\subsection{The additive formulation}
-For retained block data \(\mathcal T\), let \(\mathcal L_{\mathcal T}\)
-be the monoid of finite multisets of regular-isomorphism classes of blocks,
+\subsection{The additive formulation}\label{subsec:additive-formulation}
+\ReaderFormerly{subsec-A.1}
+Fix a \emph{block type} \(\mathcal T\): a choice of the structures that a
+block retains, for instance its connection, pairing and centered Euler
+operator as in Section~\ref{subsec:primary-blocks}, with or without a grading.
+Let \(\mathcal L_{\mathcal T}\) be the monoid of finite multisets of classes
+of blocks of this type under regular isomorphisms preserving these structures,
 with addition by multiset union.  Write \(\mathcal B_{\mathcal T}(Y)\) for the
 block multiset of \(Y\).  An \emph{additive invariant} is a homomorphism
 \[
@@ -117,17 +149,21 @@ where \(A\) is a commutative monoid, possibly without subtraction.  For a blowup
 \(\beta:\Bl_ZY\to Y\) of codimension \(c\ge2\), retain the data of each
 center occurrence separately:
 \[
- \omega_j=(\beta,Z,j,\varsigma_j,\chi_j),
+ \omega_j=(\beta,Z,j,\varsigma_j),
  \qquad 0\le j\le c-2.
 \]
-Here \(\varsigma_j\) is the reconstruction parameter and \(\chi_j\) its
-numerical Novikov specialization.  Set
-\(c_w(\omega_j):=w(\mathcal B_{\mathcal T}(Z;\omega_j))\);
+Here \(\varsigma_j\) is the reconstruction parameter of the \(j\)th center
+summand; with \(\beta\) it determines the coefficient map \(\iota_j\) of
+Lemma~\ref{lem:faithful-center-base-change}.  Set
+\(c_w(\omega_j):=w(\mathcal B_{\mathcal T}(Z;\omega_j))\), where
+\(\mathcal B_{\mathcal T}(Z;\omega_j)\) is the block multiset of that summand
+in the comparison for \(\beta\);
 equality of these values need not identify the block multisets.
 
 \begin{theorem}[A birational invariance criterion]
 \label{thm:marker-ledger}
 \coverage{conditional_deduction}%
+\ReaderPlate{2}%
 \lean{effectiveBlockLedger_fold_unique,%
   occurrenceIndexedMarker_eq_of_birational,%
   occurrenceIndexedMarker_descends_to_birationalClasses}%
@@ -160,16 +196,17 @@ For the quantum comparisons one also has the bundle formula
 \end{equation}
 It is not a hypothesis of the birational invariance criterion.
 
-\begin{proposition}[Marker formulas for the QDM comparisons]
+\begin{proposition}[Comparison formulas for additive invariants]
 \label{prop:qdm-operation-ledgers}
 \coverage{conditional_deduction}%
+\ReaderPlate{2}%
 \lean{qdmComparison_evenCarrierEquiv,%
   qdmProjectiveBundle_markerFormula_of_suspensionComparison,%
   qdmBlowup_markerFormula_of_suspensionComparison,%
   qdmProjectiveBundle_markerFormula_of_blockComparison,%
   qdmBlowup_markerFormula_of_occurrenceBlockComparison,%
   qdmBlowup_step_of_occurrenceBlockComparison}%
-\imports{IritaniKoto:thm-5.1,IritaniBlowup:thm-5.18}%
+\imports{IritaniKoto:thm-5.1,IritaniBlowup:thm-5.18,IritaniHodge:equivariance}%
 Let an additive invariant be preserved by the regular scalar extensions and formal
 coordinate changes described above, and by every recorded grading suspension
 if its block type retains grading.  The projective-bundle and blowup QDM
@@ -184,12 +221,13 @@ uses only regular transport, generic separation and additivity.
 Apply it to \(w\), retaining each center occurrence and any grading
 suspensions in its block data.
 \uses{prop:intrinsic-count-formulas}%
-\imports{IritaniKoto:thm-5.1,IritaniBlowup:thm-5.18}%
+\imports{IritaniKoto:thm-5.1,IritaniBlowup:thm-5.18,IritaniHodge:equivariance}%
 \end{proof}
 
 \begin{corollary}[Threefold criterion]
 \label{cor:threefold-marker}
 \coverage{fragment}%
+\ReaderPlate{9}%
 \lean{threefold_not_rational_of_occurrenceIndexedMarker,%
 threefold_projectiveLine_irrationality_of_positive_count}%
 Let \(Y\) be a smooth projective complex threefold.  If

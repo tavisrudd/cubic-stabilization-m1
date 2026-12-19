@@ -4,7 +4,8 @@
 We record the index-two specialization and the genus-eight correspondence,
 then combine the cubic theorem with criteria for universal \(CH_0\)-triviality.
 
-\subsection{Index-two Fano threefolds}
+\subsection{Index-two Fano threefolds}\label{subsec:index-two}
+\ReaderFormerly{subsec-6.1}
 
 \begin{theorem}[Rationality after one stabilization in index two]
 \label{thm:index-two-classification}
@@ -36,7 +37,8 @@ For degree-four forms, rationality requires separate arithmetic hypotheses.
 Every smooth degree-five form is rational over its ground field
 \cite[Theorem~3.3]{KuznetsovProkhorov}.
 
-\subsection{Birational partners and zero-cycles}
+\subsection{Birational partners and zero-cycles}\label{subsec:partners-zero-cycles}
+\ReaderFormerly{subsec-6.2}
 
 Kuznetsov's associated Pfaffian cubic and flop supply the next application.
 Tschinkel and Zhang study equivariant and twisted forms of this correspondence
@@ -45,15 +47,17 @@ Tschinkel and Zhang study equivariant and twisted forms of this correspondence
 \begin{corollary}[Irrationality after one stabilization for \(V_{14}\)]
 \label{cor:v14-one-step}
 \coverage{conditional_deduction}%
+\ReaderPlate{10}%
 \lean{genusEight_oneProjectiveLine_not_rational_of_residueContext}%
-For every smooth prime Fano threefold \(V\) of genus eight,
+For every smooth complex Fano threefold \(V\) of Picard rank one, index one
+and genus eight,
 \(V\times\PP^1\) is irrational.
 \end{corollary}
 
 \begin{proof}[Proof of Corollary~\ref{cor:v14-one-step}]
-Kuznetsov's flop gives a birational map between rank-two projective bundles
-\(\PP_V(U)\) and \(\PP_X(E^*)\) over \(V\) and its associated Pfaffian cubic
-threefold \(X\) \cite[Theorems~2.17--2.18]{KuznetsovV14}.  Each projective
+Kuznetsov's flop gives a birational map between the projectivizations
+\(\PP_V(U)\) and \(\PP_X(E^*)\) of the rank-two vector bundles \(U\) on \(V\) and
+\(E^*\) on its associated Pfaffian cubic threefold \(X\) \cite[Theorems~2.17--2.18]{KuznetsovV14}.  Each projective
 bundle is birational to the product of its base with \(\PP^1\).  Hence
 \(V\times\PP^1\) is birational to \(X\times\PP^1\), which is irrational by
 Theorem~\ref{thm:every-cubic}.
@@ -65,6 +69,7 @@ Theorem~\ref{thm:every-cubic}.
 \begin{corollary}[Separation in codimension at most three]
 \label{cor:voisin-separation}
 \coverage{fragment}%
+\ReaderPlate{1}%
 \lean{primitiveMinimalClassFamily_universalCH0_and_irrational_stabilization,%
  exists_universalCH0_cubic_with_irrational_stabilization}%
 \uses{thm:every-cubic}%
@@ -78,7 +83,8 @@ member \(X\), both \(X\) and \(X\times\PP^1\) are universally
 \begin{proof}[Proof of Corollary~\ref{cor:voisin-separation}]
 Voisin produces a nonempty countable union of subvarieties of codimension at
 most three in the moduli space of smooth cubic threefolds along which the
-primitive minimal class \(\Theta^4/4!\) is algebraic, hence along which
+primitive minimal class \(\Theta^4/4!\) of the intermediate Jacobian, with
+\(\Theta\) the class of its theta divisor, is algebraic, hence along which
 \(CH_0\) is universally trivial \cite[Theorem~4.5 and
 Lemma~4.6]{Voisin}.  The projective-bundle formula passes universal
 \(CH_0\)-triviality to the product, and
@@ -91,6 +97,7 @@ Theorem~\ref{thm:every-cubic} supplies its irrationality.
 \begin{corollary}[Fermat cubic]
 \label{cor:fermat-separation}
 \coverage{conditional_deduction}%
+\ReaderPlate{1}%
 \lean{fermatCubic_universalCH0_and_irrational_stabilization}%
 \uses{thm:every-cubic}%
 \imports{CT:separated-variable-criterion}%
@@ -115,6 +122,7 @@ Theorem~\ref{thm:every-cubic}.
 \begin{corollary}[Coprime-degree cubics]
 \label{cor:coprime-separation}
 \coverage{conditional_deduction}%
+\ReaderPlate{1}%
 \lean{coprimeUnirationalDegrees_universalCH0_and_irrational_stabilization}%
 \uses{thm:every-cubic}%
 \imports{YYZ:coprime-degree-family, YYZ:coprime-degrees-persist}%

@@ -136,7 +136,7 @@ def manuscript_proofs(labels: set[str]) -> dict[str, str]:
     return proofs
 
 
-ANNOTATIONS = ("coverage", "lean", "uses", "imports", "evidence", "proves")
+ANNOTATIONS = ("coverage", "lean", "uses", "imports", "evidence", "proves", "ReaderPlate")
 
 
 def statement_digest(body: str) -> str:

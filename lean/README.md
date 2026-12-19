@@ -127,9 +127,11 @@ why no current claim rests on it.  They formalize the pro-Laurent gauge tower,
 coefficientwise and flat base change of horizontal monodromy, ideal-filtration
 and adic quotient towers, existence and uniqueness of normalized flat gauges
 with their zero-curvature integrability identities, and the positive-filtration
-evaluation branch.  The manuscript reached its specialization and
-bulk-displacement steps through that route in an earlier draft and now assumes
-Hypotheses 5.7R and 5.7T at those points instead.
+evaluation branch.  They concern the argument of the companion *Framed Formal
+Monodromy of Cubic Threefolds* and do not establish its Hypotheses R and T, which
+it assumes in its conditional statements.  The proofs of *One-Stabilization
+Irrationality and Hodge Conservation for Fano Threefolds* use neither this
+machinery nor those hypotheses.
 
 The reviewer-facing terminals currently verify:
 

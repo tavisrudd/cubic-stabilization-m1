@@ -162,6 +162,10 @@ digraph manuscript {
   "IritaniBlowup:thm-5.18" -> "prop:numerical-blowup" [style=dotted];
   "IritaniBlowup:thm-5.18" -> "prop:qdm-operation-ledgers" [style=dotted];
   "IritaniHodge:equivariance" -> "lem:hodge-fixed-comparison" [style=dotted];
+  "IritaniHodge:equivariance" -> "lem:odd-selector" [style=dotted];
+  "IritaniHodge:equivariance" -> "prop:intrinsic-count-formulas" [style=dotted];
+  "IritaniHodge:equivariance" -> "prop:numerical-blowup" [style=dotted];
+  "IritaniHodge:equivariance" -> "prop:qdm-operation-ledgers" [style=dotted];
   "IritaniHodge:equivariance" -> "thm:hodge-conservation" [style=dotted];
   "IritaniKoto:thm-5.1" -> "prop:intrinsic-count-formulas" [style=dotted];
   "IritaniKoto:thm-5.1" -> "prop:qdm-operation-ledgers" [style=dotted];

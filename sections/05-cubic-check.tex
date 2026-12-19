@@ -1,4 +1,5 @@
-\section{An independent split-basis cubic calculation}
+\section{An independent split-basis cubic calculation}\label{sec:split-basis}
+\ReaderFocus{prop:cubic-block-data}
 The notation \(U_X,D_X\) is as in \eqref{eq:cubic-small-even-connection};
 put \(r=(3q)^{1/2}\).  This calculation splits the two nonzero eigenlines
 as well as the zero-primary block and checks the rational calculation
@@ -7,6 +8,7 @@ independently.
 \begin{proposition}[Small-even cubic block reduction]
 \label{prop:cubic-block-data}
 \coverage{fragment}%
+\ReaderPlate{3}%
 \lean{cubicSmallEven_blockReduction,%
   cubicZeroBlock_modifiedResidue_indicialPolynomial,%
   cubicSmallEven_normalizedGauge_exists_and_unique,%
@@ -16,7 +18,9 @@ independently.
 The characteristic and minimal polynomials of \(U_X\) are both
 \(T^2(T^2-108q)\).  After adjoining \(r\), its eigenvalues are
 \(6r,-6r,0,0\), and the zero generalized eigenspace is one rank-two Jordan
-block.  A normalized gauge regular in \(z\) gives
+block.  A normalized gauge regular in \(z\) gives, for the components of
+the transformed unknown
+\(\widetilde y=(\widetilde y_+,\widetilde y_-,\widetilde y_3,\widetilde y_4)\),
 \begin{equation}
  \begin{aligned}
  z^2\partial_z\widetilde y_+&=(6r+O(z^2))\widetilde y_+,\\
