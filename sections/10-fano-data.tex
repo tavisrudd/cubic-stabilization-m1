@@ -131,19 +131,17 @@ The remaining eight families are rational for every smooth complex member
 is a premise of the classification theorem.
 
 \subsection{Reproduction and formal boundary}
-The bundle \texttt{verification/fano-matrices/} contains the exact rational
-inputs and checks by symbolic projectors, rational elimination, period
-recursion and source comparison. Its README specifies
-commands, pinned source hashes, finite domains and trust limits. It accompanies
-the manuscript in the \href{https://github.com/tavisrudd/cubic-stabilization-m1}{paper repository}.
-The two implementations agree on all seventeen characteristic polynomials
-and cyclic frames and all nine rank-two residues, including four zero
-controls. Only the nine detected inputs above are needed here.
-The computations do not establish the cited Gromov--Witten formulas,
-classification, deformation invariance or geometric transport.
-The accompanying Lean artifact is a partial formalization of algebraic
-fragments and deductions with explicit geometric inputs. Its claim map
-records the geometric theorems without formal counterparts. A checked
-deduction does not verify its supplied geometric premises; those are proved
-in the manuscript or imported by citation. Thus the mathematical proof,
-exact computations and partial formalization have distinct roles.
+The matrix and reconstruction arithmetic behind
+Proposition~\ref{prop:fano-endpoints} is a trusted exact computation. It does
+not establish the cited Gromov--Witten formulas, classification, deformation
+invariance or geometric transport. The accompanying Lean artifact formalizes
+algebraic fragments and deductions that take geometric statements as explicit
+inputs; it does not verify those inputs, which are proved in the manuscript or
+imported by citation. The file \nolinkurl{verification/fano-matrices/README.md}
+in the \href{https://github.com/tavisrudd/cubic-stabilization-m1}{paper
+repository} describes the computation, and \texttt{make fano-check} replays
+it. Its files are listed in \nolinkurl{verification/fano-matrices/SHA256SUMS},
+whose SHA-256 is
+\begin{center}
+\small\texttt{0c5e8830bfce4214377c7c527d5c4244e9551972618ab5fa965fc8acfc5e13cf}.
+\end{center}

@@ -476,7 +476,7 @@ no existing terminal is promoted by their prose proofs.
 
 `make check` replays `verification/fano-matrices/finite_checks.py --check`,
 the independent Fraction implementation, and `reconstruction_check.py --check`,
-then checks SHA256SUMS. The
+then checks SHA256SUMS and that the paper prints its SHA-256. The
 source-normalization replay needs the two externally pinned source scripts;
 its exact command and finite scope are in the bundle README. Mathematical
 classification, GW identification, deformation and actual comparison maps

@@ -29,8 +29,11 @@ random seed. finite_checks.py uses SymPy projectors and reduced inverses;
 independent_checks.py uses only Python Fraction, elimination, explicit Jordan
 frames and Faddeev--LeVerrier characteristic polynomials. Both must report PASS.
 The latter checks all 17 characteristic polynomials, cyclicity and nine
-rank-two residues; the optional rank-three jet checks have no independent
+rank-two residues, four of them zero controls; the optional rank-three jet checks have no independent
 implementation here and are not premises of the two main theorems.
+
+From the paper root, `make fano-check` runs every command above except
+source_check.py, which needs the downloaded files.
 
 The two --check commands compare regenerated data without changing the JSON
 certificates. Omit --check to regenerate their adjacent certificates. SHA256SUMS pins the

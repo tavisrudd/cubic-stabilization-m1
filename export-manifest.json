@@ -1,5 +1,5 @@
 {
-  "content_sha256": "c0c6448deaeb3b109e1919f8aede8358e6890f0237ad91c10e73328d937b0394",
+  "content_sha256": "bf34aab3215eb25e3002251850a5368dae460e57b3d2056756c759f91de87b28",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -40,7 +40,7 @@
       "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
     },
     {
-      "bytes": 1603,
+      "bytes": 1709,
       "mode": "100644",
       "path": "Makefile",
       "rewrites": [
@@ -76,15 +76,15 @@
         }
       ],
       "role": "support",
-      "sha256": "de7ff6922587baab1d292f1c4667a44af4425d0f97a68b2e431cc2c7797b0b9a",
-      "source_blob": "4d6230722e00d8f285177b93481d9bdc393d98a5"
+      "sha256": "44f4090302cda68a75c9ce15ada7d13a4df63ab88fe8a9530bc76fb34e1a3506",
+      "source_blob": "fe422fccb879b19f12ecaa64fa2ad72ce7eae4e1"
     },
     {
       "bytes": 508,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "143cc66413555878b30353d40e8821b9f47c06fcf4ad94a5b7f3b3315531c770",
+      "sha256": "064eea5b8f2e9a6c400b15984c58fe69d0b398d694862a175a501e2bfa1cc733",
       "source_blob": null
     },
     {
@@ -358,13 +358,13 @@
       "source_blob": "9c425c26718995102f09f1f08b3c00621140748c"
     },
     {
-      "bytes": 255149,
+      "bytes": 257134,
       "mode": "100644",
       "path": "irrationality_after_one_stabilization.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "24123ed7fa909073b058cc254fd8ec66facd5c3b2b3fcb6d00bde82e094b231e",
-      "source_blob": "59e6a0e31436ba5f16eb5010e181311a30b88c3f"
+      "sha256": "d3c219c8a89d79aabe53dc027dacef5ac002e406045a8c87e38fff342c60e08e",
+      "source_blob": "93d6bf0dca9a9736a48fd5acaa427075bab0d450"
     },
     {
       "bytes": 8,
@@ -2779,13 +2779,13 @@
       "source_blob": "9eac748a027a9fe8c5f73bfb9a0c4c81cc0b8780"
     },
     {
-      "bytes": 7897,
+      "bytes": 7621,
       "mode": "100644",
       "path": "sections/10-fano-data.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "dac995c5981f4f8a8e8566c751976ba4751c72fc9ca4f8b79c12b4946d855db2",
-      "source_blob": "b99aeb7d398579e7ab5fd72daec103b9cece4175"
+      "sha256": "62756610faa8b194e0baeff9558404e2b466f348c2aeef9f52334ca26aa500de",
+      "source_blob": "7dfc588106977181ccdc65ddfa18ac817655ed9b"
     },
     {
       "bytes": 1893,
@@ -2797,13 +2797,13 @@
       "source_blob": "cec9b9abb809f4510bef134d3f4aa776f121fedf"
     },
     {
-      "bytes": 32724,
+      "bytes": 32762,
       "mode": "100644",
       "path": "verification/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "7bf180fc4600a011f38b88deed62a1e58b3ca1bb234ef0e3c0b30248c594f0a2",
-      "source_blob": "7e5a21b30ed200d8ebab1cf902423f124fb8114a"
+      "sha256": "de92c85efeee025b4382de6ee0a37be52922c328ab0e610381d9c67bf6935283",
+      "source_blob": "db45b3d793c4f6a96ace00a59ae38b73c2784e87"
     },
     {
       "bytes": 3378,
@@ -2950,13 +2950,13 @@
       "source_blob": "9177905bff8b1bb0c4e48b8fa76a216aa19ce24e"
     },
     {
-      "bytes": 4348,
+      "bytes": 4499,
       "mode": "100644",
       "path": "verification/fano-matrices/README.md",
       "rewrites": [],
       "role": "verification",
-      "sha256": "dd2c12093e6c0a8931b40583ef543487c6a4a445033afd59d70c874a61a2af34",
-      "source_blob": "1342b923c460cc2703c36fe9d9d587ec292a5e7e"
+      "sha256": "0a05765c0dfa9473026b957b93c2639ca817a2529884f950ea4175cfc0d401e8",
+      "source_blob": "23360ed9e4ed34dfa7056fb51678feafc7abeab9"
     },
     {
       "bytes": 1120,
@@ -2964,8 +2964,8 @@
       "path": "verification/fano-matrices/SHA256SUMS",
       "rewrites": [],
       "role": "verification",
-      "sha256": "e7ead3758e82fae2a7e9956eacedb748a83556d8b9bc9b9f78aff48efebcc40b",
-      "source_blob": "111cbbd641306387b6095a3818ac485f74675264"
+      "sha256": "0c5e8830bfce4214377c7c527d5c4244e9551972618ab5fa965fc8acfc5e13cf",
+      "source_blob": "f279dd95a541d1400f0c4f21330cd8fe267eebad"
     },
     {
       "bytes": 21028,
@@ -3009,8 +3009,8 @@
       "path": "verification/fano-matrices/manifest.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "b6c1d0067784feaf850294f06bf5e9493faa8236991bd61277dc68e74c6ad7bf",
-      "source_blob": "895eb792ac9fa32228440fd2b7d8cdf22a103a79"
+      "sha256": "ed4dc01056f11b6e456ccb25ab7e4e4d6885f99a772ca5b279b81cf2cce9bb89",
+      "source_blob": "8438ae319cd337697c5c5a27edabe03905661343"
     },
     {
       "bytes": 3905,

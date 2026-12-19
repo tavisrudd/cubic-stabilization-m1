@@ -45,3 +45,4 @@ fano-check:
 	$(PYTHON) verification/fano-matrices/independent_checks.py --check
 	$(PYTHON) verification/fano-matrices/reconstruction_check.py --check
 	sha256sum --quiet -c verification/fano-matrices/SHA256SUMS
+	grep -qF "$$(sha256sum verification/fano-matrices/SHA256SUMS | cut -d' ' -f1)" sections/10-fano-data.tex
