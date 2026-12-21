@@ -35,7 +35,7 @@ a{color:var(--blue)}
 <script src="figure.js"></script>
 <script>
 const doc='../',profile={};
-const element=(tag,label)=>{const el=document.createElement(tag);el.textContent=label;return el};
+const element=(tag,label,cls)=>{const el=document.createElement(tag);el.textContent=label;if(cls)el.className=cls;return el};
 createGuide(id=>document.getElementById(id),element).showStages();
 figureType(document.body);
 </script>
