@@ -1,5 +1,5 @@
 {
-  "content_sha256": "3f18e8a22460227827fe42a6bb7003b4153bb5c335c7e73497e3f1dcb2a386df",
+  "content_sha256": "6659d09bc13928a0ed2b95fe5cd8d530093cf1ce8ea197a84b8dc66ffd045045",
   "excluded_path_count": 5,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -80,11 +80,11 @@
       "source_blob": "fe422fccb879b19f12ecaa64fa2ad72ce7eae4e1"
     },
     {
-      "bytes": 508,
+      "bytes": 430,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "101138ec92f61e47a9d5299dcac1beade6f0f3d994181a99c129ad9960695e74",
+      "sha256": "a5265119ae53f636fcac7b70dbe5d53d0ae9a0ae2edd0d40cfbccd64c227b790",
       "source_blob": null
     },
     {
@@ -2743,6 +2743,15 @@
       "source_blob": "1c49facf34016be26316d2a7480b1c57f48857d5"
     },
     {
+      "bytes": 1367,
+      "mode": "100644",
+      "path": "overview.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "a2dee5c4c625971c6a8d3357e683bcb0397201d116f15ef36ffa4d10bd583c8b",
+      "source_blob": "06a3a195e588c510a186be35cbd77d776eea03d3"
+    },
+    {
       "bytes": 1755,
       "mode": "100644",
       "path": "reader-annotations.tex",
@@ -2750,6 +2759,15 @@
       "role": "manuscript-source",
       "sha256": "4f43baf6581ea30075e343a3bafb6328b751c1ca16d27b322fb1e81a150cabc6",
       "source_blob": "c796ff84e2b0987f81e6293b1f1af315dfecd30e"
+    },
+    {
+      "bytes": 3578,
+      "mode": "100644",
+      "path": "release-history.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "6f28c2364ed0bf26f80dc6da1dc69f729db0ebcf4eddec7ed15dd2286cd66b82",
+      "source_blob": "15125d8226736f3e5fa805d740acf18ea0ffb900"
     },
     {
       "bytes": 10489,

@@ -1,0 +1,179 @@
+{
+ "concept": "10.5281/zenodo.21909943",
+ "versions": [
+  {
+   "version": "v0.1.0",
+   "date": "2026-08-12",
+   "doi": "10.5281/zenodo.21909944"
+  },
+  {
+   "version": "v0.2.0",
+   "date": "2026-08-13",
+   "doi": "10.5281/zenodo.21921008"
+  },
+  {
+   "version": "v0.3.0",
+   "date": "2026-08-14",
+   "doi": "10.5281/zenodo.21925538"
+  },
+  {
+   "version": "v0.4.0",
+   "date": "2026-08-14",
+   "doi": "10.5281/zenodo.21939904"
+  },
+  {
+   "version": "v0.5.0",
+   "date": "2026-08-15",
+   "doi": "10.5281/zenodo.21941284"
+  },
+  {
+   "version": "v0.6.0",
+   "date": "2026-08-15",
+   "doi": "10.5281/zenodo.21944005"
+  },
+  {
+   "version": "v0.7.0",
+   "date": "2026-08-15",
+   "doi": "10.5281/zenodo.21954891"
+  },
+  {
+   "version": "v0.8.0",
+   "date": "2026-08-17",
+   "doi": "10.5281/zenodo.21974256"
+  },
+  {
+   "version": "v0.9.0",
+   "date": "2026-08-18",
+   "doi": "10.5281/zenodo.22001057"
+  },
+  {
+   "version": "v0.10.0",
+   "date": "2026-08-18",
+   "doi": "10.5281/zenodo.22001227"
+  },
+  {
+   "version": "v0.11.0",
+   "date": "2026-08-20",
+   "doi": "10.5281/zenodo.22020078"
+  },
+  {
+   "version": "v0.12.0",
+   "date": "2026-08-21",
+   "doi": "10.5281/zenodo.22036428"
+  },
+  {
+   "version": "v0.13.0",
+   "date": "2026-08-22",
+   "doi": "10.5281/zenodo.22052604"
+  },
+  {
+   "version": "v0.14.0",
+   "date": "2026-08-22",
+   "doi": "10.5281/zenodo.22054563"
+  },
+  {
+   "version": "v0.15.0",
+   "date": "2026-08-25",
+   "doi": "10.5281/zenodo.22088961"
+  },
+  {
+   "version": "v0.16.0",
+   "date": "2026-08-27",
+   "doi": "10.5281/zenodo.22132303"
+  },
+  {
+   "version": "v0.17.0",
+   "date": "2026-09-09",
+   "doi": "10.5281/zenodo.22667487"
+  },
+  {
+   "version": "v0.18.0",
+   "date": "2026-09-09",
+   "doi": "10.5281/zenodo.22667528"
+  },
+  {
+   "version": "v0.19.0",
+   "date": "2026-09-11",
+   "doi": "10.5281/zenodo.22701521"
+  },
+  {
+   "version": "v0.20.0",
+   "date": "2026-09-11",
+   "doi": "10.5281/zenodo.22702749"
+  },
+  {
+   "version": "v0.20.1",
+   "date": "2026-12-08",
+   "doi": "10.5281/zenodo.24984262"
+  },
+  {
+   "version": "v0.22.0",
+   "date": "2026-12-12",
+   "doi": "10.5281/zenodo.25137333"
+  },
+  {
+   "version": "v0.23.0",
+   "date": "2026-12-12",
+   "doi": "10.5281/zenodo.25137729"
+  },
+  {
+   "version": "v0.25.1",
+   "date": "2026-12-15",
+   "doi": "10.5281/zenodo.25256491"
+  },
+  {
+   "version": "v0.25.2",
+   "date": "2026-12-16",
+   "doi": "10.5281/zenodo.25307493"
+  },
+  {
+   "version": "v0.25.6",
+   "date": "2026-12-18",
+   "doi": "10.5281/zenodo.25364921"
+  },
+  {
+   "version": "v0.25.7",
+   "date": "2026-12-19",
+   "doi": "10.5281/zenodo.25429235"
+  },
+  {
+   "version": "v0.26.0",
+   "date": "2026-12-19",
+   "doi": "10.5281/zenodo.25430326"
+  },
+  {
+   "version": "v0.26.1",
+   "date": "2026-12-20",
+   "doi": "10.5281/zenodo.25442312"
+  }
+ ],
+ "priority": {
+  "claim": "The core formal proof was public on 25 August 2026.",
+  "detail": "See Theorem 1.1 and §2 of that deposit.",
+  "version": "v0.15.0",
+  "events": [
+   {
+    "version": "v0.8.0",
+    "what": "Rank-two residue discriminant"
+   },
+   {
+    "version": "v0.15.0",
+    "what": "Faithful base change in the cubic proof"
+   },
+   {
+    "version": "v0.20.0",
+    "what": "All seventeen families and rational H³"
+   },
+   {
+    "date": "2026-09-18",
+    "who": "Gong and Xu, arXiv v1",
+    "what": "An independent cubic proof",
+    "url": "https://arxiv.org/abs/2609.21642v1"
+   }
+  ],
+  "guide": {
+   "text": "Compare the two proofs in the guide",
+   "url": "https://tavisrudd.github.io/cubic-stabilization-m1/visual_proof/comparison/guide.pdf"
+  }
+ }
+}

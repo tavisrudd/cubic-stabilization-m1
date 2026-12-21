@@ -1,0 +1,24 @@
+{
+ "context": "Clemens and Griffiths proved in 1972 that a smooth complex cubic threefold \\(X\\) is irrational. Whether \\(X\\times\\PP^1\\) could still be rational remained open. This paper proves that it is irrational for every such \\(X\\).",
+ "figure": {
+  "title": "The idea of the proof",
+  "text": "The proof counts selected rank-two blocks of quantum multiplication. The count is two for \\(X\\times\\PP^1\\) and zero for \\(\\PP^4\\), and it is the same for birational fourfolds. Choose a variety to see its blocks."
+ },
+ "results": [
+  "thm:every-cubic",
+  "thm:fano-one-step-classification",
+  "thm:hodge-conservation"
+ ],
+ "priority": true,
+ "guides": [
+  {
+   "pdf": "visual_proof/guide.pdf",
+   "text": "Visual guide"
+  }
+ ],
+ "matters": [
+  "Irrational does not mean irrational forever. For some of these cubics \\(X\\times\\PP^2\\) [is rational](https://tavisrudd.github.io/math-papers-summary/paper/cubic-stabilization-irrationality/), so one extra variable fails where two succeed.",
+  "A known test for rationality can miss this. For the [Fermat cubic](result:cor:fermat-separation), \\(X\\times\\PP^1\\) passes the test of universal \\(CH_0\\)-triviality and is still irrational.",
+  "The same approach settles the question for [all seventeen families](result:thm:fano-one-step-classification) of smooth Fano threefolds of Picard rank one."
+ ]
+}
