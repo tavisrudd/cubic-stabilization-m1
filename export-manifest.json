@@ -1,5 +1,5 @@
 {
-  "content_sha256": "4684c305b5ba7b6f0ef75b3749bfcdb357de1f64b4ffc56ef0cede28b53026c9",
+  "content_sha256": "cee60afed7f9ebc8e9986086f1ee00efced40d9af38882684dfe4dab6e7abae7",
   "excluded_path_count": 5,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -78,7 +78,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "55c940c041685b6d9a0637848088111dd2c676620e7462348e7c8c3418c5f652",
+      "sha256": "4cea6a09f95ec20a8ddd134d79a779dcbf4f54b5883e879cc685eae6b0da738e",
       "source_blob": null
     },
     {
@@ -190,13 +190,13 @@
       "source_blob": "7c0153229a471ba7fdf9767dbfd6e58f9c69721c"
     },
     {
-      "bytes": 193318,
+      "bytes": 193338,
       "mode": "100644",
       "path": "companions/cubic-framed-monodromy/cubic_framed_monodromy.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "fc49fa4166af26d674459153d17b4fb060694900e998490b04ae2c2dc437c370",
-      "source_blob": "0e8dc5628896770e3929984ea115b73ec92d18ac"
+      "sha256": "59018ef6e9317d5b2cd4fac4c75815c272546ae768e4caca2ebbab66838fd82f",
+      "source_blob": "d7a58a1ea2ab2434f326208bf84c5d6105774b17"
     },
     {
       "bytes": 6109,
@@ -226,13 +226,13 @@
       "source_blob": "2d335397f01b9c9e458c681bf48e2dc4be2293e0"
     },
     {
-      "bytes": 82009,
+      "bytes": 82021,
       "mode": "100644",
       "path": "companions/cubic-framed-monodromy/sections/02-framed-monodromy.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "bf49df29c58efcf6489a1ecedce36af0872c2a57b0bab28f2991cc037382d46e",
-      "source_blob": "778f1e770c0c9ad6a7e390023b0787f15f8eef91"
+      "sha256": "18c430d4af23f4f797cb41b08784773484e2c8d90d5fdbc07905babc0e796c15",
+      "source_blob": "25aa3e25e8783e0ec4897541109df8e0e29d573e"
     },
     {
       "bytes": 470,
@@ -280,13 +280,13 @@
       "source_blob": "8da58e9f8bec3f3b646b64398925cc1fba422aca"
     },
     {
-      "bytes": 42836,
+      "bytes": 42863,
       "mode": "100644",
       "path": "companions/six-axis-cubic-pencil/sections/03-divisor-products.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "bf92121ed6f2dc7ee920cf8c65a4c65390e6653c9f3f08cdfae933cb1ec18dea",
-      "source_blob": "7d44a24494a3fb57fed125e17cc15cf308b147e3"
+      "sha256": "56da450b9c1ae6fbb2fc13640cad10d66af33ddc28e024869f2a7ed35d851cf7",
+      "source_blob": "490520a8db7f7144a5eced06679f2a04cfb532b1"
     },
     {
       "bytes": 1225,
@@ -298,13 +298,13 @@
       "source_blob": "182065d573d4ad602a2909389d8ea035135135a4"
     },
     {
-      "bytes": 202544,
+      "bytes": 202585,
       "mode": "100644",
       "path": "companions/six-axis-cubic-pencil/six_axis_cubic_pencil.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "051a5351bceb0e051da8e2e5ee2e45340d6220e06f78d371faeca64ea1d877e3",
-      "source_blob": "f610bd0ff33ec8c0b75f0228f5b17ab6cdfa4894"
+      "sha256": "18174a400a7fb8c5d712e1e011ac3ac56658ee7cb41b987f7cdb5cc78d340caa",
+      "source_blob": "65261c1cec33b79672c183853ed2b22bdd10f3cd"
     },
     {
       "bytes": 6828,
@@ -316,13 +316,13 @@
       "source_blob": "2721049ed9e7f967eec5c512c7b6e8dfa7b996b8"
     },
     {
-      "bytes": 11147,
+      "bytes": 11198,
       "mode": "100644",
       "path": "cubic_stabilization_m1.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "480564ef41c4911db9b6d161a286b6d0fa6d4032696c13cb0b1c903d37ea0528",
-      "source_blob": "1c34fcf2855703ce4fd4b35aec469878d3fbdac4"
+      "sha256": "ad4dfcae7ce2c718ec6a0502e2c7a9db471323899253e683363102710261f12a",
+      "source_blob": "0aad943c54e4f957e9f5e19ff24d4a86ee645cf9"
     },
     {
       "bytes": 2666,
@@ -388,13 +388,13 @@
       "source_blob": "52b3f9e7e87444405c9e8c2b913903e1967f8ba1"
     },
     {
-      "bytes": 274625,
+      "bytes": 274778,
       "mode": "100644",
       "path": "irrationality_after_one_stabilization.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "be8852228db93bb4efdec7f4b606e4e1bfc310a8ab9cabb82cc784a8ca894e44",
-      "source_blob": "62f6fdf8539acc2b1c0012abc772260071f2bd42"
+      "sha256": "38476963587b3e345c4a5337e9c49cdc7f9dd9501756233cdd2591f482a89a61",
+      "source_blob": "5f4216c23dd6b0485ada0454d4516f4444b1ddec"
     },
     {
       "bytes": 8,
@@ -2737,22 +2737,22 @@
       "source_blob": "c796ff84e2b0987f81e6293b1f1af315dfecd30e"
     },
     {
-      "bytes": 3806,
+      "bytes": 3901,
       "mode": "100644",
       "path": "release-history.json",
       "rewrites": [],
       "role": "verification",
-      "sha256": "fcab8ef4ff15a71dd88ad8315564cec36d6a3697d34e70a5f28292521732f66a",
-      "source_blob": "26e79561eed0f9d9502e39e8448a2386877d8763"
+      "sha256": "7a4eb14d83c08f37041c50f34096e329cabf7cfc42c3f900b6fe1000b67b6e72",
+      "source_blob": "d179865f3098b4599c53c234bd4adb38edc2934a"
     },
     {
-      "bytes": 10489,
+      "bytes": 10501,
       "mode": "100644",
       "path": "sections/01-introduction.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "7ebf2008d0424560b2c50e11f9b66741c7a703b639a15ffa08837ee05d9b5351",
-      "source_blob": "d484adf79528f8e2bec73e3cca050453778164c7"
+      "sha256": "8281af206f2d43594fe60d1197ec1fd5611277836be6ff74fd7bf445709c85e1",
+      "source_blob": "695798aae87c5876340fb8309cb8b7bf6bfab433"
     },
     {
       "bytes": 18198,
@@ -2773,22 +2773,22 @@
       "source_blob": "2638e3b5698213c207fb46eb0e4248bef33e4841"
     },
     {
-      "bytes": 18068,
+      "bytes": 18080,
       "mode": "100644",
       "path": "sections/03-blowup-centers.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "4b54d55d5be588fc129f0e859ef2cfff732d16691d7eaaae003838f9d8caed26",
-      "source_blob": "c1c3e145c82b0b7fdcdee520a6d3c52335934375"
+      "sha256": "fe35362a5b475ecc5998d90153da580c2dd7bf481e7813d1c983d869946873ea",
+      "source_blob": "2af92fd27742e1265006e637f3b71640220b9a45"
     },
     {
-      "bytes": 7921,
+      "bytes": 7948,
       "mode": "100644",
       "path": "sections/04-cubic-proof.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "1ec73e648b4875236dd8ff03d79c98d2f93cf67f177b04567ccd8f3164eaf0c4",
-      "source_blob": "7eb4ebe890cd673d652553202c130518a2a9bf42"
+      "sha256": "6b4b7c00b3e7e69ccb30fab32d9f691a963b1cf06c4721c126724e4051844b76",
+      "source_blob": "d19d612964895d60517aa85fa6c5ebff2adc5379"
     },
     {
       "bytes": 13552,
