@@ -1,21 +1,21 @@
 {
- "context": "Clemens and Griffiths proved in 1972 that a smooth complex cubic threefold \\(X\\) is irrational. Whether \\(X\\times\\PP^1\\) could still be rational remained open. This paper proves that it is irrational for every such \\(X\\).",
+ "context": "[Clemens and Griffiths](source:cg) proved in 1972 that a smooth complex cubic threefold \\(X\\) is irrational, that is, not birational to projective space. Is \\(X\\times\\PP^1\\) irrational too? Their argument reads the third cohomology of \\(X\\). It does not apply directly to the product, because a birational map between fourfolds can blow up a surface, and a surface can bring in cohomology of the same kind. This paper proves that \\(X\\times\\PP^1\\) is irrational for every such \\(X\\). It also settles the question for the other families of smooth complex [Fano threefolds](term:fano) of Picard rank one, and shows how much the product remembers of the threefold.",
  "figure": {
   "title": "The idea of the proof",
-  "text": "The proof counts selected rank-two blocks of quantum multiplication. The product with \\(\\PP^1\\) doubles the count of \\(X\\), which gives two. Projective space \\(\\PP^4\\) has none. The count is the same for birational fourfolds, so \\(X\\times\\PP^1\\) cannot be rational. Choose a variety to see its blocks."
+  "text": "The proof counts certain [blocks](term:block) of dimension two. The product with \\(\\PP^1\\) has two of them, twice as many as \\(X\\). Projective space \\(\\PP^4\\) has none. Birational fourfolds have the same count, so \\(X\\times\\PP^1\\) cannot be rational. Choose a variety to see its blocks."
  },
  "results": [
   [
    "thm:every-cubic",
-   "Every smooth complex cubic threefold."
+   "The product with \\(\\PP^1\\) is irrational for every smooth complex cubic threefold, not only for a general one."
   ],
   [
    "thm:fano-one-step-classification",
-   "All seventeen families of smooth Fano threefolds of Picard rank one."
+   "In all seventeen families the product with \\(\\PP^1\\) is rational exactly when the threefold is. Eight families are rational and nine are not."
   ],
   [
    "thm:hodge-conservation",
-   "The nine irrational families."
+   "In the nine irrational families, threefolds with birational products have isomorphic rational Hodge structures on \\(H^3\\). Integral lattices and polarizations are not compared."
   ]
  ],
  "priority": true,
@@ -27,7 +27,41 @@
  ],
  "matters": [
   "Irrational does not mean irrational forever. For some of these cubics \\(X\\times\\PP^2\\) [is rational](https://tavisrudd.github.io/math-papers-summary/paper/cubic-stabilization-irrationality/), so one extra variable fails where two succeed.",
-  "A known test for rationality can miss this. For the [Fermat cubic](result:cor:fermat-separation), \\(X\\times\\PP^1\\) passes the test of universal \\(CH_0\\)-triviality and is still irrational.",
-  "The same approach settles the question for [all seventeen families](result:thm:fano-one-step-classification) of smooth Fano threefolds of Picard rank one."
- ]
+  "A standard obstruction can miss this. If a smooth projective variety is rational, then over every larger field two zero-cycles of the same degree are rationally equivalent. The product of the [Fermat cubic](result:cor:fermat-separation) with \\(\\PP^1\\) passes this test and is still irrational.",
+  "Adding a variable need not lose the threefold. A very general cubic or quartic threefold [can be recovered](result:cor:generic-cancellation) from its product with \\(\\PP^1\\), among smooth hypersurfaces of the same degree. [Voisin](source:voisin) proves this for products with projective spaces of every dimension."
+ ],
+ "sources": {
+  "cg": {
+   "url": "https://doi.org/10.2307/1970801",
+   "title": "The Intermediate Jacobian of the Cubic Threefold",
+   "citation": "C. H. Clemens and P. A. Griffiths, Annals of Mathematics 95 (1972), 281–356",
+   "text": "The intermediate Jacobian, a complex torus built from the third cohomology, shows that no smooth complex cubic threefold is rational."
+  },
+  "voisin": {
+   "url": "https://arxiv.org/abs/2611.14417",
+   "title": "On the stable birational type of Fano threefolds",
+   "citation": "C. Voisin, arXiv:2611.14417 (2026)",
+   "text": "A smooth cubic threefold that is stably birational to a very general cubic threefold is isomorphic to it. The same holds for quartic threefolds."
+  }
+ },
+ "terms": {
+  "fano": {
+   "title": "Fano threefolds of Picard rank one",
+   "text": "A smooth projective threefold is Fano when its anticanonical class is ample. Picard rank one means that its divisor classes are the multiples of a single class. Over the complex numbers these threefolds form seventeen families. Projective space, the smooth quadric and the cubic threefolds are three of them.",
+   "pictures": [],
+   "more": {
+    "text": "Fano varieties on Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fano_variety"
+   }
+  },
+  "block": {
+   "title": "Blocks of quantum multiplication",
+   "text": "Quantum multiplication changes the product on cohomology by terms that count rational curves. Multiplication by one class, the Euler field, splits the even cohomology into generalized eigenspaces, the blocks. The first count of the paper takes a block of dimension two when two conditions hold. After its eigenvalue is subtracted, the operator is not zero but its square is. And the two exponents of the block do not differ by an integer.",
+   "pictures": [],
+   "more": {
+    "text": "Section 2 of the paper",
+    "url": "https://tavisrudd.github.io/cubic-stabilization-m1/irrationality_after_one_stabilization.pdf#page=4"
+   }
+  }
+ }
 }

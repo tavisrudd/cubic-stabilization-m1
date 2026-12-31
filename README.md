@@ -345,14 +345,15 @@ This paper was released and circulated in August 2026. The [25 August version](h
 ## AI assistance
 
 This project was developed with extensive assistance from OpenAI Codex and
-Anthropic Claude. Under the author's direction, the systems assisted with proof
-exploration, literature research, symbolic and finite computation, code and
-formal-proof development, verification, and manuscript drafting and revision.
-The author checked the resulting arguments, computations, code, and cited
-sources, reviewed and edited all AI-assisted material, and assumes
-responsibility for all content.
+Anthropic Claude. Under the author's direction, the systems assisted with
+proof exploration, literature research, exact computation, verification,
+and manuscript drafting and revision. The author checked the resulting
+arguments, computations, code, and cited sources, reviewed and edited all
+AI-assisted material, and assumes responsibility for all content.
 
 ## Citation and license
+
+Tavis Rudd, *One-Stabilization Irrationality and Hodge Conservation for Fano Threefolds*, December 2026, DOI [10.5281/zenodo.21909943](https://doi.org/10.5281/zenodo.21909943).
 
 The archival DOI is
 [`10.5281/zenodo.21909943`](https://doi.org/10.5281/zenodo.21909943).

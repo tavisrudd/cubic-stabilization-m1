@@ -1,8 +1,8 @@
 export SOURCE_DATE_EPOCH = 1767225600
 export FORCE_SOURCE_DATE = 1
 
-MANUSCRIPT_ENV := $(if $(wildcard ../../flake.nix),../..,../../..)
-TEXSHELL ?= nix develop $(MANUSCRIPT_ENV)\#manuscript --command
+# toolchain/ holds only the flake files, so Nix does not copy the paper into its store.
+TEXSHELL ?= nix develop 'path:../../toolchain\#manuscript' --command
 LATEXMK ?= $(TEXSHELL) latexmk
 LATEXMK_FLAGS ?= -xelatex -interaction=nonstopmode -halt-on-error
 PYTHON ?= nix shell nixpkgs\#python3 -c python3

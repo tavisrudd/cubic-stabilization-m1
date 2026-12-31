@@ -3,13 +3,18 @@
   "sources": {
     "AKMW:weak-factorization": {
       "citation": "AKMW",
-      "pinpoint": "Theorem 0.3.1",
-      "used": "Weak factorization of a birational map of smooth projective varieties into blowups and blowdowns along smooth centers disjoint from the common isomorphism locus.",
+      "pinpoint": "Theorem 0.3.1, especially items 3 and 5, with Remark 1 after it",
+      "used": "Weak factorization of a birational map of smooth projective varieties into blowups and blowdowns along smooth centers disjoint from an open set on which the map is an isomorphism, with all intermediate varieties projective.",
       "conventions": [
         {
           "aspect": "category",
-          "requirement": "The factorization is taken in characteristic zero and in the projective category.",
-          "matched": "All endpoints and centers in the marker theorem are smooth projective complex varieties."
+          "requirement": "The theorem is for birational maps of complete nonsingular algebraic spaces over a field of characteristic zero, and for bimeromorphic maps of compact complex manifolds. By item 5 there is an index i_0 such that V_i is projective over X_1 for i at most i_0 and over X_2 for i at least i_0.",
+          "matched": "The two ends are smooth projective complex varieties. By item 5 all intermediate varieties are then projective, and so are the smooth centers, as closed subvarieties."
+        },
+        {
+          "aspect": "centers",
+          "requirement": "The centers are smooth. By Remark 1 they need not be irreducible, because the factorization is functorial.",
+          "matched": "The manuscript treats a disconnected center component by component. The blowup of a divisor is an isomorphism, so only centers of codimension at least two count."
         }
       ]
     },
@@ -47,9 +52,14 @@
     },
     "BeauvilleSurfaces:minimal-surface-classification": {
       "citation": "BeauvilleSurfaces",
-      "pinpoint": "Chapter VI",
+      "pinpoint": "Corollary VI.18, with Theorems III.10 and V.10 (numbers checked in the first edition, Ast\u00e9risque 54, 1978)",
       "used": "The classification step that a minimal smooth projective surface has nef canonical class or is the projective plane or geometrically ruled over a curve.",
       "conventions": [
+        {
+          "aspect": "ruled and geometrically ruled",
+          "requirement": "Ruled means birational to C x P^1 for a smooth curve C. Geometrically ruled means smooth over C with fibers P^1. Corollary VI.18 says that a surface is ruled exactly when it has a non-exceptional curve C with K.C < 0.",
+          "matched": "On a minimal surface whose canonical class is not nef there is a curve with K.C < 0, and it is not exceptional, so the surface is ruled. Theorem III.10, for an irrational base, and Theorem V.10, for rational surfaces, then give P_C(E), P^2 or F_n with n different from 1."
+        },
         {
           "aspect": "minimality",
           "requirement": "Minimality is in the smooth complex projective surface category.",
@@ -148,13 +158,18 @@
     },
     "PutSinger:ch-3": {
       "citation": "PutSinger",
-      "pinpoint": "Chapter 3",
+      "pinpoint": "Chapter 3: Lemma 3.11, Proposition 3.12, Proposition 3.30 and Remarks 3.37(1) (numbers checked in the authors' version of July 2002)",
       "used": "The regular-singular classification identifying the formal exponent classes of the canonically modified rank-two block with the eigenvalues of its residue modulo the integers.",
       "conventions": [
         {
           "aspect": "normalization",
-          "requirement": "Exponents are classified modulo the integers.",
-          "matched": "Only the difference of the two exponents of the modified rank-two module is used, and it is read modulo that ambiguity."
+          "requirement": "The equation is z dY/dz = AY with A regular at z = 0. Lemma 3.11 changes eigenvalues of the residue by integers until distinct ones do not differ by an integer, and Proposition 3.12 then makes A constant. By Proposition 3.30 the module determines its formal monodromy, hence the eigenvalues modulo the integers. The chapter does not use the word exponent.",
+          "matched": "The modified connection has this form with residue R. Only the difference of its two eigenvalues is used, and the exponent classes are read modulo the integers."
+        },
+        {
+          "aspect": "ground field",
+          "requirement": "The first two sections take the complex numbers as field of constants. Remarks 3.37(1) extends the classification to every algebraically closed field k of characteristic zero, with z^a for a in k and classes in k/Z.",
+          "matched": "The generic coefficient field of the manuscript is algebraically closed of characteristic zero after scalar extension, and the integers are embedded in it."
         }
       ]
     },
@@ -177,73 +192,83 @@
     },
     "Batyrev:fano-toric-presentation": {
       "citation": "Batyrev",
-      "pinpoint": "Section 5, the quantum cohomology ring of a smooth Fano toric manifold as its quantum Stanley--Reisner ring",
+      "pinpoint": "Definition 5.1 and Theorem 5.3, with Example 6.4 for the Hirzebruch surface of index one",
       "used": "The presentation of the small quantum cohomology of the Hirzebruch surface of index one by the two toric quantum Stanley--Reisner relations of its primitive collections.",
       "conventions": [
         {
           "aspect": "hypothesis",
-          "requirement": "The presentation is asserted for a smooth toric manifold with ample anticanonical class; it is not asserted for a general smooth projective toric variety, where the ring of the primitive relations can even have the wrong rank.",
+          "requirement": "Definition 5.1 attaches this ring to every smooth compact toric manifold, and for a projective one Theorem 5.3 gives the relations of the primitive collections. The section states no Fano hypothesis. That the ring is the small quantum cohomology ring is taken from Givental's theorem, for a Fano toric manifold. Outside the Fano case the two rings can differ.",
           "matched": "It is applied only to the Hirzebruch surface of index one, which is Fano, and the same two relations are read off directly from the genus-zero invariants of that surface, so the import corroborates a computation rather than carrying it.  The quadric surface is not covered by this import; it is handled by the Gromov--Witten product formula.  Every larger index is reduced to those two by deformation, not by the toric presentation."
         },
         {
           "aspect": "normalization",
-          "requirement": "The Novikov variable attached to a primitive relation is the curve class whose pairings with the toric divisors are the coefficients of that relation.",
-          "matched": "The two primitive collections of the Hirzebruch surface of index one give the fibre class and the negative-section class with exactly those pairings, and the relations are stated in those two variables."
+          "requirement": "The source writes no Novikov variable. The coefficient of a primitive relation is an exponential of a class phi in the second cohomology. In Example 6.4 the relations are x_1(x_1+x_2) = exp(-phi_2) and x_2^2 = exp(-phi_1) x_1, where x_1 and x_2 are the classes of the (-1)-curve and the fibre, and phi_1 and phi_2 are the degrees of phi on them.",
+          "matched": "The manuscript writes S_0 for x_1 and F for x_2, and replaces exp(-phi_2) by Q^f and exp(-phi_1) by Q^{s_0}. The two relations are then the displayed ones."
         }
       ]
     },
     "Givental:toric-mirror-theorem": {
       "citation": "Givental",
-      "pinpoint": "Theorem 0.1, the mirror theorem for toric complete intersections",
-      "used": "That the quantum Stanley--Reisner presentation of a smooth Fano toric manifold is a theorem rather than a conjecture. As with the Batyrev entry, the import corroborates a computation the manuscript also performs directly from the genus-zero invariants, rather than carrying it.",
+      "pinpoint": "Theorem 0.1, item (a) of the example on toric manifolds that follows it, and Corollary 0.4",
+      "used": "That the quantum Stanley--Reisner relations hold in the small quantum cohomology of a smooth Fano toric manifold, as a theorem rather than a conjecture. As with the Batyrev entry, the import corroborates a computation the manuscript also performs directly from the genus-zero invariants, rather than carrying it.",
       "conventions": [
         {
           "aspect": "hypothesis",
-          "requirement": "The mirror theorem identifies the small J-function with the hypergeometric series without a mirror transformation only when the anticanonical class is nef and the degree-two part of the map is trivial; outside that range a mirror map intervenes.",
+          "requirement": "Theorem 0.1 needs a nef anticanonical class and gives equality of the functions I and J up to a change of variables. For a toric manifold with positive anticanonical class, item (a) gives I = J with no change. In the semipositive case, item (b), a change of variables can be needed.",
           "matched": "It is used only for the Hirzebruch surface of index one, whose anticanonical class is ample; the surfaces of higher index are reached by deformation invariance of genus-zero invariants, which does not invoke the mirror theorem."
         },
         {
           "aspect": "coefficients",
-          "requirement": "The identification is over the Novikov ring of the target, with the Novikov variable of each curve class of positive degree.",
-          "matched": "The presentation is read over the Novikov ring of the surface and specialized only afterwards, along a strictly Novikov-admissible map."
+          "requirement": "I and J are formal series in the monomials q^d, for d in the semigroup of classes of compact holomorphic curves, with q_i = exp(t_i). The relations carry the monomial q^d as coefficient. Corollary 0.4 gives them for the classes d whose degrees D_j(d) on all toric divisors are nonnegative.",
+          "matched": "The manuscript writes Q^d for q^d. On the Hirzebruch surface of index one the classes f and s_0+f have nonnegative degrees and give S_0(S_0+F) = Q^f and F^2(S_0+F) = Q^{s_0+f}. Multiplying the second by S_0 and cancelling Q^f, which is not a zero divisor, gives F^2 = Q^{s_0}S_0. The presentation is read over the Novikov ring of the surface and specialized only afterwards, along a strictly Novikov-admissible map."
         }
       ]
     },
     "McDuffSalamon:deformation-invariance": {
       "citation": "McDuffSalamon",
-      "pinpoint": "Chapter 7, invariance of the genus-zero Gromov--Witten invariants under deformation of the symplectic form",
-      "used": "That the genus-zero Gromov--Witten invariants of the Hirzebruch surfaces F_a and F_{a mod 2} agree under the parallel transport of the curve-class lattice along a smooth projective family joining them.",
+      "pinpoint": "Chapter 7 of the second edition (2012), which was not available for checking. The statement was read in the authors' first version, J-holomorphic Curves and Quantum Cohomology (text of May 1995), Section 7.2, p. 96, after Proposition 7.2.2, with hypotheses (H1) and (H2) on p. 93 and Remark 5.1.4 on p. 61",
+      "used": "That the genus-zero three-point Gromov--Witten invariants of the Hirzebruch surfaces F_a and F_{a mod 2}, in the classes with first Chern number 1 or 2, agree under the parallel transport of the curve-class lattice along a smooth projective family joining them.",
       "conventions": [
         {
           "aspect": "framing",
-          "requirement": "Invariance is invariance of the invariants as functions on the lattice of curve classes carried along by parallel transport, not of the invariants indexed by a fixed geometric description of a class.",
-          "matched": "The transport is computed explicitly: it fixes the fibre class, and pairing with the fibre class together with the self-intersection determines it on the section class, sending it to the negative-section class of the other surface minus the shift times the fibre."
+          "requirement": "The first version fixes the manifold M and a class A in H_2(M,Z), and varies the symplectic form in a smooth one-parameter family. The cohomology class of the form may change. For three marked points its invariant Phi_A is the one that enters the quantum product (formula (8.2), p. 110).",
+          "matched": "A smooth trivialization of the family over the segment from 0 to 1 gives such a family of forms on one manifold, and identifies the curve-class lattices by parallel transport. The transport is computed explicitly: it fixes the fibre class, and pairing with the fibre class together with the self-intersection determines it on the section class, sending it to the negative-section class of the other surface minus the shift times the fibre."
         },
         {
           "aspect": "domain",
-          "requirement": "The two fibres must lie in one connected family of symplectic manifolds.",
-          "matched": "The family is the projectivization of the extensions with class a multiple of one fixed extension class over the affine line, chosen so that the nonzero fibres are the split bundle of the target surface; it is a smooth projective family with a relatively ample class, its zero fibre is F_a, and every nonzero fibre is F_{a mod 2}."
+          "requirement": "The two symplectic manifolds must be joined by a deformation through weakly monotone symplectic forms.",
+          "matched": "The family is the projectivization of the extensions with class a multiple of one fixed extension class over the affine line, chosen so that the nonzero fibres are the split bundle of the target surface; it is a smooth projective family with a relatively ample class, its zero fibre is F_a, and every nonzero fibre is F_{a mod 2}. A smooth projective family carries a smooth family of Kaehler forms."
         },
         {
           "aspect": "hypothesis",
-          "requirement": "The genus-zero invariants are constructed there for semipositive symplectic manifolds, and the family must be symplectic rather than merely algebraic.",
-          "matched": "A smooth projective family carries a smooth family of Kaehler forms, and every symplectic four-manifold is semipositive, so both conditions hold for a family of surfaces."
+          "requirement": "The manifold must be weakly monotone. By Remark 5.1.4 this always holds in real dimension at most six.",
+          "matched": "The surfaces have real dimension four."
+        },
+        {
+          "aspect": "curve class",
+          "requirement": "By (H1) the class A must not be a nontrivial multiple of a class B with c_1(B) = 0.",
+          "matched": "Deformation invariance is needed only for classes with first Chern number 1 or 2, and a multiple of such a class B has first Chern number zero. The other nonzero classes contribute nothing to a product of two divisor classes, by the dimension count and the fundamental-class axiom."
         }
       ]
     },
     "BehrendProduct:small-product-formula": {
       "citation": "BehrendProduct",
-      "pinpoint": "The product formula for genus-zero Gromov--Witten invariants of a product of smooth projective varieties",
-      "used": "That the small quantum differential module of a product of two projective lines is the tensor product of the modules of the factors over the Novikov ring of the product.",
+      "pinpoint": "arXiv:alg-geom/9710014v1, formula (1) of the Introduction, the cohomological form of Theorem 9",
+      "used": "The genus-zero three-point invariants of a product are products of those of its factors. The manuscript deduces that the small quantum differential module of a product of two projective lines, and of a product with one projective line, is the tensor product of the modules of the factors.",
       "conventions": [
         {
           "aspect": "coefficients",
-          "requirement": "The Novikov ring of the product is the tensor product of the Novikov rings of the factors, and the curve classes of the product are the pairs of curve classes of the factors.",
-          "matched": "The specialization is applied entrywise to a connection matrix with entries in that tensor product, so it restricts to each factor and the identification commutes with it."
+          "requirement": "The curve class of the product enters by its pushforwards to the two factors. The source writes no Novikov variable.",
+          "matched": "For a product of two projective lines the curve classes are the pairs of curve classes of the factors, so the Novikov ring is the tensor product of the two Novikov rings. The specialization is applied entrywise to a connection matrix with entries in that ring, so it restricts to each factor and the identification commutes with it."
+        },
+        {
+          "aspect": "sign",
+          "requirement": "Formula (1) carries the sign (-1)^s, where s is the sum of deg(gamma_i)deg(epsilon_j) over i>j.",
+          "matched": "One factor is always a projective line, whose classes all have even degree, so the sign is +1."
         },
         {
           "aspect": "framing",
-          "requirement": "The formula is an identity of quantum products; the passage to formal decompositions of the associated connections is a separate step.",
+          "requirement": "The formula is an identity of Gromov--Witten invariants, and the identity of quantum products follows from it. The passage to formal decompositions of the associated connections is a separate step.",
           "matched": "The manuscript uses the product formula only for the quantum products.  Compatibility of the Levelt--Turrittin decomposition with tensor products is invoked separately, in the same form as in the proof of the product-with-projective-space formula, and is stated as the premise consumed by the formal statement."
         }
       ]
@@ -289,18 +314,23 @@
     },
     "YYZ:coprime-degree-family": {
       "citation": "YYZ",
-      "pinpoint": "Theorem 1.1 and Theorem 3.3",
-      "used": "There is a two-dimensional family of smooth cubic threefolds admitting unirational parametrizations of coprime degrees; the members of the displayed normal form admit one of degree three, and every smooth cubic hypersurface admits one of degree two.",
+      "pinpoint": "Theorem 1.1 and Theorem 3.3 with Remark 3.4; Section 1 for the parametrization of degree two and for universal CH0-triviality",
+      "used": "There is a two-dimensional family of smooth cubic threefolds admitting unirational parametrizations of coprime degrees; the smooth members of the displayed normal form (3.3) admit one of degree three, and every smooth cubic hypersurface of dimension at least three admits one of degree two. A variety with unirational parametrizations of coprime degrees has a decomposition of the diagonal and is universally CH0-trivial.",
       "conventions": [
         {
           "aspect": "hypothesis",
-          "requirement": "The degree-three parametrization is constructed for the members of the displayed normal form, not for an arbitrary smooth cubic threefold.",
+          "requirement": "The degree-three parametrization is constructed for the smooth cubic threefolds of the form (3.3), with t_1 to t_5 nonzero, not for an arbitrary smooth cubic threefold.",
           "matched": "The formal statement takes the two parametrization degrees as premises about one supplied cubic threefold and derives nothing about any other member of the moduli space."
         },
         {
           "aspect": "normalization",
           "requirement": "Degree of a unirational parametrization means the degree of a dominant rational map from projective space of the same dimension.",
           "matched": "The formal statement treats the parametrization predicate as opaque and uses only that the two supplied degrees are two and three."
+        },
+        {
+          "aspect": "secondary statements",
+          "requirement": "Section 1 recalls the parametrization of degree two from Clemens and Griffiths, Appendix B, and the passage from coprime degrees to universal CH0-triviality from Auel, Colliot-Thelene and Parimala. The source proves neither.",
+          "matched": "The manuscript applies the second statement to the product with the projective line, which is smooth and projective."
         }
       ]
     },
@@ -311,8 +341,8 @@
       "conventions": [
         {
           "aspect": "framing",
-          "requirement": "The corollary is stated as coprimality of some pair of degrees on the product, rather than as persistence of each individual degree.",
-          "matched": "The manuscript reads it as keeping the degrees two and three, which is how the corollary is obtained, and the formal premise is that same per-degree persistence; coprimality of two and three is then proved rather than assumed."
+          "requirement": "The corollary states only that the product admits parametrizations of coprime degrees. It names no degrees, and the source prints no proof.",
+          "matched": "The manuscript says that the degrees two and three are kept. This holds because the product of a map of degree d with the identity of projective m-space has degree d, and its source is birational to a projective space. The formal premise is that same per-degree persistence; coprimality of two and three is then proved rather than assumed."
         },
         {
           "aspect": "domain",
@@ -323,23 +353,28 @@
     },
     "ShephardTodd:rank-five-degrees": {
       "citation": "ShephardTodd",
-      "pinpoint": "Sections 3-8 and the table of degrees; the infinite family G(m,p,n), the exceptional group G_33, and their invariant degrees",
+      "pinpoint": "Table VII, p. 301 (nos. 1, 2 and 33), with Section 2 for the groups G(m,p,n), Section 3 for the primitive groups, and Theorem 5.1 for the invariants and the number of reflections",
       "used": "The irreducible finite complex reflection groups of rank five are G(1,1,6), the groups G(m,p,5) with m at least two and p dividing m, and G_33, and their invariant rings are polynomial with degrees 2,3,4,5,6, then m,2m,3m,4m,5m/p, and 4,6,10,12,18 respectively; the number of reflections of such a group is the sum of the degrees each less one.",
       "conventions": [
         {
           "aspect": "framing",
-          "requirement": "The classification is of finite groups generated by pseudo-reflections in GL(V) together with their reflection representation, up to conjugacy, and rank means the codimension of the fixed subspace.",
-          "matched": "The group used here is generated by order-two reflections of GL_5(C), is shown to act irreducibly on C^5 and therefore to have no nonzero fixed vector, so its rank is five and its reflection representation is the given one."
+          "requirement": "The source classifies finite groups generated by unitary reflections in n variables. Its Introduction notes that every finite linear group is unitary after a change of variables. A reflection has finite period and all characteristic roots but one equal to one.",
+          "matched": "The group used here is generated by order-two reflections of GL_5(C) and is shown to act irreducibly on C^5, so it is an irreducible group of the list with n = 5, up to conjugacy."
+        },
+        {
+          "aspect": "notation",
+          "requirement": "Table VII lists the symmetric group on n+1 letters as no. 1, with degrees 2 to n+1, and G(m,p,n) as no. 2, with m = pq, m > 1 and degrees m, 2m, ..., (n-1)m, qn. Section 2 excludes m = 1 because G(1,1,n) is reducible in n variables.",
+          "matched": "The manuscript writes G(1,1,6) for no. 1 with n = 5, acting on the sum-zero subspace of C^6, and 5m/p for qn. G_33 is no. 33. No other entry of the table has n = 5."
         },
         {
           "aspect": "domain",
-          "requirement": "The classification is over the complex numbers and covers only irreducible groups; a reducible reflection group is a product of irreducible ones acting on complementary subspaces plus a fixed space.",
+          "requirement": "The list is over the complex numbers and covers only irreducible groups; a reducible one is the direct product of its irreducible components.",
           "matched": "Irreducibility is established before the classification is invoked, from the irreducible action of the automorphism group that normalizes the reflection group."
         },
         {
           "aspect": "normalization",
-          "requirement": "The degrees are those of a homogeneous generating set of the invariant ring, which is polynomial by Chevalley-Shephard-Todd; a degree occurring once means the space of invariants in that degree is one-dimensional when no smaller degrees multiply into it.",
-          "matched": "Only degree three is used, and in both surviving groups the smallest degree is at least two, so a degree-three invariant is a scalar multiple of the single generator of degree three."
+          "requirement": "Theorem 5.1: the invariants are the polynomials in n algebraically independent forms, whose degrees are determined by the group. The source calls the degrees less one the exponents, and their sum is the number of reflections. A reflection here is any element of the group with exactly one characteristic root different from one.",
+          "matched": "Only degree three and the number of reflections are used. In both surviving groups the smallest degree is at least two and three occurs once, so a degree-three invariant is a scalar multiple of the single generator of degree three. For G(3,3,5) the count is 2+5+8+11+4 = 30."
         }
       ]
     },
@@ -380,16 +415,16 @@
     "Hartlieb:period-image-dimension": {
       "citation": "Hartlieb",
       "pinpoint": "Proposition 5.7, with Lemma 5.5 for the identification of the component",
-      "used": "The closure of the image of the intermediate-Jacobian period map on the A5-family component is a one-dimensional special subvariety of the period domain, so the family is not isotrivial and its image in coarse moduli is a curve.",
+      "used": "The closure, in the moduli space A_5 of principally polarized abelian varieties of dimension five, of the image of the intermediate-Jacobian period map on the A5-family component is a one-dimensional special subvariety, and the component is itself one-dimensional, so the family is not isotrivial and its image in coarse moduli is a curve.",
       "conventions": [
         {
           "aspect": "domain",
-          "requirement": "The statement concerns the component of the classification of A5-actions denoted M_{H_1}, and not the component associated with the reducible representation 1 + W_4.",
+          "requirement": "The statement concerns the component of the classification of A5-actions denoted M_{H_1}, and not the component M_{H_2} associated with the permutation representation 1 + W_4.",
           "matched": "The family of the separation theorem is the smooth locus of the pencil of A5-invariant cubics on the irreducible five-dimensional representation, whose coarse-moduli image is identified with M_{H_1} through Lemma 5.5 of the same source, and the manuscript states that identification where the theorem is discussed."
         },
         {
           "aspect": "normalization",
-          "requirement": "Special subvariety is meant in the sense of the period domain of intermediate Jacobians, and the assertion used is about the dimension of the closure of the image, not about the image itself being closed.",
+          "requirement": "Special subvariety is meant in A_5, the moduli space of principally polarized abelian varieties of dimension five, and the assertion used is about the dimension of the closure of the image, not about the image itself being closed.",
           "matched": "Only positivity of that dimension is used, through the statement that the period map is nonconstant on the component; no property of the closure beyond its dimension enters the separation theorem."
         },
         {
@@ -451,12 +486,17 @@
     "KuznetsovProkhorov:index-two": {
       "citation": "KuznetsovProkhorov",
       "pinpoint": "arXiv:1911.08949v3, Section 2.3, Theorems 2.7, 3.3 and 3.5",
-      "used": "Degrees 1 through 5 and rationality in degrees 4 and 5 over C.",
+      "used": "The degree of a smooth Fano threefold of geometric Picard rank one and index two is between 1 and 5; those of degree 4 and 5 are rational over C; every smooth form of degree 5 is rational over its ground field.",
       "conventions": [
         {
           "aspect": "ground field",
-          "requirement": "Arithmetic rationality has point/line conditions over nonclosed fields.",
-          "matched": "The equivalence is over C, where these hold; only negative conclusions extend to arbitrary characteristic-zero forms."
+          "requirement": "The source works over a field k of characteristic zero. Theorem 3.3 has no further condition: every smooth quintic del Pezzo threefold is k-rational. Theorem 3.5 gives k-rationality in degree four when the threefold has a k-point and contains a line defined over k.",
+          "matched": "The equivalence is stated over C, where both conditions of Theorem 3.5 hold. Over other fields of characteristic zero the manuscript claims the negative conclusions and the rationality of degree-five forms, and says that degree four needs separate hypotheses."
+        },
+        {
+          "aspect": "notation",
+          "requirement": "The source calls these del Pezzo threefolds and puts d(X) = H^3, where 2H is the anticanonical class.",
+          "matched": "The manuscript writes V for the threefold and H^3 for the degree."
         }
       ]
     },
@@ -552,13 +592,23 @@
     },
     "Voisin:rational-torelli": {
       "citation": "VoisinTorelli",
-      "pinpoint": "Theorem 0.2, Remarks 0.1 and 0.3",
+      "pinpoint": "Theorem 0.2, Remarks 0.1 and 0.3, with the statement of the generic Torelli theorem in the Introduction",
       "used": "Rational generic Torelli for cubic and quartic hypersurfaces in P4.",
       "conventions": [
         {
-          "aspect": "scope and transport",
-          "requirement": "Rational generic Torelli for cubic and quartic hypersurfaces in P4.",
-          "matched": "The source is very general; the target is any smooth hypersurface of the same degree; H3 is primitive and the listed exceptions do not apply."
+          "aspect": "generality",
+          "requirement": "The generic Torelli theorem, as stated in the Introduction, takes a very general smooth hypersurface of degree d in P^n and any smooth hypersurface of the same degree. If their primitive cohomologies in degree n-1 with rational coefficients are isomorphic as Hodge structures, the hypersurfaces are isomorphic.",
+          "matched": "X is very general and Y is any smooth hypersurface of the same degree. For a threefold in P4 all of H^3 is primitive."
+        },
+        {
+          "aspect": "exceptions",
+          "requirement": "Theorem 0.2 is for n at least 3 and (d,n) different from (3,3), with these possible exceptions: d divides n+1; d = 4 and n = 4m+1; d = 6 and n = 6m+2, with m at least 1.",
+          "matched": "Here n = 4 and d is 3 or 4. Neither divides 5, and 4 is not of the form 4m+1, so no exception applies."
+        },
+        {
+          "aspect": "coefficients and polarization",
+          "requirement": "Theorem 0.2 is this rational statement. Donagi stated his theorem for integral Hodge structures, and Remark 0.3 says that his proof works for rational ones. By Remark 0.1 the polarized and unpolarized statements are equivalent, except for cubic surfaces.",
+          "matched": "Hodge conservation gives an isomorphism of rational Hodge structures without polarization, which is what the theorem needs."
         }
       ]
     },

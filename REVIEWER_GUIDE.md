@@ -78,7 +78,7 @@ From the paper root, `make check` validates source correspondence, replays the
 finite matrix checks, builds the PDF and rejects TeX warnings. It neither
 builds Lean nor checks a captured axiom transcript. See `lean/README.md` and
 `verification/README.md` for those separate semantics. The optional
-`nix run .#blueprint-web` rendering is a reading aid, not a Lean replay.
+`nix run path:./toolchain#blueprint-web` rendering is a reading aid, not a Lean replay.
 
 ## Optional generality
 
